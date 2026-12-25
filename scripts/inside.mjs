@@ -1,0 +1,11 @@
+// Внутренняя проверка происхождения: имена материалов, узлов и текстур выдают модели из игр. node scripts/inside.mjs [id …] → печать + catalog/inside.json
+import fs from 'fs'; import path from 'path';
+const E = new Map(JSON.parse(fs.readFileSync('catalog/exhibits.json')).map((e) => [e.id, e])), ids = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync('raw/sketchfab');
+const GAME = [[/_c_(left|right)\b|track_c\b|_dmg\b|rifled_barrel|net_[a-z]_c\b|(mg|gun)_[a-z0-9]+_c\b|headlight_glass_c|mi_color|\bcoll?_?bones?\b|_a_d\b|tomoe_/i, 'War Thunder'], [/\b(hull|turret|gun|chassis)_0[1-9]\b.*(_AM|_guns?|_hull)|\b(tank_)?(hull|turret|gun|chassis)_0[1-9]_?(skinned|AM|crash)?\b|track_(L|R)_?mat|[A-Z]+\d{2,3}_[A-Z][A-Za-z0-9_]+_(hull|turret|chassis|AM)/, 'World of Tanks'], [/_co\b|\.paa|\.rvmat|camo[1-3]\b.*otocvez|otochlaven|otocvez/i, 'Arma'], [/\bvehicle_[a-z]+_|mtl_veh|mtl_vm|\bveh_t\d|iw\d_/i, 'Call of Duty'], [/MI_[A-Z]\w+_(Inst|Hull|Turret)|^MI_/m, 'Unreal (Squad?)'], [/\bbone_(gun|turret|hull|track|camera)|emtr_|_dm\b/i, 'War Thunder (кости)']];
+const out = {};
+for (const id of ids) { const dir = 'raw/sketchfab/' + id; let j; try { const f = fs.readdirSync(dir, { recursive: true }).find((f) => /\.(gltf|glb)$/i.test(f)), p = path.join(dir, f); if (/glb$/i.test(f)) { const b = fs.readFileSync(p); j = JSON.parse(b.subarray(20, 20 + b.readUInt32LE(12))); } else j = JSON.parse(fs.readFileSync(p)); } catch { continue; }
+  const mats = (j.materials || []).map((m) => m.name || ''), names = [...mats, ...(j.nodes || []).map((n) => n.name || ''), ...(j.meshes || []).map((n) => n.name || '')], hits = {}; for (const n of names) for (const [r, g] of GAME) if (r.test(n)) (hits[g] ??= new Set()).add(n);
+  out[id] = { author: E.get(id)?.src.author, title: E.get(id)?.src.title, mats, hits: Object.fromEntries(Object.entries(hits).map(([k, v]) => [k, [...v].slice(0, 6)])) }; }
+fs.writeFileSync('raw/inside.json', JSON.stringify(out, null, 1));
+for (const [id, o] of Object.entries(out)) if (Object.keys(o.hits).length) console.log(id.padEnd(11), '|', o.author, '|', o.title?.slice(0, 40), '|', JSON.stringify(o.hits).slice(0, 260));
+console.log('проверено', Object.keys(out).length);

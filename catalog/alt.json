@@ -1,0 +1,218 @@
+{
+ "abrams": {
+  "uid": "2577a4eccbc74b2da6dba5bfd09b7511",
+  "name": "M1 Abrams",
+  "user": "Artem Goyko",
+  "lic": "CC Attribution",
+  "faces": 40170,
+  "mb": 40.6,
+  "url": "https://sketchfab.com/3d-models/none-2577a4eccbc74b2da6dba5bfd09b7511"
+ },
+ "gepard": {
+  "uid": "43d276c929184ad6822d9b868e1dbd26",
+  "name": "Low poly Flakpanzer gepard",
+  "user": "SIpriv",
+  "lic": "CC Attribution",
+  "faces": 20660,
+  "mb": 0.3,
+  "url": "https://sketchfab.com/3d-models/none-43d276c929184ad6822d9b868e1dbd26"
+ },
+ "javelin": {
+  "uid": "59d3279712c1474287e551fdb0f103eb",
+  "name": "Javelin 148 FGM",
+  "user": "rociomichiojeda",
+  "lic": "CC Attribution",
+  "faces": 7066,
+  "mb": 9.4,
+  "url": "https://sketchfab.com/3d-models/none-59d3279712c1474287e551fdb0f103eb"
+ },
+ "mi24": {
+  "uid": "004d68143e1a4df88e136dbc0a05f181",
+  "name": "Mi-24 Hind",
+  "user": "Duane's Mind",
+  "lic": "CC Attribution",
+  "faces": 4237,
+  "mb": 4.4,
+  "url": "https://sketchfab.com/3d-models/none-004d68143e1a4df88e136dbc0a05f181"
+ },
+ "mi35uz": {
+  "uid": "5d0b5d8dc985401685f217a775deadad",
+  "name": "Mi24",
+  "user": "manilov.ap",
+  "lic": "CC Attribution",
+  "faces": 71499,
+  "mb": 1.5,
+  "url": "https://sketchfab.com/3d-models/none-5d0b5d8dc985401685f217a775deadad"
+ },
+ "osprey": {
+  "uid": "b233c074b9754a90990bf43c71dbb0e9",
+  "name": "Bell Boeing MV-22B Osprey — 168225",
+  "user": "mgg8",
+  "lic": "CC0 Public Domain",
+  "faces": 247810,
+  "mb": 3.3,
+  "url": "https://sketchfab.com/3d-models/none-b233c074b9754a90990bf43c71dbb0e9"
+ },
+ "kirov": {
+  "uid": "d70812d98195457f84bb155b5fcfb853",
+  "name": "KIROV CLASS",
+  "user": "BLACKJACKK99",
+  "lic": "CC Attribution-NonCommercial",
+  "faces": 66942,
+  "mb": 1,
+  "url": "https://sketchfab.com/3d-models/none-d70812d98195457f84bb155b5fcfb853"
+ },
+ "vbci": {
+  "uid": "b82618d1fa664b76bca48863a55aa317",
+  "name": "VBCI Low Poly",
+  "user": "Waroxed",
+  "lic": "CC Attribution",
+  "faces": 2210,
+  "mb": 1.2,
+  "url": "https://sketchfab.com/3d-models/none-b82618d1fa664b76bca48863a55aa317"
+ },
+ "leo2": {
+  "uid": "7cb23d5322df4b409a880de635826067",
+  "name": "Leopard 2 A6",
+  "user": "buh",
+  "lic": "CC Attribution",
+  "faces": 119831,
+  "mb": 72.6,
+  "url": "https://sketchfab.com/3d-models/none-7cb23d5322df4b409a880de635826067"
+ },
+ "f111": {
+  "uid": "bf7bf5bc63894203a6b0a134cd0a360f",
+  "name": "General Dynamics F-111E Aardvark",
+  "user": "mgg8",
+  "lic": "CC0 Public Domain",
+  "faces": 232413,
+  "mb": 4.2,
+  "url": "https://sketchfab.com/3d-models/none-bf7bf5bc63894203a6b0a134cd0a360f"
+ },
+ "su27ua": {
+  "uid": "1e4d5f1551a94e75b407bb5119fca8c2",
+  "name": "Su27",
+  "user": "manilov.ap",
+  "lic": "CC Attribution",
+  "faces": 124536,
+  "mb": 2.4,
+  "url": "https://sketchfab.com/3d-models/none-1e4d5f1551a94e75b407bb5119fca8c2"
+ },
+ "su25": {
+  "uid": "71a95d88cfb1455588bbdf66894fa378",
+  "name": "Sukhoi Su-25K ‘Frogfoot-A’ — 9098",
+  "user": "mgg8",
+  "lic": "CC0 Public Domain",
+  "faces": 250028,
+  "mb": 3.7,
+  "url": "https://sketchfab.com/3d-models/none-71a95d88cfb1455588bbdf66894fa378"
+ },
+ "t90m": {
+  "uid": "1fa666abffa24e19addee3c106391503",
+  "name": "Russian T-90M Tank",
+  "user": "LucasMoss",
+  "lic": "CC Attribution",
+  "faces": 502021,
+  "mb": 47.1,
+  "url": "https://sketchfab.com/3d-models/none-1fa666abffa24e19addee3c106391503"
+ },
+ "t62": {
+  "uid": "9d24c10f1bb0488897305a5131f1846b",
+  "name": "T-62 Soviet Main Battle Tank",
+  "user": "Bung Wrag",
+  "lic": "CC Attribution",
+  "faces": 174650,
+  "mb": 4.8,
+  "url": "https://sketchfab.com/3d-models/none-9d24c10f1bb0488897305a5131f1846b"
+ },
+ "smerch": {
+  "uid": "dac1ee1eeae04770a3d4cdff83351d6c",
+  "name": "Low poly Bm 30 Smerch",
+  "user": "SIpriv",
+  "lic": "CC Attribution",
+  "faces": 24902,
+  "mb": 0.4,
+  "url": "https://sketchfab.com/3d-models/none-dac1ee1eeae04770a3d4cdff83351d6c"
+ },
+ "msta": {
+  "uid": "3dcdcdba35134187a54a937362a345ed",
+  "name": "MSTA S",
+  "user": "ivandzhoccer",
+  "lic": "CC Attribution",
+  "faces": 228374,
+  "mb": 3.3,
+  "url": "https://sketchfab.com/3d-models/none-3dcdcdba35134187a54a937362a345ed"
+ },
+ "btr4": {
+  "uid": "0653ced66d2f49cebdc4edfd0f0db04a",
+  "name": "BTR-4 vehicle",
+  "user": "Taher.Maknine",
+  "lic": "CC Attribution",
+  "faces": 102198,
+  "mb": 48.2,
+  "url": "https://sketchfab.com/3d-models/none-0653ced66d2f49cebdc4edfd0f0db04a"
+ },
+ "centauro": {
+  "uid": "7e3df070c4e04244a40c3cb8fa1ccc81",
+  "name": "Tank B1-centauro",
+  "user": "fahmy",
+  "lic": "CC Attribution",
+  "faces": 19217,
+  "mb": 0.7,
+  "url": "https://sketchfab.com/3d-models/none-7e3df070c4e04244a40c3cb8fa1ccc81"
+ },
+ "pantsir": {
+  "uid": "3cb67b0bae10418190e7ce32142231e4",
+  "name": "Pantsir-S1",
+  "user": "SanderWolf",
+  "lic": "CC Attribution",
+  "faces": 87600,
+  "mb": 0.9,
+  "url": "https://sketchfab.com/3d-models/none-3cb67b0bae10418190e7ce32142231e4"
+ },
+ "bradley": {
+  "uid": "a842a1ca579a4957be7d8e9704a341e7",
+  "name": "M2 Bradley 1 (Raw Scan)",
+  "user": "Renafox",
+  "lic": "CC Attribution",
+  "faces": 2499999,
+  "mb": 111.8,
+  "url": "https://sketchfab.com/3d-models/none-a842a1ca579a4957be7d8e9704a341e7"
+ },
+ "sherman": {
+  "uid": "a3763aefecda48fc9b4084dc2d625f5e",
+  "name": "M4A3E8 Sherman Tank (Raw Scan)",
+  "user": "Renafox",
+  "lic": "CC Attribution",
+  "faces": 2500000,
+  "mb": 113.5,
+  "url": "https://sketchfab.com/3d-models/none-a3763aefecda48fc9b4084dc2d625f5e"
+ },
+ "is2": {
+  "uid": "a3ae92685f08436b9908557a85172a23",
+  "name": "Танк ИС-2 (1944)",
+  "user": "Papka 123",
+  "lic": "CC Attribution",
+  "faces": 426717,
+  "mb": 5.2,
+  "url": "https://sketchfab.com/3d-models/none-a3ae92685f08436b9908557a85172a23"
+ },
+ "camel": {
+  "uid": "70ad9a87976e4d4eaeedaa4cd78dc94b",
+  "name": "Sopwith Camel",
+  "user": "bradacvojtech",
+  "lic": "CC Attribution",
+  "faces": 95942,
+  "mb": 33.4,
+  "url": "https://sketchfab.com/3d-models/none-70ad9a87976e4d4eaeedaa4cd78dc94b"
+ },
+ "leo1": {
+  "uid": "84183131e08248d58a927e4c4c97b4c5",
+  "name": "Leopard 1A4 [photogrammetry scan]",
+  "user": "pervonharke",
+  "lic": "CC Attribution",
+  "faces": 583464,
+  "mb": 39,
+  "url": "https://sketchfab.com/3d-models/none-84183131e08248d58a927e4c4c97b4c5"
+ }
+}

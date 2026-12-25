@@ -89,14 +89,14 @@
   "mass": 0.66,
   "fact": "Очень маневренный и строгий в управлении истребитель, один из самых результативных в войне.",
   "src": {
-   "uid": "d9f66ea5dd874c9aaf21abab0f17f66f",
+   "uid": "70ad9a87976e4d4eaeedaa4cd78dc94b",
    "title": "Sopwith Camel",
-   "author": "kenchoo",
-   "license": "CC Attribution-NonCommercial-ShareAlike",
-   "url": "https://sketchfab.com/3d-models/none-d9f66ea5dd874c9aaf21abab0f17f66f",
-   "mb": 16.8,
-   "faces": 149390,
-   "flag": true
+   "author": "bradacvojtech",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-70ad9a87976e4d4eaeedaa4cd78dc94b",
+   "mb": 33.4,
+   "faces": 95942,
+   "flag": false
   }
  },
  {
@@ -229,14 +229,14 @@
   "mass": 46,
   "fact": "Тяжёлый танк прорыва со 122-мм пушкой, участник штурма Берлина.",
   "src": {
-   "uid": "d751a03e315e4e5c912090d07e5ccc75",
-   "title": "IS-2 with full interior",
-   "author": "610member",
+   "uid": "a3ae92685f08436b9908557a85172a23",
+   "title": "Танк ИС-2 (1944)",
+   "author": "Papka 123",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-d751a03e315e4e5c912090d07e5ccc75",
-   "mb": 23,
-   "faces": 804467,
-   "flag": true
+   "url": "https://sketchfab.com/3d-models/none-a3ae92685f08436b9908557a85172a23",
+   "mb": 5.2,
+   "faces": 426717,
+   "flag": false
   }
  },
  {
@@ -619,20 +619,20 @@
  {
   "id": "sherman",
   "hall": "ww2t",
-  "name": "M4 Sherman",
+  "name": "M4A3E8 Sherman",
   "country": "США",
-  "year": 1942,
-  "size": 5.84,
-  "mass": 30.3,
+  "year": 1944,
+  "size": 7.54,
+  "mass": 33.7,
   "fact": "Выпущено почти 50 тысяч. Служил во всех армиях союзников.",
   "src": {
-   "uid": "8766b7d04637437e884c511f89126a98",
-   "title": "M4 Sherman",
-   "author": "barking_dogo",
+   "uid": "a3763aefecda48fc9b4084dc2d625f5e",
+   "title": "M4A3E8 Sherman Tank (Raw Scan)",
+   "author": "Renafox",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-8766b7d04637437e884c511f89126a98",
-   "mb": 58.6,
-   "faces": 279188,
+   "url": "https://sketchfab.com/3d-models/none-a3763aefecda48fc9b4084dc2d625f5e",
+   "mb": 113.5,
+   "faces": 2500000,
    "flag": false
   }
  },
@@ -1201,13 +1201,14 @@
   "mass": 37,
   "fact": "Первый серийный танк с гладкоствольной пушкой.",
   "src": {
-   "uid": "149a2e35a5404ae986f2a328c6f57c06",
-   "title": "T 62",
-   "author": "Ford mondeo",
+   "uid": "9d24c10f1bb0488897305a5131f1846b",
+   "title": "T-62 Soviet Main Battle Tank",
+   "author": "Bung Wrag",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-149a2e35a5404ae986f2a328c6f57c06",
-   "mb": 25.3,
-   "faces": 29777
+   "url": "https://sketchfab.com/3d-models/none-9d24c10f1bb0488897305a5131f1846b",
+   "mb": 4.8,
+   "faces": 174650,
+   "flag": false
   }
  },
  {
@@ -1579,42 +1580,22 @@
   }
  },
  {
-  "id": "chieftain",
-  "hall": "cold",
-  "name": "Chieftain Mk 5",
-  "country": "Великобритания",
-  "year": 1966,
-  "size": 10.8,
-  "mass": 55,
-  "fact": "Мощная 120-мм нарезная пушка и толстая лобовая броня.",
-  "src": {
-   "uid": "5558373e3f6a413aae04c0789b4174a9",
-   "title": "Chieftain Mk.10 | High-Quality model",
-   "author": "Scout",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-5558373e3f6a413aae04c0789b4174a9",
-   "mb": 3.7,
-   "faces": 162474,
-   "flag": false
-  }
- },
- {
   "id": "leo1",
   "hall": "cold",
-  "name": "Leopard 1",
+  "name": "Leopard 1A4",
   "country": "Германия",
-  "year": 1965,
+  "year": 1974,
   "size": 9.54,
-  "mass": 42.2,
+  "mass": 42.4,
   "fact": "Ставка на скорость и огневую мощь вместо толстой брони.",
   "src": {
-   "uid": "b8a64bf4f6ae4811bea84c8d657f0025",
-   "title": "Tank_Leopard 1",
-   "author": "FlashPoint",
+   "uid": "84183131e08248d58a927e4c4c97b4c5",
+   "title": "Leopard 1A4 [photogrammetry scan]",
+   "author": "pervonharke",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-b8a64bf4f6ae4811bea84c8d657f0025",
-   "mb": 24.6,
-   "faces": 74380,
+   "url": "https://sketchfab.com/3d-models/none-84183131e08248d58a927e4c4c97b4c5",
+   "mb": 39,
+   "faces": 583464,
    "flag": false
   }
  },
@@ -1655,26 +1636,6 @@
    "url": "https://sketchfab.com/3d-models/none-9a9f86c5011e4295a54b79d2383048d4",
    "mb": 3.2,
    "faces": 198859
-  }
- },
- {
-  "id": "strv103",
-  "hall": "modern",
-  "name": "Strv 103",
-  "country": "Швеция",
-  "year": 1967,
-  "size": 9,
-  "mass": 39.7,
-  "fact": "Танк без башни: наводился поворотом и наклоном всего корпуса.",
-  "src": {
-   "uid": "a8997f6a5f054b6fa5e6a869a92eaa9f",
-   "title": "Strv 103-0",
-   "author": "BFJFFK",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-a8997f6a5f054b6fa5e6a869a92eaa9f",
-   "mb": 4.5,
-   "faces": 37226,
-   "flag": false
   }
  },
  {
@@ -1765,33 +1726,13 @@
   "mass": 42,
   "fact": "152-мм самоходная гаубица на агрегатах Т-80 и Т-72.",
   "src": {
-   "uid": "64f3ecce8fb747b08dc99d24b569f02d",
-   "title": "2S19 MSTA-S (LOW POLY)",
-   "author": "LM3D",
+   "uid": "3dcdcdba35134187a54a937362a345ed",
+   "title": "MSTA S",
+   "author": "ivandzhoccer",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-64f3ecce8fb747b08dc99d24b569f02d",
-   "mb": 10.9,
-   "faces": 6596,
-   "flag": true
-  }
- },
- {
-  "id": "tos1",
-  "hall": "ru",
-  "name": "ТОС-1А «Солнцепёк»",
-  "country": "Россия",
-  "year": 2001,
-  "size": 7.2,
-  "mass": 44.3,
-  "fact": "Тяжёлая огнемётная система на шасси танка.",
-  "src": {
-   "uid": "dd62d981117a4d20a8355deb5b0a19f0",
-   "title": "TOS-1A Buratino",
-   "author": "Hita",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-dd62d981117a4d20a8355deb5b0a19f0",
-   "mb": 2.6,
-   "faces": 168213,
+   "url": "https://sketchfab.com/3d-models/none-3dcdcdba35134187a54a937362a345ed",
+   "mb": 3.3,
+   "faces": 228374,
    "flag": false
   }
  },
@@ -1805,13 +1746,13 @@
   "mass": 30,
   "fact": "Ракеты и 30-мм пушки на одной машине для ближней ПВО.",
   "src": {
-   "uid": "8be7dcff46794b809560e2377561546e",
-   "title": "96K6 Pantsir-S1",
-   "author": "ALI1388",
+   "uid": "3cb67b0bae10418190e7ce32142231e4",
+   "title": "Pantsir-S1",
+   "author": "SanderWolf",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-8be7dcff46794b809560e2377561546e",
-   "mb": 13.3,
-   "faces": 398529,
+   "url": "https://sketchfab.com/3d-models/none-3cb67b0bae10418190e7ce32142231e4",
+   "mb": 0.9,
+   "faces": 87600,
    "flag": false
   }
  },
@@ -1897,20 +1838,21 @@
  {
   "id": "abrams",
   "hall": "modern",
-  "name": "M1A2 Abrams TUSK",
+  "name": "M1A1 Abrams",
   "country": "США",
-  "year": 1992,
+  "year": 1985,
   "size": 9.83,
-  "mass": 63,
-  "fact": "Газотурбинный двигатель и 120-мм пушка. TUSK это комплект для города.",
+  "mass": 57,
+  "fact": "Газотурбинный двигатель и 120-мм пушка. Основной танк США с 1980-х годов.",
   "src": {
-   "uid": "56e108f2e074428eb4ee70c98a6639e1",
-   "title": "Blender M1A2 SEPv2 Tank model",
-   "author": "Calvin Parsons",
+   "uid": "2577a4eccbc74b2da6dba5bfd09b7511",
+   "title": "M1 Abrams",
+   "author": "Artem Goyko",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-56e108f2e074428eb4ee70c98a6639e1",
-   "mb": 2.8,
-   "faces": 137757
+   "url": "https://sketchfab.com/3d-models/none-2577a4eccbc74b2da6dba5bfd09b7511",
+   "mb": 40.6,
+   "faces": 40170,
+   "flag": false
   }
  },
  {
@@ -1923,13 +1865,14 @@
   "mass": 27.6,
   "fact": "Боевая машина пехоты с 25-мм пушкой и ракетами TOW.",
   "src": {
-   "uid": "99ab5c2396784da49e26adac2626548d",
-   "title": "M3 BRADLEY US infantry fighting vehicle",
-   "author": "Quasar",
+   "uid": "a842a1ca579a4957be7d8e9704a341e7",
+   "title": "M2 Bradley 1 (Raw Scan)",
+   "author": "Renafox",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-99ab5c2396784da49e26adac2626548d",
-   "mb": 19.6,
-   "faces": 305330
+   "url": "https://sketchfab.com/3d-models/none-a842a1ca579a4957be7d8e9704a341e7",
+   "mb": 111.8,
+   "faces": 2499999,
+   "flag": false
   }
  },
  {
@@ -2079,13 +2022,13 @@
   "mass": 62,
   "fact": "Длинноствольная 120-мм пушка L/55, один из лучших западных танков.",
   "src": {
-   "uid": "b62ba39ae5584b768b53d58803c3cc4b",
-   "title": "Leopard 2A6 [Free]",
-   "author": "Quasar",
+   "uid": "7cb23d5322df4b409a880de635826067",
+   "title": "Leopard 2 A6",
+   "author": "buh",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-b62ba39ae5584b768b53d58803c3cc4b",
-   "mb": 18.7,
-   "faces": 425868,
+   "url": "https://sketchfab.com/3d-models/none-7cb23d5322df4b409a880de635826067",
+   "mb": 72.6,
+   "faces": 119831,
    "flag": false
   }
  },
@@ -2474,13 +2417,13 @@
   "mass": 14.6,
   "fact": "Штурмовик «Грач» с бронированной кабиной.",
   "src": {
-   "uid": "88b71eb848cf4418a95dff497c07cefc",
-   "title": "Su-25",
-   "author": "Ford mondeo",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-88b71eb848cf4418a95dff497c07cefc",
-   "mb": 14.6,
-   "faces": 16077,
+   "uid": "71a95d88cfb1455588bbdf66894fa378",
+   "title": "Sukhoi Su-25K ‘Frogfoot-A’ — 9098",
+   "author": "mgg8",
+   "license": "CC0 Public Domain",
+   "url": "https://sketchfab.com/3d-models/none-71a95d88cfb1455588bbdf66894fa378",
+   "mb": 3.7,
+   "faces": 250028,
    "flag": false
   }
  },
@@ -2673,13 +2616,13 @@
   "mass": 37.6,
   "fact": "Первый серийный самолёт с изменяемой стреловидностью крыла.",
   "src": {
-   "uid": "555f3b6e009440b49a4fc20ded6dd7f9",
-   "title": "General Dynamics F-111F Aardvark",
-   "author": "Rhine_Lab_Muelsyse",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-555f3b6e009440b49a4fc20ded6dd7f9",
-   "mb": 3,
-   "faces": 28433,
+   "uid": "bf7bf5bc63894203a6b0a134cd0a360f",
+   "title": "General Dynamics F-111E Aardvark",
+   "author": "mgg8",
+   "license": "CC0 Public Domain",
+   "url": "https://sketchfab.com/3d-models/none-bf7bf5bc63894203a6b0a134cd0a360f",
+   "mb": 4.2,
+   "faces": 232413,
    "flag": false
   }
  },
@@ -2928,7 +2871,7 @@
   "hall": "jets",
   "name": "C-130J Hercules",
   "country": "США",
-  "year": 1956,
+  "year": 1999,
   "size": 40.4,
   "mass": 70,
   "fact": "Транспортник, который строится дольше всех в истории военной авиации.",
@@ -3189,13 +3132,13 @@
   "mass": 11.5,
   "fact": "Ударный вертолёт с десантной кабиной, «Крокодил».",
   "src": {
-   "uid": "78082af447d1477f9d0a6aab6ec7a6ba",
-   "title": "Mi-24 Helicopter [Free]",
-   "author": "Quasar",
+   "uid": "004d68143e1a4df88e136dbc0a05f181",
+   "title": "Mi-24 Hind",
+   "author": "Duane's Mind",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-78082af447d1477f9d0a6aab6ec7a6ba",
-   "mb": 3.8,
-   "faces": 8685,
+   "url": "https://sketchfab.com/3d-models/none-004d68143e1a4df88e136dbc0a05f181",
+   "mb": 4.4,
+   "faces": 4237,
    "flag": false
   }
  },
@@ -3367,13 +3310,13 @@
   "mass": 21.5,
   "fact": "Конвертоплан: взлетает как вертолёт, летит как самолёт.",
   "src": {
-   "uid": "2b924e8700034b5288a8aa36f69c86ab",
-   "title": "Bell Boeing V-22 osprey",
-   "author": "mistermanbruh",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-2b924e8700034b5288a8aa36f69c86ab",
-   "mb": 3.5,
-   "faces": 33538,
+   "uid": "b233c074b9754a90990bf43c71dbb0e9",
+   "title": "Bell Boeing MV-22B Osprey — 168225",
+   "author": "mgg8",
+   "license": "CC0 Public Domain",
+   "url": "https://sketchfab.com/3d-models/none-b233c074b9754a90990bf43c71dbb0e9",
+   "mb": 3.3,
+   "faces": 247810,
    "flag": false
   }
  },
@@ -3687,33 +3630,13 @@
   "mass": 25860,
   "fact": "Тяжёлый атомный ракетный крейсер.",
   "src": {
-   "uid": "ca6deeb84f6d470fa8c05e6dbbafc4e4",
-   "title": "Kirov-class cruiser",
-   "author": "SB-129",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-ca6deeb84f6d470fa8c05e6dbbafc4e4",
-   "mb": 4.9,
-   "faces": 66059,
-   "flag": false
-  }
- },
- {
-  "id": "kuznetsov",
-  "hall": "navy",
-  "name": "«Адмирал Кузнецов»",
-  "country": "СССР",
-  "year": 1990,
-  "size": 306,
-  "mass": 58600,
-  "fact": "Тяжёлый авианесущий крейсер с трамплином.",
-  "src": {
-   "uid": "825917092d784fc285bc6c31d2b6e7d8",
-   "title": "Admiral Kuznetsov Aircraft Carrier (Prop)",
-   "author": "Quasar",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-825917092d784fc285bc6c31d2b6e7d8",
-   "mb": 16.7,
-   "faces": 33659,
+   "uid": "d70812d98195457f84bb155b5fcfb853",
+   "title": "KIROV CLASS",
+   "author": "BLACKJACKK99",
+   "license": "CC Attribution-NonCommercial",
+   "url": "https://sketchfab.com/3d-models/none-d70812d98195457f84bb155b5fcfb853",
+   "mb": 1,
+   "faces": 66942,
    "flag": false
   }
  },
@@ -3829,14 +3752,15 @@
   "mass": 14.3,
   "fact": "Боевая машина пехоты с 30-мм пушкой.",
   "note": "Этот тип состоит на вооружении Узбекистана, но окраска модели не узбекская.",
+  "same": "bmp2",
   "src": {
-   "uid": "9d6ef1275538430f89060212cf62e5d7",
-   "title": "BMP-2",
-   "author": "usamamodel2013",
+   "uid": "fe516c430c3849fd995c9c8b89d587d1",
+   "title": "BMP-2 photogrammetry 3D scan",
+   "author": "pervonharke",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-9d6ef1275538430f89060212cf62e5d7",
-   "mb": 10.2,
-   "faces": 22170
+   "url": "https://sketchfab.com/3d-models/none-fe516c430c3849fd995c9c8b89d587d1",
+   "mb": 17.3,
+   "faces": 488999
   }
  },
  {
@@ -3889,7 +3813,6 @@
   "mass": 3.2,
   "fact": "122-мм буксируемая гаубица.",
   "note": "Этот тип состоит на вооружении Узбекистана, но окраска модели не узбекская.",
-  "same": "d30",
   "src": {
    "uid": "7724ded9091a494ca21673c65fafaf96",
    "title": "D-30 122 mm howitzer in firing position",
@@ -3931,15 +3854,16 @@
   "mass": 13.7,
   "fact": "Реактивная система залпового огня на 40 ракет.",
   "note": "Этот тип состоит на вооружении Узбекистана, но окраска модели не узбекская.",
+  "same": "grad",
   "src": {
-   "uid": "0a358a81e71140d7b0446c2fb25291cc",
-   "title": "BM-21 GRAD (LOW POLY)",
-   "author": "LM3D",
+   "uid": "c90559a30e6a414d993a0d3bdf6c5ff8",
+   "title": "БМ-21 \"Град\" ( BM-21 Grad )",
+   "author": "Basic Hsu",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-0a358a81e71140d7b0446c2fb25291cc",
-   "mb": 5.9,
-   "faces": 16131,
-   "flag": true
+   "url": "https://sketchfab.com/3d-models/none-c90559a30e6a414d993a0d3bdf6c5ff8",
+   "mb": 2.7,
+   "faces": 114779,
+   "flag": false
   }
  },
  {
@@ -3953,13 +3877,14 @@
   "fact": "Современный ударный вертолёт, поставлен Узбекистану в конце 2010-х годов.",
   "note": "Показан Ми-24В, от которого происходит Ми-35М.",
   "src": {
-   "uid": "a9e4e69599c442488865e299a8d9ac6d",
-   "title": "Mil Mi-24V Hind",
-   "author": "Rhine_Lab_Muelsyse",
-   "license": "CC Attribution-NonCommercial",
-   "url": "https://sketchfab.com/3d-models/none-a9e4e69599c442488865e299a8d9ac6d",
-   "mb": 7.2,
-   "faces": 7673
+   "uid": "5d0b5d8dc985401685f217a775deadad",
+   "title": "Mi24",
+   "author": "manilov.ap",
+   "license": "CC Attribution",
+   "url": "https://sketchfab.com/3d-models/none-5d0b5d8dc985401685f217a775deadad",
+   "mb": 1.5,
+   "faces": 71499,
+   "flag": false
   }
  },
  {
@@ -4034,14 +3959,15 @@
   "mass": 1.65,
   "fact": "Командирская машина, знакомая каждому.",
   "note": "Этот тип состоит на вооружении Узбекистана, но окраска модели не узбекская.",
+  "same": "uaz",
   "src": {
-   "uid": "17f7fa53c9744a33983695f746ad4af8",
-   "title": "Military Uaz 469 car 3D model",
-   "author": "Dzikus",
+   "uid": "70c8691c6fb64b859fbfc16babfa2c5f",
+   "title": "Uaz-469",
+   "author": "Yo.Ri",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-17f7fa53c9744a33983695f746ad4af8",
-   "mb": 1.5,
-   "faces": 10339,
+   "url": "https://sketchfab.com/3d-models/none-70c8691c6fb64b859fbfc16babfa2c5f",
+   "mb": 3.5,
+   "faces": 12488,
    "flag": false
   }
  },
@@ -4055,13 +3981,14 @@
   "mass": 48,
   "fact": "Новейший серийный танк российской армии.",
   "src": {
-   "uid": "578654fe18ce4143b4d26ccf0d60ff33",
-   "title": "T-90M Proryv Main Battle Tank | 3D Model",
-   "author": "Ege",
+   "uid": "1fa666abffa24e19addee3c106391503",
+   "title": "Russian T-90M Tank",
+   "author": "LucasMoss",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-578654fe18ce4143b4d26ccf0d60ff33",
-   "mb": 10.3,
-   "faces": 477160
+   "url": "https://sketchfab.com/3d-models/none-1fa666abffa24e19addee3c106391503",
+   "mb": 47.1,
+   "faces": 502021,
+   "flag": false
   }
  },
  {
@@ -4190,13 +4117,14 @@
   "mass": 43.7,
   "fact": "Дальнобойная реактивная система калибра 300 мм.",
   "src": {
-   "uid": "36fba6ae49724379bd847d3040737fe4",
-   "title": "BM-30 SMERCH 8X8 (LOW POLY)",
-   "author": "LM3D",
+   "uid": "dac1ee1eeae04770a3d4cdff83351d6c",
+   "title": "Low poly Bm 30 Smerch",
+   "author": "SIpriv",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-36fba6ae49724379bd847d3040737fe4",
-   "mb": 4.5,
-   "faces": 6808
+   "url": "https://sketchfab.com/3d-models/none-dac1ee1eeae04770a3d4cdff83351d6c",
+   "mb": 0.4,
+   "faces": 24902,
+   "flag": false
   }
  },
  {
@@ -4427,13 +4355,14 @@
   "mass": 21.9,
   "fact": "Украинский бронетранспортёр с 30-мм пушкой.",
   "src": {
-   "uid": "bb9978d28fa54f5ba47208f50836ae0d",
-   "title": "BTR 4 8X8 (LOW POLY)",
-   "author": "LM3D",
+   "uid": "0653ced66d2f49cebdc4edfd0f0db04a",
+   "title": "BTR-4 vehicle",
+   "author": "Taher.Maknine",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-bb9978d28fa54f5ba47208f50836ae0d",
-   "mb": 9.6,
-   "faces": 29514
+   "url": "https://sketchfab.com/3d-models/none-0653ced66d2f49cebdc4edfd0f0db04a",
+   "mb": 48.2,
+   "faces": 102198,
+   "flag": false
   }
  },
  {
@@ -4447,13 +4376,13 @@
   "fact": "Передан Германией и Португалией в 2023 году.",
   "same": "leo2",
   "src": {
-   "uid": "b62ba39ae5584b768b53d58803c3cc4b",
-   "title": "Leopard 2A6 [Free]",
-   "author": "Quasar",
+   "uid": "7cb23d5322df4b409a880de635826067",
+   "title": "Leopard 2 A6",
+   "author": "buh",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-b62ba39ae5584b768b53d58803c3cc4b",
-   "mb": 18.7,
-   "faces": 425868,
+   "url": "https://sketchfab.com/3d-models/none-7cb23d5322df4b409a880de635826067",
+   "mb": 72.6,
+   "faces": 119831,
    "flag": false
   }
  },
@@ -4466,14 +4395,16 @@
   "size": 9.83,
   "mass": 57,
   "fact": "Танки США прибыли в Украину осенью 2023 года.",
+  "same": "abrams",
   "src": {
-   "uid": "1b4a0b196df14e67bce38ed6fef7d944",
-   "title": "Abrams M1A1 [Free]",
-   "author": "Quasar",
+   "uid": "2577a4eccbc74b2da6dba5bfd09b7511",
+   "title": "M1 Abrams",
+   "author": "Artem Goyko",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-1b4a0b196df14e67bce38ed6fef7d944",
-   "mb": 4.8,
-   "faces": 29008
+   "url": "https://sketchfab.com/3d-models/none-2577a4eccbc74b2da6dba5bfd09b7511",
+   "mb": 40.6,
+   "faces": 40170,
+   "flag": false
   }
  },
  {
@@ -4583,13 +4514,13 @@
   "mass": 47.5,
   "fact": "Зенитка 1970-х годов стала одним из лучших средств против дронов.",
   "src": {
-   "uid": "43746c9ec4a64f8d9a30db81b82843bd",
-   "title": "Flakpanzer Gepard | High-Quality model",
-   "author": "Scout",
+   "uid": "43d276c929184ad6822d9b868e1dbd26",
+   "title": "Low poly Flakpanzer gepard",
+   "author": "SIpriv",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-43746c9ec4a64f8d9a30db81b82843bd",
-   "mb": 2.5,
-   "faces": 142040,
+   "url": "https://sketchfab.com/3d-models/none-43d276c929184ad6822d9b868e1dbd26",
+   "mb": 0.3,
+   "faces": 20660,
    "flag": false
   }
  },
@@ -4664,13 +4595,14 @@
   "mass": 23.4,
   "fact": "Тяжёлый истребитель украинских ВВС.",
   "src": {
-   "uid": "4b73e72471b440be949b5cbc3ca36184",
-   "title": "Sukhoi Su-27P Flanker-B",
-   "author": "Rhine_Lab_Muelsyse",
+   "uid": "1e4d5f1551a94e75b407bb5119fca8c2",
+   "title": "Su27",
+   "author": "manilov.ap",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-4b73e72471b440be949b5cbc3ca36184",
-   "mb": 11.1,
-   "faces": 50233
+   "url": "https://sketchfab.com/3d-models/none-1e4d5f1551a94e75b407bb5119fca8c2",
+   "mb": 2.4,
+   "faces": 124536,
+   "flag": false
   }
  },
  {
@@ -4860,13 +4792,13 @@
   "mass": 0.022,
   "fact": "Переносной противотанковый комплекс, символ обороны 2022 года.",
   "src": {
-   "uid": "d8fe79b60b2d42308e11fbd22f4dec4f",
-   "title": "FGM-148 Javelin",
-   "author": "STALKER",
+   "uid": "59d3279712c1474287e551fdb0f103eb",
+   "title": "Javelin 148 FGM",
+   "author": "rociomichiojeda",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-d8fe79b60b2d42308e11fbd22f4dec4f",
-   "mb": 2.8,
-   "faces": 11787,
+   "url": "https://sketchfab.com/3d-models/none-59d3279712c1474287e551fdb0f103eb",
+   "mb": 9.4,
+   "faces": 7066,
    "flag": false
   }
  },
@@ -5099,14 +5031,16 @@
   "size": 15.36,
   "mass": 14.6,
   "fact": "Штурмовик, регулярно участвует в показах.",
+  "same": "su25",
   "src": {
-   "uid": "63de7d65d42f4394ab49fd49e43028d0",
-   "title": "Sukhoi Su-25 Soviet-Afghan War",
-   "author": "Rhine_Lab_Muelsyse",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-63de7d65d42f4394ab49fd49e43028d0",
-   "mb": 4.1,
-   "faces": 17916
+   "uid": "71a95d88cfb1455588bbdf66894fa378",
+   "title": "Sukhoi Su-25K ‘Frogfoot-A’ — 9098",
+   "author": "mgg8",
+   "license": "CC0 Public Domain",
+   "url": "https://sketchfab.com/3d-models/none-71a95d88cfb1455588bbdf66894fa378",
+   "mb": 3.7,
+   "faces": 250028,
+   "flag": false
   }
  },
  {
@@ -5169,26 +5103,6 @@
   }
  },
  {
-  "id": "lynx",
-  "hall": "eu",
-  "name": "KF41 Lynx",
-  "country": "Германия",
-  "year": 2018,
-  "size": 7.73,
-  "mass": 44,
-  "fact": "Новая боевая машина пехоты, заказчик Венгрия.",
-  "src": {
-   "uid": "7046edac3a914c0eb196f796bfb07c61",
-   "title": "KF41 Lynx | High-Quality model",
-   "author": "Scout",
-   "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-7046edac3a914c0eb196f796bfb07c61",
-   "mb": 4.7,
-   "faces": 253692,
-   "flag": false
-  }
- },
- {
   "id": "fennek",
   "hall": "eu",
   "name": "Fennek",
@@ -5212,9 +5126,9 @@
   "hall": "eu",
   "name": "Wiesel 2 Ozelot",
   "country": "Германия",
-  "year": 1990,
-  "size": 3.55,
-  "mass": 2.8,
+  "year": 2001,
+  "size": 4.78,
+  "mass": 4.1,
   "fact": "Крошечная авиадесантная бронемашина.",
   "src": {
    "uid": "7f64c4535b1d4af4ac3c2bde282e4fc9",
@@ -5256,13 +5170,13 @@
   "mass": 29,
   "fact": "Колёсная боевая машина пехоты.",
   "src": {
-   "uid": "e802d8efd53d4526ac6ea182ec18517b",
-   "title": "VBCI-2 (MCT30) | High-Quality model",
-   "author": "Scout",
+   "uid": "b82618d1fa664b76bca48863a55aa317",
+   "title": "VBCI Low Poly",
+   "author": "Waroxed",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-e802d8efd53d4526ac6ea182ec18517b",
-   "mb": 3.7,
-   "faces": 182761,
+   "url": "https://sketchfab.com/3d-models/none-b82618d1fa664b76bca48863a55aa317",
+   "mb": 1.2,
+   "faces": 2210,
    "flag": false
   }
  },
@@ -5296,13 +5210,14 @@
   "mass": 25,
   "fact": "Колёсный истребитель танков со 105-мм пушкой.",
   "src": {
-   "uid": "636ea262a3eb43f89608889822fb9e8d",
-   "title": "B1-CENTAURO(LOW POLY)",
-   "author": "LM3D",
+   "uid": "7e3df070c4e04244a40c3cb8fa1ccc81",
+   "title": "Tank B1-centauro",
+   "author": "fahmy",
    "license": "CC Attribution",
-   "url": "https://sketchfab.com/3d-models/none-636ea262a3eb43f89608889822fb9e8d",
-   "mb": 5.7,
-   "faces": 28724
+   "url": "https://sketchfab.com/3d-models/none-7e3df070c4e04244a40c3cb8fa1ccc81",
+   "mb": 0.7,
+   "faces": 19217,
+   "flag": false
   }
  },
  {

@@ -53,20 +53,20 @@ function bakeSkins(doc) {
 }
 
 // Жёсткое упрощение: разрешает схлопывать швы и выбрасывать мелкие детали
-function squash(doc, target) {
+function squash(doc, target, err = 0.04) { // err: допустимая ошибка, доля размера (меньше — целее тонкие стволы)
   const k = target / tris(doc);
   for (const m of doc.getRoot().listMeshes()) for (const p of m.listPrimitives()) {
     const I = p.getIndices(), P = p.getAttribute('POSITION'); if (!I || !P || I.getCount() < 300) continue;
-    const [idx] = MeshoptSimplifier.simplify(new Uint32Array(I.getArray()), new Float32Array(P.getArray()), 3, Math.max(60, Math.floor((I.getCount() * k) / 3) * 3), 0.04, ['Prune', 'Permissive']);
+    const [idx] = MeshoptSimplifier.simplify(new Uint32Array(I.getArray()), new Float32Array(P.getArray()), 3, Math.max(60, Math.floor((I.getCount() * k) / 3) * 3), err, ['Prune', 'Permissive']);
     if (idx.length < 3) continue; p.setIndices(doc.createAccessor().setType('SCALAR').setArray(idx).setBuffer(doc.getRoot().listBuffers()[0])); compactPrimitive(p);
   }
 }
-// Обрезка в исходных координатах: круг (x, z, r), нижняя граница y или рамка x0…x1, z0…z1
-function crop(doc, { x = 0, z = 0, r = 1e9, y = -1e9, x0 = -1e9, x1 = 1e9, z0 = -1e9, z1 = 1e9 }) {
+// Обрезка в исходных координатах: круг (x, z, r), границы по высоте y…y1 или рамка x0…x1, z0…z1
+function crop(doc, { x = 0, z = 0, r = 1e9, y = -1e9, y1 = 1e9, x0 = -1e9, x1 = 1e9, z0 = -1e9, z1 = 1e9 }) {
   for (const n of doc.getRoot().listNodes()) { let m = n.getMesh(); if (!m) continue; const W = n.getWorldMatrix();
     const src0 = m; m = src0.clone(); n.setMesh(m); for (const old of m.listPrimitives()) m.removePrimitive(old).addPrimitive(old.clone()); // сетка может быть общей у двух узлов
     for (const p of m.listPrimitives()) { const P = p.getAttribute('POSITION'), I = p.getIndices(), N = P.getCount(), ok = new Uint8Array(N), v = [];
-      for (let i = 0; i < N; i++) { P.getElement(i, v); const q = [0, 1, 2].map((k) => W[k] * v[0] + W[4 + k] * v[1] + W[8 + k] * v[2] + W[12 + k]); ok[i] = q[1] >= y && q[0] >= x0 && q[0] <= x1 && q[2] >= z0 && q[2] <= z1 && Math.hypot(q[0] - x, q[2] - z) <= r; }
+      for (let i = 0; i < N; i++) { P.getElement(i, v); const q = [0, 1, 2].map((k) => W[k] * v[0] + W[4 + k] * v[1] + W[8 + k] * v[2] + W[12 + k]); ok[i] = q[1] >= y && q[1] <= y1 && q[0] >= x0 && q[0] <= x1 && q[2] >= z0 && q[2] <= z1 && Math.hypot(q[0] - x, q[2] - z) <= r; }
       const src = I ? I.getArray() : Uint32Array.from({ length: N }, (_, i) => i), out = []; for (let i = 0; i < src.length; i += 3) if (ok[src[i]] && ok[src[i + 1]] && ok[src[i + 2]]) out.push(src[i], src[i + 1], src[i + 2]);
       p.setIndices(doc.createAccessor().setType('SCALAR').setArray(new Uint32Array(out)).setBuffer(doc.getRoot().listBuffers()[0])); if (out.length) compactPrimitive(p); else m.removePrimitive(p); } }
 }
@@ -83,11 +83,12 @@ function shape(doc) {
 const tris = (doc) => doc.getRoot().listMeshes().flatMap((m) => m.listPrimitives()).reduce((s, p) => s + (p.getIndices()?.getCount() ?? p.getAttribute('POSITION')?.getCount() ?? 0) / 3, 0);
 
 const PROPS = process.argv.includes('--props'); // предметы Poly Haven: уже в метрах, не масштабируем
-async function run(id) {
-  const e = PROPS ? { size: 0 } : exhibits.get(id), dir = `raw/${PROPS ? 'polyhaven' : 'sketchfab'}/${id}`, fix = fixes[id] || {}, TRIS = fix.tris || TRIS0, TEX = fix.tex || TEX0; if (!e) throw new Error('нет в каталоге');
+async function run(id, err) {
+  const e = PROPS ? { size: 0 } : exhibits.get(id), dir = `raw/${PROPS ? 'polyhaven' : 'sketchfab'}/${id}`, fix = { ...fixes[id], ...(err ? { err } : {}) }, TRIS = fix.tris || TRIS0, TEX = fix.tex || TEX0; if (!e) throw new Error('нет в каталоге');
   const file = fs.readdirSync(dir, { recursive: true }).find((f) => /\.(gltf|glb)$/i.test(f)); if (!file) throw new Error('нет gltf');
   const doc = await io.read(path.join(dir, file)), root = doc.getRoot(); doc.setLogger({ debug() {}, info() {}, warn() {}, error: console.error });
   const before = tris(doc);
+  if (fix.pose === 'end') for (const a of root.listAnimations()) for (const c of a.listChannels()) { const n = c.getTargetNode(), o = c.getSampler().getOutput(), v = o.getElement(o.getCount() - 1, []), p = c.getTargetPath(); if (n) p === 'translation' ? n.setTranslation(v) : p === 'rotation' ? n.setRotation(v) : p === 'scale' && n.setScale(v); }
   for (const a of root.listAnimations()) a.dispose();
   bakeSkins(doc);
   const scene = root.getDefaultScene() || root.listScenes()[0];
@@ -119,28 +120,35 @@ async function run(id) {
   if (fix.yaw) { apply(R('y', fix.yaw * deg)); b = getBounds(scene); d = [0, 1, 2].map((i) => b.max[i] - b.min[i]); }
   const s = PROPS || fix.real ? 1 : (fix.size || e.size) / (id === 'v2' || fix.tall ? d[1] : Math.max(d[0], d[2]));
   apply([s, 0, 0, 0, 0, s, 0, 0, 0, 0, s, 0, (-s * (b.min[0] + b.max[0])) / 2, -s * b.min[1], (-s * (b.min[2] + b.max[2])) / 2, 1]);
-  for (const n of root.listNodes()) { const m = n.getMesh(); if (!m) continue; const mm = m.listParents().filter((p) => p.propertyType === 'Node').length > 1 ? m.clone() : m; n.setMesh(mm); transformMesh(mm, n.getMatrix()); n.setMatrix([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]); }
+  let K = null; if (fix.wide || fix.high || fix.span) { const f = shape(doc), kz = fix.span ? fix.span / (s * (b.max[2] - b.min[2])) : fix.wide ? fix.wide / f.sz : 1, ky = fix.high ? fix.high / f.sy : 1; K = [1, 0, 0, 0, 0, ky, 0, 0, 0, 0, kz, 0, 0, 0, 0, 1]; } // (в узел неравный масштаб не записать, идёт сразу в вершины) модель сделана не в пропорции: тянем до настоящих ширины и высоты
+  for (const n of root.listNodes()) { const m = n.getMesh(); if (!m) continue; const mm = m.listParents().filter((p) => p.propertyType === 'Node').length > 1 ? m.clone() : m; n.setMesh(mm); transformMesh(mm, K ? mul(K, n.getMatrix()) : n.getMatrix()); n.setMatrix([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]); }
   for (const m of root.listMaterials()) { // тяжёлые эффекты материалов не нужны
     for (const x of m.listExtensions()) if (!/unlit/i.test(x.extensionName)) m.setExtension(x.extensionName, null);
-    if (fix.paint) m.setBaseColorTexture(null).setBaseColorFactor([...fix.paint, 1]).setMetallicFactor(0.15).setRoughnessFactor(0.72).setMetallicRoughnessTexture(null).setAlphaMode('OPAQUE');
+    if (fix.paint && (!fix.paintRe || new RegExp(fix.paintRe).test(m.getName()))) m.setBaseColorTexture(null).setEmissiveTexture(null).setEmissiveFactor([0, 0, 0]).setBaseColorFactor([...fix.paint, 1]).setMetallicFactor(0.15).setRoughnessFactor(0.72).setMetallicRoughnessTexture(null).setAlphaMode('OPAQUE');
   }
+  const full = getBounds(scene);
   await doc.transform(join({ keepNamed: false }), weld());
   const mid = tris(doc);
   if (mid > TRIS) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio: TRIS / mid, error: 0.002, lockBorder: false }));
-  if (tris(doc) > TRIS * 1.6) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio: (TRIS * 1.3) / tris(doc), error: 0.02 }));
-  if (tris(doc) > TRIS * 1.35) squash(doc, TRIS * 1.2);
+  if (tris(doc) > TRIS * 1.6) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio: (TRIS * 1.3) / tris(doc), error: fix.err || 0.02 }));
+  if (tris(doc) > TRIS * 1.35) squash(doc, TRIS * 1.2, fix.err);
   await doc.transform(prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [TEX, TEX], quality: 82 }), unpartition());
   const after = tris(doc), box = getBounds(scene), body = shape(doc);
+  const lost = [0, 2].some((k) => box.max[k] - box.min[k] < (full.max[k] - full.min[k]) * 0.97); // упрощение съело ствол или крыло: повторяем бережнее
+  if (lost && !(err <= 0.0012)) return run(id, err ? err / 2.5 : 0.006);
   if (!PROPS) { // лёгкая версия для телефона
-    const lite = cloneDocument(doc); lite.setLogger(doc.getLogger());
-    if (after > 15000) await lite.transform(simplify({ simplifier: MeshoptSimplifier, ratio: 15000 / after, error: 0.01 }));
-    if (tris(lite) > 20000) squash(lite, 17000);
+    let lite; for (const e of [undefined, 0.006, 0.0025, 0.001]) { // бережнее, пока не уцелеют ствол и крылья
+      lite = cloneDocument(doc); lite.setLogger(doc.getLogger()); const er = e ?? fix.err;
+      if (after > 15000) await lite.transform(simplify({ simplifier: MeshoptSimplifier, ratio: 15000 / after, error: er || 0.01 }));
+      if (tris(lite) > 20000) squash(lite, 17000, er);
+      const q = getBounds(lite.getRoot().getDefaultScene() || lite.getRoot().listScenes()[0]); if (![0, 2].some((k) => q.max[k] - q.min[k] < (box.max[k] - box.min[k]) * 0.97)) break;
+    }
     await lite.transform(prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [512, 512], quality: 78 }), unpartition(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
     fs.mkdirSync('public/lite', { recursive: true }); await io.write(`public/lite/${id}.glb`, lite);
   }
   await doc.transform(meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
   const out = `public/${PROPS ? 'props' : 'models'}/${id}.glb`; await io.write(out, doc);
-  return { l: box.max[0] - box.min[0], h: box.max[1] - box.min[1], w: box.max[2] - box.min[2], bl: body.sx, bh: body.sy, bw: body.sz, turned, tris: Math.round(after), from: Math.round(before), draws: root.listMeshes().reduce((s, m) => s + m.listPrimitives().length, 0), kb: Math.round(fs.statSync(out).size / 1024) };
+  return { ...(err ? { err } : {}), l: box.max[0] - box.min[0], h: box.max[1] - box.min[1], w: box.max[2] - box.min[2], bl: body.sx, bh: body.sy, bw: body.sz, turned, tris: Math.round(after), from: Math.round(before), draws: root.listMeshes().reduce((s, m) => s + m.listPrimitives().length, 0), kb: Math.round(fs.statSync(out).size / 1024) };
 }
 
 const DIMS = PROPS ? 'public/props/dims.json' : 'public/models/dims.json', part = process.argv.includes('--part') ? process.argv[process.argv.indexOf('--part') + 1] : null;
@@ -148,7 +156,7 @@ let ids = process.argv.slice(2).filter((a, i, all) => a !== '--props' && a !== '
 if (!ids.length) ids = fs.readdirSync('raw/sketchfab').filter((d) => exhibits.has(d) && !exhibits.get(d).hero && !fs.existsSync(`public/models/${d}.glb`) && Date.now() - fs.statSync(`raw/sketchfab/${d}`).mtimeMs > 15000);
 const res = {};
 for (const id of ids) {
-  try { res[id] = await run(id); const r = res[id]; console.log(id.padEnd(12), `${r.l.toFixed(1)}×${r.w.toFixed(1)}×${r.h.toFixed(1)} м`, `${r.from}→${r.tris} тр.`, r.draws, 'матер.', r.kb, 'КБ', r.turned ? `повернул на ${r.turned}°` : ''); }
+  try { res[id] = await run(id); const r = res[id]; console.log(id.padEnd(12), `${r.l.toFixed(1)}×${r.w.toFixed(1)}×${r.h.toFixed(1)} м`, `${r.from}→${r.tris} тр.`, r.draws, 'матер.', r.kb, 'КБ', r.turned ? `повернул на ${r.turned}°` : '', r.err ? `бережно ${r.err}` : ''); }
   catch (e) { console.log(id.padEnd(12), 'ОШИБКА', e.message.slice(0, 160)); }
 }
 const target = part ? `raw/dims-${part}.json` : DIMS;

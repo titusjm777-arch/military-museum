@@ -1,0 +1,6 @@
+// Материалы и анимации исходной модели: node scripts/mats.mjs id …
+import fs from 'fs'; import path from 'path'; import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { MeshoptDecoder } from 'meshoptimizer';
+await MeshoptDecoder.ready; const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
+for (const id of process.argv.slice(2)) { const dir = 'raw/sketchfab/' + id, r = (await io.read(path.join(dir, fs.readdirSync(dir, { recursive: true }).find((f) => /\.(gltf|glb)$/i.test(f))))).getRoot(), T = new Map(); console.log('==', id, 'анимации:', r.listAnimations().map((a) => a.getName() + ' ' + a.listChannels().length).join('; ') || 'нет');
+  for (const m of r.listMeshes()) for (const p of m.listPrimitives()) T.set(p.getMaterial(), (T.get(p.getMaterial()) || 0) + (p.getIndices() || p.getAttribute('POSITION')).getCount() / 3);
+  for (const [m, t] of [...T].sort((a, b) => b[1] - a[1])) console.log(' ', String(t | 0).padStart(7), m?.getName(), m?.getBaseColorFactor().map((x) => +x.toFixed(2)).join(','), m?.getBaseColorTexture() ? 'текстура ' + m.getBaseColorTexture().getSize() : '', 'мет', m?.getMetallicFactor()); }
