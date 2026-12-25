@@ -4,10 +4,12 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 export const BASE = import.meta.env.BASE_URL; // на GitHub Pages сайт лежит в подпапке
 const tl = new THREE.TextureLoader();
+export const touch = matchMedia('(pointer:coarse)').matches; // телефон или планшет
+const TEX = `${BASE}textures/${(localStorage.getItem('quality') || (touch ? 'low' : 'mid')) === 'low' ? 'lite/' : ''}`; // лёгкая графика берёт материалы 512 px
 const cube = new THREE.BoxGeometry(1, 1, 1);
 const cyl = new THREE.CylinderGeometry(0.5, 0.5, 1, 14);
 const disc = new THREE.CylinderGeometry(0.5, 0.5, 1, 48);
-const tex = (n, srgb) => { const t = tl.load(`${BASE}textures/${n}.jpg`); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t; };
+const tex = (n, srgb) => { const t = tl.load(`${TEX}${n}.webp`); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t; };
 
 // Материал с развёрткой по мировым координатам: текстура не тянется на кубиках любого размера
 export function worldMat(name, tile = 3, opt = {}) {
@@ -131,12 +133,12 @@ export function buildWorld(scene, data) {
   for (const sx of [-1, 1]) for (let i = 0; i < 5; i++) { const x = sx * (A.x1 - 9), z = A.z0 + 5 + i * 8.5; b.add(M.pillar, colGeo, x, 0, z, 1, A.h / COL, 1); b.box(M.stone, x - 1.2, x + 1.2, 0, 0.3, z - 1.2, z + 1.2); solids.push([x - 1.2, x + 1.2, z - 1.2, z + 1.2]); }
   dado('z', A.x0, 1, [[A.z0, A.z1]], 3, 1.4); dado('z', A.x1, -1, [[A.z0, A.z1]], 3, 1.4); dado('x', A.z0, 1, [[A.x0, -12], [12, A.x1]], 3, 1.4); dado('x', A.z1, -1, [[A.x0, A.x1]], 1.5, 0);
   frieze(A, 18.3, 2);
-  { const win = new THREE.Shape(); win.moveTo(-3.4, 0); archPath(win, 6.8, 8, 12.5); win.lineTo(3.4, 0); const g = new THREE.ShapeGeometry(win, 14), pj = tl.load(`${BASE}textures/panjara.webp`); pj.wrapS = pj.wrapT = THREE.RepeatWrapping; pj.repeat.set(1 / 3.4, 1 / 3.4); pj.anisotropy = 8;
+  { const win = new THREE.Shape(); win.moveTo(-3.4, 0); archPath(win, 6.8, 8, 12.5); win.lineTo(3.4, 0); const g = new THREE.ShapeGeometry(win, 14), pj = tl.load(`${TEX}panjara.webp`); pj.wrapS = pj.wrapT = THREE.RepeatWrapping; pj.repeat.set(1 / 3.4, 1 / 3.4); pj.anisotropy = 8;
     const lat = new THREE.MeshStandardMaterial({ color: 0x8a5a33, alphaMap: null, map: pj, alphaTest: 0.45, roughness: 0.7 }), rim = new THREE.Path(); rim.moveTo(-3.45, 0); archPath(rim, 6.9, 8, 12.6); rim.lineTo(3.45, 0); rim.lineTo(-3.45, 0); const tube = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(rim.getSpacedPoints(80).map((p) => new THREE.Vector3(p.x, p.y, 0))), 100, 0.16, 6);
     for (const x of [-20, -10, 0, 10, 20]) { b.add(M.sky, g, x, 2.6, A.z1 - 0.04, 1, 1, 1, Math.PI); b.add(lat, g, x, 2.6, A.z1 - 0.16, 1, 1, 1, Math.PI); b.add(M.brass, tube, x, 2.6, A.z1 - 0.12, 1, 1, 1, Math.PI); } }
   portal(0, A.z0, 0, { w: 14, spring: 4.6, apex: 9.4, W: 24, H: 16.2, bw: 1.7, text: 'Музей военной техники', sub: 'от первых танков до пятого поколения', y0: 10.7, y1: 13.8, size: 17 });
   for (const e of [-1, 1]) solids.push(e < 0 ? [-12.8, -7, A.z0, A.z0 + D] : [7, 12.8, A.z0, A.z0 + D]);
-  { const t = tl.load(`${BASE}textures/shamsa.webp`); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; const m = new THREE.Mesh(new THREE.CircleGeometry(12.5, 64).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: t, transparent: true, roughness: 0.4, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.position.y = 0.006; m.receiveShadow = true; scene.add(m); }
+  { const t = tl.load(`${TEX}shamsa.webp`); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; const m = new THREE.Mesh(new THREE.CircleGeometry(12.5, 64).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: t, transparent: true, roughness: 0.4, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); m.position.y = 0.006; m.receiveShadow = true; scene.add(m); }
   flush();
   // галерея
   b.box(M.girih, S.x0, S.x1, -0.2, 0, S.z0 - T, S.z1); roof(S, S.h, M.lamp, M.oyma, M.beam);

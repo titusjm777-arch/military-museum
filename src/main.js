@@ -7,9 +7,9 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-import { buildWorld, addProps, label, BASE } from './world.js';
+import { buildWorld, addProps, label, BASE, touch } from './world.js';
 
-const $ = (s) => document.querySelector(s), touch = matchMedia('(pointer:coarse)').matches; if (touch) document.body.classList.add('touch');
+const $ = (s) => document.querySelector(s); if (touch) document.body.classList.add('touch');
 const Q = { low: { dir: 'lite', dpr: touch ? 1.5 : 1, shadow: 0, near: 45, cap: 14, bloom: false, name: 'Графика: лёгкая' }, mid: { dir: 'models', dpr: 1.25, shadow: 1024, near: 75, cap: 34, bloom: false, name: 'Графика: средняя' }, high: { dir: 'models', dpr: 1.75, shadow: 2048, near: 110, cap: 60, bloom: true, name: 'Графика: высокая' } };
 let quality = localStorage.getItem('quality') || (touch ? 'low' : 'mid');
 
@@ -46,7 +46,7 @@ new HDRLoader().load(BASE + 'textures/hangar.hdr', (t) => { const p = new THREE.
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder), live = new Map(); let busy = 0;
 const ghostMat = new THREE.MeshBasicMaterial({ color: 0x9fb3c4, wireframe: true, transparent: true, opacity: 0.16 }), ghostGeo = new THREE.BoxGeometry(1, 1, 1, 6, 3, 4);
 function ghost(e) { const m = new THREE.Mesh(ghostGeo, ghostMat); m.scale.set(e.l * 0.96, Math.max(0.4, e.h * 0.9), e.w * 0.92); m.position.set(e.x, e.baseY + m.scale.y / 2, e.z); return m; }
-async function fetchModel(id) { const g = (await loader.loadAsync(`${BASE}${Q[quality].dir}/${id}.glb`)).scene; g.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; const m = o.material; if (m.map) m.map.anisotropy = 4; if (m.metalness > 0.9 && !m.metalnessMap) m.metalness = 0.5; } }); return g; }
+async function fetchModel(id, dir = Q[quality].dir) { const g = (await loader.loadAsync(`${BASE}${dir}/${id}.glb`)).scene; g.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; const m = o.material; if (m.map) m.map.anisotropy = 4; if (m.metalness > 0.9 && !m.metalnessMap) m.metalness = 0.5; } }); return g; }
 function free(o) { scene.remove(o); o.traverse((c) => { if (!c.isMesh || c.geometry === ghostGeo) return; c.geometry.dispose(); for (const v of Object.values(c.material)) v?.isTexture && v.dispose(); c.material.dispose(); }); }
 function stream() {
   const q = Q[quality], here = zone();
@@ -76,7 +76,7 @@ function tags(list) {
 
 // ---------- Атриум: памятник Амиру Темуру (скан ташкентского, в натуральную величину) ----------
 document.documentElement.style.setProperty('--band', `url(${new URL(BASE + 'textures/islimi_ui.jpg', document.baseURI).href})`);
-fetchModel('temur').then((g) => { g.position.y = 0.5; g.rotation.y = -Math.PI / 2; g.traverse((o) => { if (!o.isMesh) return; const map = o.material.map; o.material = new THREE.MeshStandardMaterial({ map, roughness: 0.6, color: new THREE.Color(1.6, 1.6, 1.6), emissive: 0xffffff, emissiveIntensity: 0.35, emissiveMap: map }); }); scene.add(g); }).catch((x) => console.error('памятник', x));
+fetchModel('temur', 'models').then((g) => { g.position.y = 0.5; g.rotation.y = -Math.PI / 2; g.traverse((o) => { if (!o.isMesh) return; const map = o.material.map; o.material = new THREE.MeshStandardMaterial({ map, roughness: 0.6, color: new THREE.Color(1.6, 1.6, 1.6), emissive: 0xffffff, emissiveIntensity: 0.35, emissiveMap: map }); }); scene.add(g); }).catch((x) => console.error('памятник', x));
 
 // ---------- Посетитель ----------
 const me = { x: 0, y: 0, z: 17, yaw: 0, pitch: 0, vx: 0, vz: 0, bob: 0, fly: false }, keys = new Set(); let mode = 'start', near = null, orbit = null, look = null;

@@ -1,7 +1,7 @@
 // Узбекский орнамент: рисуем бесшовные плитки векторами и печатаем в текстуры (цвет, рельеф, блеск).
 // node scripts/ornament.mjs
 import sharp from 'sharp';
-const S = 1024, OUT = 'public/textures/';
+const S = 1024, OUT = 'raw/textures/';
 const pt = (cx, cy, r, a) => [cx + r * Math.cos(a), cy + r * Math.sin(a)].map((v) => v.toFixed(2)).join(',');
 const star = (cx, cy, R, n = 8, k = 0.7654, rot = 0) => Array.from({ length: n * 2 }, (_, i) => pt(cx, cy, i % 2 ? R * k : R, rot + (i * Math.PI) / n)).join(' ');
 const poly = (p, fill, stroke = 'none', w = 0, x = '') => `<polygon points="${p}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="miter" ${x}/>`;

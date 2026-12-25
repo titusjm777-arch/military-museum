@@ -6,8 +6,8 @@ const tex={marble:pick(T,['marble_01','marble_tiles']),concrete:pick(T,['concret
 const models=['wooden_military_crate','old_military_crate','ammo_box','metal_jerrycan_green','concrete_road_barrier','cannon_01','modular_chainlink_fence','old_military_compressor','stick_grenade','vintage_radio_transceiver'].filter(n=>M[n]);
 console.log(tex,models);
 const jobs=[]; const add=(u,f)=>jobs.push([u,f]);
-await Promise.all([...Object.entries(tex).filter(([,n])=>n).map(async([k,n])=>{const f=await j(api+'/files/'+n);const d=f.Diffuse||f.diffuse||f.Color,no=f.nor_gl,a=f.arm||f.ARM;add(d['1k'].jpg.url,`public/textures/${k}_d.jpg`);if(no)add(no['1k'].jpg.url,`public/textures/${k}_n.jpg`);if(a)add(a['1k'].jpg.url,`public/textures/${k}_a.jpg`)}),
+await Promise.all([...Object.entries(tex).filter(([,n])=>n).map(async([k,n])=>{const f=await j(api+'/files/'+n);const d=f.Diffuse||f.diffuse||f.Color,no=f.nor_gl,a=f.arm||f.ARM;add(d['1k'].jpg.url,`raw/textures/${k}_d.jpg`);if(no)add(no['1k'].jpg.url,`raw/textures/${k}_n.jpg`);if(a)add(a['1k'].jpg.url,`raw/textures/${k}_a.jpg`)}),
  ...models.map(async n=>{const g=(await j(api+'/files/'+n)).gltf['1k'].gltf;const b=`raw/polyhaven/${n}/`;add(g.url,b+n+'.gltf');for(const[p,i]of Object.entries(g.include)){if(p.includes('..')||path.isAbsolute(p))continue;add(i.url,b+p)}}),
- (async()=>{const f=await j(api+'/files/small_hangar_01');add(f.hdri['1k'].hdr.url,'public/textures/hangar.hdr')})()]);
+ (async()=>{const f=await j(api+'/files/small_hangar_01');add(f.hdri['1k'].hdr.url,'raw/textures/hangar.hdr')})()]);
 let i=0,bytes=0,fail=[];await Promise.all(Array.from({length:10},async()=>{while(i<jobs.length){const[u,f]=jobs[i++];try{const r=await fetch(u,{signal:AbortSignal.timeout(40000)});if(!r.ok)throw new Error(r.status);const b=Buffer.from(await r.arrayBuffer());fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b);bytes+=b.length}catch(e){fail.push(f+' '+e.message)}}}));
 console.log('files',jobs.length,'MB',(bytes/1e6).toFixed(1),'failed',fail);
