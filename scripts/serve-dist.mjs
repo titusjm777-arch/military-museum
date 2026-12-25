@@ -1,0 +1,4 @@
+// Раздаёт собранный сайт из подпапки, как GitHub Pages: node scripts/serve-dist.mjs <папка> [порт]
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const root=path.resolve(process.argv[2]||'dist'),port=+process.argv[3]||5191,T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.jpg':'image/jpeg','.glb':'model/gltf-binary'};
+http.createServer((q,r)=>{let f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!f.startsWith(root)){r.writeHead(403);return r.end()}if(f.endsWith(path.sep))f+='index.html';fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});r.end(b)})}).listen(port,'127.0.0.1',()=>console.log('http://127.0.0.1:'+port));

@@ -1,0 +1,100 @@
+is2|IS-2 tank|^(?!.*zis).*\bis-? ?2\b
+bm13|Katyusha rocket launcher|katyusha|bm-? ?13|катюша
+stug3|StuG III|stug
+jagdpanther|Jagdpanther|jagdpanther
+m3lee|M3 Lee tank|m3 ?(a\d)? ?(lee|grant)|\blee\b|grant
+cromwell|Cromwell tank|cromwell
+7tp|7TP tank|7-? ?tp
+il2|Il-2 Sturmovik|il-? ?2\b|sturmovik|shturmovik
+t55|T-55 tank|t-? ?5[45]
+t62|T-62 tank|t-? ?62
+t64|T-64 tank|t-? ?64
+t72|T-72 tank|t-? ?72
+t80|T-80 tank|t-? ?80
+pt76|PT-76|pt-? ?76
+bmp2|BMP-2|bmp-? ?2
+bmd1|BMD-1|bmd
+btr60|BTR-60|btr-? ?60
+btr80|BTR-80|btr-? ?80
+brdm2|BRDM-2|brdm
+shilka|ZSU-23-4 Shilka|shilka|zsu
+d30|D-30 howitzer|\bd-? ?30
+m48|M48 Patton|m-? ?48
+m60|M60 Patton tank|m-? ?60 ?(a\d|patton|main|mbt|tank)
+m113|M113 APC|m-? ?113
+amx30|AMX-30|amx-? ?30
+type59|Type 59 tank|type-? ?59|t-? ?54
+t90|T-90 tank|t-? ?90
+t14|T-14 Armata|t-? ?14|armata
+tor|Tor M2 missile system|\btor\b|sa-? ?15
+s400|S-400 Triumf|s-? ?[34]00
+abrams|M1A2 Abrams|abrams|m1a[12]
+bradley|M2 Bradley|bradley
+stryker|Stryker M1126|stryker
+humvee|Humvee HMMWV|humvee|hmmwv
+matv|Oshkosh M-ATV|m-? ?atv|mrap|oshkosh
+pzh2000|Panzerhaubitze 2000|pzh|panzerhaubitze
+puma|Puma IFV|puma
+boxer|Boxer MRAV|boxer
+challenger2|Challenger 2 tank|challenger
+warrior|Warrior IFV FV510|warrior|fv-? ?510
+caesar|CAESAR howitzer|caesar
+type90|Type 90 tank Japan|type-? ?(90|10)
+ztz99|Type 99 tank|(type|ztz)-? ?99
+rooikat|Rooikat|rooikat
+tb2|Bayraktar TB2|bayraktar|tb-? ?2
+f104|F-104 Starfighter|f-? ?104|starfighter
+tornado|Panavia Tornado|tornado
+viggen|Saab 37 Viggen|viggen
+j20|J-20 fighter|j-? ?20
+mi8|Mi-8 helicopter|mi-? ?(8|17)
+ka52|Ka-52 Alligator|ka-? ?5[02]
+apache|AH-64 Apache|apache|ah-? ?64
+btr82uz|BTR-82A|btr-? ?8[02]
+matvuz|MRAP vehicle|mrap|m-? ?atv|maxx
+akatsiyauz|2S3 Akatsiya|2s3|akatsiya|2s1|2s19
+mi35uz|Mi-35 helicopter|mi-? ?(24|35)
+su25uz|Su-25|su-? ?25
+cougaruz|Cougar MRAP|cougar|mrap
+t90m|T-90M Proryv|t-? ?90
+t72b3|T-72B3|t-? ?72
+t62m|T-62M|t-? ?62
+bmd4m|BMD-4M|bmd
+btr82a|BTR-82A|btr-? ?8[02]
+smerch|BM-30 Smerch|smerch|bm-? ?30|uragan
+typhoonk|KamAZ Typhoon|typhoon|тайфун
+kamaz|KamAZ military truck|kamaz
+bulat|T-64BM Bulat|t-? ?64|bulat
+oplot|T-84 Oplot|oplot|t-? ?84
+btr4|BTR-4|btr-? ?[43]\b|bucephalus
+leo2ua|Leopard 2A4|leopard ?2
+abramsua|M1A1 Abrams|abrams|m1a[12]
+bradleyua|M2A2 Bradley ODS|bradley
+marderua|Marder IFV|marder
+patriaua|Patria AMV|patria|amv
+maxxpro|International MaxxPro|maxx ?pro
+humveeua|HMMWV M1114|humvee|hmmwv|m1114|m1151
+kozak|Kozak armored vehicle|kozak|козак
+himarsua|HIMARS M142|himars
+mig29ua|MiG-29 Fulcrum|mig-? ?29
+su27ua|Su-27 Flanker|su-? ?27
+su24ua|Su-24 Fencer|su-? ?24
+magura|sea drone USV kamikaze|magura|usv|sea ?baby|naval drone|sea drone
+zbd97|ZBD-04|zbd|zbl|type ?0[48]
+hq9|HQ-9 missile|hq-? ?9|s-? ?300
+z10|Z-10 helicopter|z-? ?1[09]
+h6|Xian H-6|h-? ?6|tu-? ?16
+chonma|North Korean tank|chonma|pokpung|songun|m-?2020|t-? ?62
+koksan|Koksan 170mm|koksan|m-?1978|m-?1989
+mig21kp|MiG-21bis|mig-? ?21
+mig23kp|MiG-23|mig-? ?23
+su7kp|Su-7|su-? ?(7|17|22)\b
+j5kp|MiG-17|mig-? ?17|j-? ?5\b
+fennek|Fennek|fennek
+wiesel|Wiesel|wiesel
+pt91|PT-91 Twardy|pt-? ?91|twardy
+centauro|B1 Centauro|centauro
+ajax|Ajax AFV|ajax
+challenger3|Challenger 3|challenger
+foxhound|Foxhound Ocelot|foxhound|ocelot
+typhoongb|Eurofighter Typhoon RAF|eurofighter|typhoon

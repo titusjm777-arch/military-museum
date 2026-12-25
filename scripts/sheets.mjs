@@ -1,0 +1,10 @@
+import fs from 'fs'; import sharp from 'sharp';
+const [,,inp,outDir]=process.argv; const C=JSON.parse(fs.readFileSync(inp)).filter(e=>e.c.length); fs.mkdirSync(outDir,{recursive:true});
+const W=220,H=124,L=18,R=14; const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const jobs=[];C.forEach((e,r)=>e.c.forEach((c,k)=>jobs.push({r,k,e,c}))); let i=0; const tiles=[]; let fail=0;
+await Promise.all(Array.from({length:12},async()=>{while(i<jobs.length){const j=jobs[i++];try{const b=Buffer.from(await (await fetch(j.c.thumb,{signal:AbortSignal.timeout(15000)})).arrayBuffer());
+ const img=await sharp(b).resize(W,H,{fit:'cover'}).toBuffer(); const s=Math.floor(j.r/R),y=(j.r%R)*(H+L),x=j.k*W;
+ const t=`<svg width="${W}" height="${L}"><rect width="100%" height="100%" fill="#111"/><text x="2" y="13" font-family="Arial" font-size="12" fill="#ff0">${esc((j.k+1)+' '+(j.k?'':'['+j.e.name+'] ')+j.c.name.slice(0,j.k?26:18)+' '+Math.round(j.c.faces/1000)+'k '+Math.round(j.c.mb)+'M')}</text></svg>`;
+ (tiles[s]??=[]).push({input:Buffer.from(t),left:x,top:y},{input:img,left:x,top:y+L});}catch(e){fail++}}}));
+await Promise.all(tiles.map((t,s)=>sharp({create:{width:W*6,height:R*(H+L),channels:3,background:'#222'}}).composite(t).jpeg({quality:82}).toFile(`${outDir}/s${s}.jpg`)));
+console.log('sheets',tiles.length,'tiles',jobs.length,'failed',fail);

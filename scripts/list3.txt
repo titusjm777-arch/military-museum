@@ -1,0 +1,127 @@
+uz|Узбекистан|BTR-82A|BTR-82A|btr-? ?82
+uz|Узбекистан|MaxxPro|MaxxPro MRAP|maxx? ?pro
+uz|Узбекистан|Cougar MRAP|Cougar MRAP|cougar
+uz|Узбекистан|C295|Airbus C295|295
+uz|Узбекистан|Mi-35M|Mi-35M|mi-? ?35
+uz|Узбекистан|Ejder Yalcin|Ejder Yalcin|ejder
+uz|Узбекистан|S-125|S-125 Pechora|s-? ?125|pechora
+uz|Узбекистан|2S1 Gvozdika|2S1 Gvozdika|2s1|gvozdika
+uz|Узбекистан|2S3 Akatsiya|2S3 Akatsiya|2s3|akatsiya
+uz|Узбекистан|AS532 Cougar|Super Puma Cougar helicopter|puma|cougar|as-? ?332|as-? ?532
+uz|Узбекистан|Uzbek|Uzbekistan military|uzbek|o.zbek
+ru|Россия|T-90M|T-90M Proryv|t-? ?90m
+ru|Россия|T-72B3|T-72B3 2016|t-? ?72b
+ru|Россия|T-80BVM|T-80BVM|t-? ?80bvm
+ru|Россия|BMP-3|BMP-3|bmp-? ?3
+ru|Россия|BMD-4M|BMD-4M|bmd-? ?4
+ru|Россия|Kurganets|Kurganets-25|kurganets|bumerang
+ru|Россия|Lancet|Lancet drone ZALA|lancet
+ru|Россия|Orlan-10|Orlan-10 UAV|orlan
+ru|Россия|Su-35S|Su-35S|su-? ?35
+ru|Россия|Ka-52M|Russian Ka-52|ka-? ?52
+ru|Россия|BM-30 Smerch|BM-30 Smerch|smerch|tornado-s|bm-? ?30
+ru|Россия|2S7 Malka|2S7 Pion|2s7|pion|malka
+ru|Россия|Kinzhal|Kinzhal missile|kinzhal
+ru|Россия|Kalibr|Kalibr missile|kalibr|kh-? ?101
+ru|Россия|Buk-M3|Buk missile system|\bbuk\b
+ru|Россия|Typhoon-K|KamAZ Typhoon|typhoon
+ru|Россия|KamAZ|KamAZ military truck|kamaz
+ru|Россия|2S35 Koalitsiya|2S35 Koalitsiya|koalitsiya|2s35
+ru|Россия|FAB-500|FAB-500 UMPK|fab-? ?\d
+ua|Украина|T-64BV UA|Ukrainian T-64BV|t-? ?64
+ua|Украина|T-84 Oplot|T-84 Oplot|oplot|t-? ?84
+ua|Украина|BTR-4|BTR-4 Bucephalus|btr-? ?4
+ua|Украина|Leopard 2A4 UA|Ukrainian Leopard 2|leopard
+ua|Украина|Bradley UA|Ukrainian Bradley|bradley
+ua|Украина|Abrams UA|Ukrainian Abrams|abrams
+ua|Украина|Challenger UA|Ukrainian Challenger 2|challenger
+ua|Украина|HIMARS UA|Ukrainian HIMARS|himars
+ua|Украина|Stryker UA|Ukrainian Stryker|stryker
+ua|Украина|Marder UA|Marder 1A3|marder
+ua|Украина|CV90 UA|Ukrainian CV90|cv-? ?90|strf
+ua|Украина|Krab|AHS Krab|krab
+ua|Украина|Bohdana|2S22 Bohdana|bohdana
+ua|Украина|Archer|Archer artillery system|archer
+ua|Украина|Gepard|Flakpanzer Gepard|gepard
+ua|Украина|IRIS-T|IRIS-T SLM|iris
+ua|Украина|NASAMS|NASAMS|nasams
+ua|Украина|M777 UA|Ukrainian M777|m777
+ua|Украина|Kozak|Kozak armored vehicle|kozak|novator
+ua|Украина|Magura V5|Magura V5 sea drone|magura|usv|sea ?baby
+ua|Украина|FPV|FPV drone kamikaze|fpv
+ua|Украина|Mavic|DJI Mavic 3|mavic
+ua|Украина|Baba Yaga|heavy bomber drone hexacopter|baba|vampire|hexa
+ua|Украина|MiG-29 UA|Ukrainian MiG-29|mig-? ?29
+ua|Украина|Su-25 UA|Ukrainian Su-25|su-? ?25
+ua|Украина|Su-27 UA|Ukrainian Su-27|su-? ?27
+ua|Украина|F-16 UA|Ukrainian F-16|f-? ?16
+ua|Украина|Mi-8 UA|Ukrainian Mi-8|mi-? ?(8|17|24)
+ua|Украина|Neptune|Neptune missile R-360|neptun|r-? ?360
+ua|Украина|ATACMS|ATACMS missile|atacms
+ua|Украина|Storm Shadow|Storm Shadow missile|storm shadow|scalp
+ua|Украина|Javelin|FGM-148 Javelin|javelin
+cn|Китай|Type 96|ZTZ-96|96
+cn|Китай|Type 15|Type 15 light tank China|type ?15|ztq
+cn|Китай|ZBD-04|ZBD-04 IFV|zbd
+cn|Китай|ZBL-08|ZBL-08 Type 08|zbl|type 08
+cn|Китай|PLZ-05|PLZ-05 howitzer|plz
+cn|Китай|PHL-03|PHL-03 PHL-16 rocket|phl
+cn|Китай|DF-41|DF-41 missile|df-? ?41
+cn|Китай|DF-21|DF-21 DF-26 missile launcher|df-? ?(21|26|31|5)
+cn|Китай|DF-17|DF-17 hypersonic|df-? ?17
+cn|Китай|HQ-9|HQ-9 missile|hq-? ?\d
+cn|Китай|J-10|Chengdu J-10|j-? ?10
+cn|Китай|J-16|Shenyang J-16|j-? ?(11|15|16)\b
+cn|Китай|J-35|Shenyang J-35 FC-31|j-? ?(31|35)|fc-? ?31
+cn|Китай|H-6|Xian H-6 bomber|h-? ?6
+cn|Китай|Y-20|Xian Y-20|y-? ?20
+cn|Китай|Z-10|Z-10 helicopter|z-? ?10\b
+cn|Китай|Z-20|Z-20 helicopter|z-? ?(20|9|19)\b
+cn|Китай|Wing Loong|Wing Loong drone|wing loong|ch-? ?(4|5)
+cn|Китай|Mengshi|Dongfeng Mengshi|mengshi|eq2050
+cn|Китай|Type 055|Type 055 destroyer|055|052
+cn|Китай|Liaoning|Chinese aircraft carrier Liaoning Shandong|liaoning|shandong|fujian
+kp|КНДР|Chonma-ho|Chonma-ho North Korea tank|chonma|pokpung|songun
+kp|КНДР|M2020|M2020 North Korean tank|m2020|cheonma|north korea.*tank
+kp|КНДР|Koksan|M1978 Koksan|koksan|m1978
+kp|КНДР|Hwasong-17|Hwasong-17|hwasong|hwasong-? ?1\d
+kp|КНДР|KN-23|KN-23 missile North Korea|kn-? ?\d
+kp|КНДР|North Korea A|North Korean army vehicle|north korea|dprk|kpa
+kp|КНДР|North Korea B|North Korea military|north korea|dprk
+kp|КНДР|MiG-29 KP|MiG-29 North Korea|north korea
+kp|КНДР|MiG-21 KP|MiG-21 North Korea|north korea
+eu|Германия|Leopard 2A7|Leopard 2A7|leopard 2 ?a7
+eu|Германия|KF51 Panther|KF51 Panther|kf-? ?51
+eu|Германия|Lynx KF41|Lynx KF41|lynx
+eu|Германия|Fennek|Fennek|fennek
+eu|Германия|Wiesel|Wiesel|wiesel
+eu|Франция|Jaguar EBRC|EBRC Jaguar|jaguar
+eu|Франция|Griffon|VBMR Griffon|griffon
+eu|Франция|VBCI|VBCI|vbci
+eu|Франция|Charles de Gaulle|Charles de Gaulle aircraft carrier|gaulle
+eu|Польша|PT-91 Twardy|PT-91 Twardy|pt-? ?91|twardy
+eu|Польша|Rosomak|KTO Rosomak|rosomak
+eu|Польша|Borsuk|Borsuk IFV|borsuk
+eu|Швеция|CV90|CV9040 CV90|cv-? ?90|strf
+eu|Швеция|Strv 122|Strv 122|strv ?122
+eu|Италия|Centauro|B1 Centauro|centauro
+eu|Италия|Freccia|VBM Freccia Dardo|freccia|dardo
+eu|Европа|A400M|Airbus A400M|a400
+eu|Европа|NH90|NH90 helicopter|nh-? ?90
+eu|Чехия|Dana|DANA howitzer|\bdana\b
+eu|Чехия|T-72M4 CZ|T-72M4 CZ|t-? ?72m
+gb|Великобритания|Ajax|Ajax armoured vehicle British|ajax
+gb|Великобритания|AS-90|AS-90 howitzer|as-? ?90
+gb|Великобритания|Challenger 3|Challenger 3|challenger
+gb|Великобритания|Scimitar|FV107 Scimitar|scimitar|scorpion
+gb|Великобритания|Jackal|Jackal MWMIK Supacat|jackal|supacat
+gb|Великобритания|Foxhound|Foxhound Ocelot|foxhound|ocelot
+gb|Великобритания|Mastiff|Mastiff PPV British|mastiff
+gb|Великобритания|Land Rover|Land Rover Defender military|land ?rover|snatch|wolf
+gb|Великобритания|Merlin|AW101 Merlin|merlin|aw-? ?101
+gb|Великобритания|Wildcat|AW159 Wildcat Lynx helicopter|wildcat|lynx
+gb|Великобритания|Vulcan|Avro Vulcan|vulcan
+gb|Великобритания|Queen Elizabeth|HMS Queen Elizabeth carrier|queen elizabeth
+gb|Великобритания|Type 45|Type 45 destroyer|type ?45|daring
+gb|Великобритания|Astute|Astute class submarine|astute
+gb|Великобритания|Starstreak|Starstreak NLAW|starstreak|nlaw

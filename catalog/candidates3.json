@@ -1,0 +1,3891 @@
+[
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "BTR-82A",
+  "q": "BTR-82A",
+  "c": [
+   {
+    "uid": "5c10df6da4154042a481fe89fd688fdb",
+    "name": "BTR-82A",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 17867,
+    "mb": 4.2,
+    "likes": 150,
+    "url": "https://sketchfab.com/3d-models/none-5c10df6da4154042a481fe89fd688fdb",
+    "thumb": "https://media.sketchfab.com/models/5c10df6da4154042a481fe89fd688fdb/thumbnails/b5af92a621d4493f88adf5444fceb6fd/f8bc8de694b7475d88a62afd69a89427.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f8643495950446e69ce9ef62e0b2b256",
+    "name": "Syrian BTR-82A",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 48232,
+    "mb": 3.6,
+    "likes": 62,
+    "url": "https://sketchfab.com/3d-models/none-f8643495950446e69ce9ef62e0b2b256",
+    "thumb": "https://media.sketchfab.com/models/f8643495950446e69ce9ef62e0b2b256/thumbnails/75bfd2ac64614f93b4133bce43b21b02/6ae62067eb9145ae8e94981b715ce90c.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f8da79f2c2af49ceb845f26d9454db21",
+    "name": "BTR-82",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 17861,
+    "mb": 4.2,
+    "likes": 50,
+    "url": "https://sketchfab.com/3d-models/none-f8da79f2c2af49ceb845f26d9454db21",
+    "thumb": "https://media.sketchfab.com/models/f8da79f2c2af49ceb845f26d9454db21/thumbnails/7d46e37f9fb4487b9195e7087c2e0519/e52b19bb002d4b6fa2bd6cee0312a1bc.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "71e4bd0aa6e94f179d000b83eedf12ee",
+    "name": "BTR 82",
+    "user": "berber.04gm",
+    "lic": "CC Attribution",
+    "faces": 107901,
+    "mb": 0.9,
+    "likes": 0,
+    "url": "https://sketchfab.com/3d-models/none-71e4bd0aa6e94f179d000b83eedf12ee",
+    "thumb": "https://media.sketchfab.com/models/71e4bd0aa6e94f179d000b83eedf12ee/thumbnails/6450ff6d51854706bcd7241efba162fc/8ef49b812e244abebf9c30b93c564668.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "6226acae68424d99bf03882b245ff7c5",
+    "name": "Low poly BTR 82",
+    "user": "SIpriv",
+    "lic": "CC Attribution",
+    "faces": 21483,
+    "mb": 0.3,
+    "likes": 75,
+    "url": "https://sketchfab.com/3d-models/none-6226acae68424d99bf03882b245ff7c5",
+    "thumb": "https://media.sketchfab.com/models/6226acae68424d99bf03882b245ff7c5/thumbnails/a357b89a13624191a4cf2fb3da8c5164/90012504334146e9bb1a0bd71488a249.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "206c8099ad6548208998fa13ba96e9d0",
+    "name": "BTR-82A Hungarian Amred Forces",
+    "user": "CloudHubOmniTeam",
+    "lic": "CC Attribution",
+    "faces": 159578,
+    "mb": 5.5,
+    "likes": 65,
+    "url": "https://sketchfab.com/3d-models/none-206c8099ad6548208998fa13ba96e9d0",
+    "thumb": "https://media.sketchfab.com/models/206c8099ad6548208998fa13ba96e9d0/thumbnails/0d1e6c0fb4ed46bfac56d2f7a9cf13f5/248650e1e56f4ded8a332d4ed26ec220.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "MaxxPro",
+  "q": "MaxxPro MRAP",
+  "c": [
+   {
+    "uid": "96e1077637f545d8bed38bf3d45f1455",
+    "name": "Ukrainian Maxxpro MRAP (winter)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 89571,
+    "mb": 12.8,
+    "likes": 74,
+    "url": "https://sketchfab.com/3d-models/none-96e1077637f545d8bed38bf3d45f1455",
+    "thumb": "https://media.sketchfab.com/models/96e1077637f545d8bed38bf3d45f1455/thumbnails/93b326f25d0047ae94b051065ab827a6/3732c17c5ca14416994122b32b9a0731.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "Cougar MRAP",
+  "q": "Cougar MRAP",
+  "c": [
+   {
+    "uid": "a1bf781f6e0d4a7ab619dab0aad25095",
+    "name": "KrAZ Cougar",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 10865,
+    "mb": 3.1,
+    "likes": 75,
+    "url": "https://sketchfab.com/3d-models/none-a1bf781f6e0d4a7ab619dab0aad25095",
+    "thumb": "https://media.sketchfab.com/models/a1bf781f6e0d4a7ab619dab0aad25095/thumbnails/df15a4d4fad3410eaffe890ffe813b44/ed4a77fe298649bcaa2b88fe4ad1bb01.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "86d2e493d36c420cacad61f4db3f53b4",
+    "name": "Azov KrAZ Cougar",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 10865,
+    "mb": 3.5,
+    "likes": 51,
+    "url": "https://sketchfab.com/3d-models/none-86d2e493d36c420cacad61f4db3f53b4",
+    "thumb": "https://media.sketchfab.com/models/86d2e493d36c420cacad61f4db3f53b4/thumbnails/245f89f17a9e481d8e70371cd4e6ec49/965df6b6238641c3b6e4b324a7335c6c.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d50ef5188d8748268153b14c292caef4",
+    "name": "OSCE KrAZ Cougar",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 10865,
+    "mb": 4.2,
+    "likes": 42,
+    "url": "https://sketchfab.com/3d-models/none-d50ef5188d8748268153b14c292caef4",
+    "thumb": "https://media.sketchfab.com/models/d50ef5188d8748268153b14c292caef4/thumbnails/e4526efa61824188b40ed95e71433f6f/b77aaea7ec514e24ac0a4761dd893093.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7ff7b54b4f9b40e695a4e2d1ca06f961",
+    "name": "Ukrainian KrAZ Cougar",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 76058,
+    "mb": 4.2,
+    "likes": 42,
+    "url": "https://sketchfab.com/3d-models/none-7ff7b54b4f9b40e695a4e2d1ca06f961",
+    "thumb": "https://media.sketchfab.com/models/7ff7b54b4f9b40e695a4e2d1ca06f961/thumbnails/381de689d41b42428b3d23ddd5a92504/2830e574d4fc40efad323206271ec183.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "6OeILQfjkXsU3l5VUB04HbRH9Pc",
+    "name": "cougar MRAP",
+    "user": "emile.sonneveld",
+    "lic": "CC Attribution",
+    "faces": 11919,
+    "mb": 0.2,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-6OeILQfjkXsU3l5VUB04HbRH9Pc",
+    "thumb": "https://media.sketchfab.com/models/6OeILQfjkXsU3l5VUB04HbRH9Pc/thumbnails/af5908493f334644a11b063d57964545/3a5c1e525042403cb7d00405cd32137b.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "72f7a060769141a38404ed2bab66387e",
+    "name": "Cougar HE mrap",
+    "user": "ammar_ssr",
+    "lic": "CC Attribution",
+    "faces": 147744,
+    "mb": 1.9,
+    "likes": 1,
+    "url": "https://sketchfab.com/3d-models/none-72f7a060769141a38404ed2bab66387e",
+    "thumb": "https://media.sketchfab.com/models/72f7a060769141a38404ed2bab66387e/thumbnails/fbcd3a87481744a9ad90033ad989048b/60ab51a42c2749fda5b9e501ecb7c243.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "C295",
+  "q": "Airbus C295",
+  "c": []
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "Mi-35M",
+  "q": "Mi-35M",
+  "c": [
+   {
+    "uid": "cf353814ef14488599336f752b85d5d4",
+    "name": "Russian Mil Mi-35M",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 74180,
+    "mb": 7.4,
+    "likes": 235,
+    "url": "https://sketchfab.com/3d-models/none-cf353814ef14488599336f752b85d5d4",
+    "thumb": "https://media.sketchfab.com/models/cf353814ef14488599336f752b85d5d4/thumbnails/580692d1954546029a583fb48489716f/7052f50d63624aa7a30ede3d295e5c27.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "da31069c7a614361a4ece92842079969",
+    "name": "Mi-35M (War Thunder)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 131273,
+    "mb": 8.9,
+    "likes": 41,
+    "url": "https://sketchfab.com/3d-models/none-da31069c7a614361a4ece92842079969",
+    "thumb": "https://media.sketchfab.com/models/da31069c7a614361a4ece92842079969/thumbnails/1ac5538239a94aefa7ecfe532bceb330/e33578c575fb4db682e875b8154a7997.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "cbd9799c0a3e4e95afa9f2a0204d764c",
+    "name": "Mi-35M (War Thunder) Ninth Wave",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 214569,
+    "mb": 10,
+    "likes": 39,
+    "url": "https://sketchfab.com/3d-models/none-cbd9799c0a3e4e95afa9f2a0204d764c",
+    "thumb": "https://media.sketchfab.com/models/cbd9799c0a3e4e95afa9f2a0204d764c/thumbnails/f61c71b1fc764e6986abb844fcc7647f/95f5f98379584080937f0d440a50e4aa.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "Ejder Yalcin",
+  "q": "Ejder Yalcin",
+  "c": []
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "S-125",
+  "q": "S-125 Pechora",
+  "c": []
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "2S1 Gvozdika",
+  "q": "2S1 Gvozdika",
+  "c": [
+   {
+    "uid": "dd887247f50c47a3b4d612131e9ef70a",
+    "name": "2S1 Gvozdika (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 46678,
+    "mb": 17,
+    "likes": 6,
+    "url": "https://sketchfab.com/3d-models/none-dd887247f50c47a3b4d612131e9ef70a",
+    "thumb": "https://media.sketchfab.com/models/dd887247f50c47a3b4d612131e9ef70a/thumbnails/b06e03fda3db45838d4cb45bfa8f969b/6b4c046c10d4441ab7f0725f3ec0cc5e.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "2S3 Akatsiya",
+  "q": "2S3 Akatsiya",
+  "c": [
+   {
+    "uid": "cbfb72a9b15b4d7ca3f7350a040641b7",
+    "name": "2S3 Akatsiya",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 20158,
+    "mb": 1.3,
+    "likes": 33,
+    "url": "https://sketchfab.com/3d-models/none-cbfb72a9b15b4d7ca3f7350a040641b7",
+    "thumb": "https://media.sketchfab.com/models/cbfb72a9b15b4d7ca3f7350a040641b7/thumbnails/b0881318b3684eedb40851438b0215d3/33411149c3d84be4a8b3fdcf46754436.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "54bf9d2c9db142d181bfb7f359203ac0",
+    "name": "2S3M Akatsia SPH",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 165605,
+    "mb": 23.5,
+    "likes": 89,
+    "url": "https://sketchfab.com/3d-models/none-54bf9d2c9db142d181bfb7f359203ac0",
+    "thumb": "https://media.sketchfab.com/models/54bf9d2c9db142d181bfb7f359203ac0/thumbnails/eeda7128e2194e949736edb9a62fce4b/fafa488a62884191985d0fdfff270652.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "3df6f262cb5a4aa39dd84e1f8e433948",
+    "name": "2S3 Akatsiya",
+    "user": "SanderWolf",
+    "lic": "CC Attribution",
+    "faces": 25452,
+    "mb": 0.2,
+    "likes": 8,
+    "url": "https://sketchfab.com/3d-models/none-3df6f262cb5a4aa39dd84e1f8e433948",
+    "thumb": "https://media.sketchfab.com/models/3df6f262cb5a4aa39dd84e1f8e433948/thumbnails/189885c0c5c14d0cab17bb2cbd2f0852/65a28fca0b0b458e9b9214f7a9601297.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "b43bddc5d003429691a39d2cac51c582",
+    "name": "2S3 Akatsiya (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 42202,
+    "mb": 17,
+    "likes": 6,
+    "url": "https://sketchfab.com/3d-models/none-b43bddc5d003429691a39d2cac51c582",
+    "thumb": "https://media.sketchfab.com/models/b43bddc5d003429691a39d2cac51c582/thumbnails/041b5d0982154236b11cbb2517b57d2a/a646531680bc4cff9c09216d809d99b7.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "AS532 Cougar",
+  "q": "Super Puma Cougar helicopter",
+  "c": []
+ },
+ {
+  "hall": "uz",
+  "country": "Узбекистан",
+  "name": "Uzbek",
+  "q": "Uzbekistan military",
+  "c": []
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "T-90M",
+  "q": "T-90M Proryv",
+  "c": [
+   {
+    "uid": "e2155840ad704692b66119f8a5274220",
+    "name": "Russian T-90M3",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 22738,
+    "mb": 1.7,
+    "likes": 92,
+    "url": "https://sketchfab.com/3d-models/none-e2155840ad704692b66119f8a5274220",
+    "thumb": "https://media.sketchfab.com/models/e2155840ad704692b66119f8a5274220/thumbnails/2b62fbc9512a4ed190e82656a351f0e9/879c4aeb24a3419cab5fc431d3f981ad.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "546815d36d7a4ed1ba506e39329489dd",
+    "name": "T-90M - Russia",
+    "user": "Mr_Chiko",
+    "lic": "CC Attribution",
+    "faces": 254078,
+    "mb": 28.5,
+    "likes": 22,
+    "url": "https://sketchfab.com/3d-models/none-546815d36d7a4ed1ba506e39329489dd",
+    "thumb": "https://media.sketchfab.com/models/546815d36d7a4ed1ba506e39329489dd/thumbnails/522978684079482687f8b2980e4492b8/3a85203fcbde4014b09260b6e8f3ce8c.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "b948545d1a19488b8b64800e11336fac",
+    "name": "Ukrainian T-90M",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 233201,
+    "mb": 26.7,
+    "likes": 17,
+    "url": "https://sketchfab.com/3d-models/none-b948545d1a19488b8b64800e11336fac",
+    "thumb": "https://media.sketchfab.com/models/b948545d1a19488b8b64800e11336fac/thumbnails/71dd540f0faa45b488ea98e361280703/e68c37565acb4302975f4e1598c17af9.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "edf80065f0ef45d1b1616a0b9350f5b9",
+    "name": "T-90M Proryv (Custom) (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 380607,
+    "mb": 56.6,
+    "likes": 18,
+    "url": "https://sketchfab.com/3d-models/none-edf80065f0ef45d1b1616a0b9350f5b9",
+    "thumb": "https://media.sketchfab.com/thumbnails/4c57687b657445e1b46c83b35e494ad4/448.jpg",
+    "flag": true
+   },
+   {
+    "uid": "578654fe18ce4143b4d26ccf0d60ff33",
+    "name": "T-90M Proryv Main Battle Tank | 3D Model",
+    "user": "Ege",
+    "lic": "CC Attribution",
+    "faces": 477160,
+    "mb": 10.3,
+    "likes": 8,
+    "url": "https://sketchfab.com/3d-models/none-578654fe18ce4143b4d26ccf0d60ff33",
+    "thumb": "https://media.sketchfab.com/models/578654fe18ce4143b4d26ccf0d60ff33/thumbnails/ddc6edf837834e349d21b063fd58dcfa/64c26dc01fac4cf08fc3fb34322f367f.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "T-72B3",
+  "q": "T-72B3 2016",
+  "c": []
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "T-80BVM",
+  "q": "T-80BVM",
+  "c": [
+   {
+    "uid": "bea2e1e1fc944f8f94f6fd02ccf2372a",
+    "name": "T-80BVM obr. 2025",
+    "user": "Elpapuxd73647",
+    "lic": "CC Attribution",
+    "faces": 477368,
+    "mb": 11.4,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-bea2e1e1fc944f8f94f6fd02ccf2372a",
+    "thumb": "https://media.sketchfab.com/models/bea2e1e1fc944f8f94f6fd02ccf2372a/thumbnails/5dc8c12af6514056b6a789afdd9f9852/916ab63cb9914a06907ac3ec704d9d4d.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7271d68367ab40ac989071f583180abf",
+    "name": "T-80BVM-Y",
+    "user": "urastyzh",
+    "lic": "CC Attribution",
+    "faces": 10527,
+    "mb": 0.2,
+    "likes": 0,
+    "url": "https://sketchfab.com/3d-models/none-7271d68367ab40ac989071f583180abf",
+    "thumb": "https://media.sketchfab.com/models/7271d68367ab40ac989071f583180abf/thumbnails/aef09208862a405a8ca9b304ed28b55f/5b3adb2325df4f50831e4c2f07eff6ac.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "19afe7688e5e41329ab62652bdd8d0d2",
+    "name": "T-80BVM Main Battle Tank",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 355374,
+    "mb": 50.8,
+    "likes": 120,
+    "url": "https://sketchfab.com/3d-models/none-19afe7688e5e41329ab62652bdd8d0d2",
+    "thumb": "https://media.sketchfab.com/models/19afe7688e5e41329ab62652bdd8d0d2/thumbnails/274be812e7fa4f9bb06f00f2c56c20e5/df93e9408518419cac97507515399234.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "f54e0807b59f4606a035db0d4dca8c10",
+    "name": "T-80BVM  (War Thunder)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 355374,
+    "mb": 40.1,
+    "likes": 70,
+    "url": "https://sketchfab.com/3d-models/none-f54e0807b59f4606a035db0d4dca8c10",
+    "thumb": "https://media.sketchfab.com/models/f54e0807b59f4606a035db0d4dca8c10/thumbnails/4c95cc2d1d46440eb4e3e56085b8ce56/c61989b4b0724cb282dcef9def341378.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "bef5b0ff5275492789acaadde8bcde42",
+    "name": "T-80BVM Shakar",
+    "user": "fuzion_z3",
+    "lic": "CC Attribution",
+    "faces": 557972,
+    "mb": 47.3,
+    "likes": 22,
+    "url": "https://sketchfab.com/3d-models/none-bef5b0ff5275492789acaadde8bcde42",
+    "thumb": "https://media.sketchfab.com/models/bef5b0ff5275492789acaadde8bcde42/thumbnails/e8ac4279111b40caa5ff92fee07c10b8/58547cd72f2a45e8a3c031b353b0f7ee.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "9b2bc5d30a684ed9947b4dc31fc2e9a3",
+    "name": "T-80BVM (Armored Warfare) (Custom)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 303569,
+    "mb": 47.5,
+    "likes": 21,
+    "url": "https://sketchfab.com/3d-models/none-9b2bc5d30a684ed9947b4dc31fc2e9a3",
+    "thumb": "https://media.sketchfab.com/models/9b2bc5d30a684ed9947b4dc31fc2e9a3/thumbnails/8f504afb4c7a4e19b5a1a36b9d1c4629/47691ca76f044ef3b6a6f08cfd8f1035.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "BMP-3",
+  "q": "BMP-3",
+  "c": [
+   {
+    "uid": "6d619863516f4827b6196bfdd6cd86ed",
+    "name": "Kurganmashzavod BMP-3",
+    "user": "OUTPISTON",
+    "lic": "CC Attribution-NonCommercial-ShareAlike",
+    "faces": 196166,
+    "mb": 14.9,
+    "likes": 45,
+    "url": "https://sketchfab.com/3d-models/none-6d619863516f4827b6196bfdd6cd86ed",
+    "thumb": "https://media.sketchfab.com/models/6d619863516f4827b6196bfdd6cd86ed/thumbnails/f180818778774f8381c9c28b02c6ccd9/bb5a6ed1d1614787bf611d47eb820372.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f96e06ffd52d4689bbc0f80331f835a5",
+    "name": "BMP-3 | High-Quality model",
+    "user": "Scout",
+    "lic": "CC Attribution",
+    "faces": 173428,
+    "mb": 3.2,
+    "likes": 25,
+    "url": "https://sketchfab.com/3d-models/none-f96e06ffd52d4689bbc0f80331f835a5",
+    "thumb": "https://media.sketchfab.com/models/f96e06ffd52d4689bbc0f80331f835a5/thumbnails/77040eb5f4a44857b9e955c8a5adc9b2/80ed19f0d5f04ea590f86473a2aeb3cb.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f37b5e997d8c427d99ce38349c3e6104",
+    "name": "BMP-3",
+    "user": "Karosio",
+    "lic": "CC Attribution-NonCommercial-ShareAlike",
+    "faces": 202264,
+    "mb": 21.1,
+    "likes": 23,
+    "url": "https://sketchfab.com/3d-models/none-f37b5e997d8c427d99ce38349c3e6104",
+    "thumb": "https://media.sketchfab.com/models/f37b5e997d8c427d99ce38349c3e6104/thumbnails/7d89a2d2762142f7bde9b0991257ffb8/00e0df7374b645b6956c59cbb4448328.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f1dbb1dcd27642508d6a19792e2f531d",
+    "name": "BMP-3 (USSR)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 6342,
+    "mb": 3.5,
+    "likes": 17,
+    "url": "https://sketchfab.com/3d-models/none-f1dbb1dcd27642508d6a19792e2f531d",
+    "thumb": "https://media.sketchfab.com/models/f1dbb1dcd27642508d6a19792e2f531d/thumbnails/a167f0918a0841f0a9e28c6bbfc1b641/b36d0b4bb30642bc98e8c5a4ad7c24bf.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "a45b0e7355634b8c8b7e30af416ace73",
+    "name": "BMP-3",
+    "user": "Lampi",
+    "lic": "CC Attribution",
+    "faces": 334625,
+    "mb": 7.1,
+    "likes": 15,
+    "url": "https://sketchfab.com/3d-models/none-a45b0e7355634b8c8b7e30af416ace73",
+    "thumb": "https://media.sketchfab.com/models/a45b0e7355634b8c8b7e30af416ace73/thumbnails/f7b7a95f8471456d8dd6876d2b7ce645/2df5b012a2d648baa97efbf22a13551a.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f7b4eeb904e54f1ca47424f04565b946",
+    "name": "Patria AMV (BMP-3)",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 192497,
+    "mb": 21.8,
+    "likes": 106,
+    "url": "https://sketchfab.com/3d-models/none-f7b4eeb904e54f1ca47424f04565b946",
+    "thumb": "https://media.sketchfab.com/models/f7b4eeb904e54f1ca47424f04565b946/thumbnails/43aa10f556c44881baa11c2f2ac0e721/2ce2b125ef8c40af85502208574fc5ba.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "BMD-4M",
+  "q": "BMD-4M",
+  "c": [
+   {
+    "uid": "5934dbda24724e7996960189457db212",
+    "name": "Russian BMD-4M",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 40747,
+    "mb": 4.8,
+    "likes": 71,
+    "url": "https://sketchfab.com/3d-models/none-5934dbda24724e7996960189457db212",
+    "thumb": "https://media.sketchfab.com/models/5934dbda24724e7996960189457db212/thumbnails/b3d720f9125240038584a4753769623e/b9255b6e831d44f9b3739d55e961ff12.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "b3f97dc7bcf94674abcf25b9a48e3b33",
+    "name": "BMD-4",
+    "user": "CloudHubOmniTeam",
+    "lic": "CC Attribution",
+    "faces": 260355,
+    "mb": 7.2,
+    "likes": 68,
+    "url": "https://sketchfab.com/3d-models/none-b3f97dc7bcf94674abcf25b9a48e3b33",
+    "thumb": "https://media.sketchfab.com/models/b3f97dc7bcf94674abcf25b9a48e3b33/thumbnails/8bd7bebdca8941c3a2d61f2a55753924/a7be4fb5616e4642aaa99f0e2e88f69d.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "55ace0efd5a746c486fe7d32300c9c85",
+    "name": "BMD-4M (War Thunder) (Storm Warning)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 187606,
+    "mb": 23.1,
+    "likes": 32,
+    "url": "https://sketchfab.com/3d-models/none-55ace0efd5a746c486fe7d32300c9c85",
+    "thumb": "https://media.sketchfab.com/models/55ace0efd5a746c486fe7d32300c9c85/thumbnails/862356c54c1344b386f522b2edf3b50a/8c0739b5acb24559915d8eaa360f5546.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Kurganets",
+  "q": "Kurganets-25",
+  "c": [
+   {
+    "uid": "678c19298e6847978d825225f5f26ebe",
+    "name": "Kurganets-25 (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 255603,
+    "mb": 34.8,
+    "likes": 31,
+    "url": "https://sketchfab.com/3d-models/none-678c19298e6847978d825225f5f26ebe",
+    "thumb": "https://media.sketchfab.com/models/678c19298e6847978d825225f5f26ebe/thumbnails/efa512ab33bd4535a1983992f0ae4768/c93c5c7848e14ed18568907fb58e7046.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Lancet",
+  "q": "Lancet drone ZALA",
+  "c": [
+   {
+    "uid": "d8a934c43fd34f9c873ed54c296e2939",
+    "name": "ZALA LANCET",
+    "user": "RotodrelloCompamy",
+    "lic": "CC Attribution",
+    "faces": 16076,
+    "mb": 0.1,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-d8a934c43fd34f9c873ed54c296e2939",
+    "thumb": "https://media.sketchfab.com/models/d8a934c43fd34f9c873ed54c296e2939/thumbnails/488c54f0028948b39b9ce06ed7dd8a5b/737bea5399704dda9859e785bf0e9f25.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Orlan-10",
+  "q": "Orlan-10 UAV",
+  "c": [
+   {
+    "uid": "e2efb223c1814b7291818a9a7b4e80c5",
+    "name": "Orlan-10",
+    "user": "𝙁𝙇𝙄𝙂𝙃𝙏𝘾𝙇𝙐𝘽",
+    "lic": "CC Attribution",
+    "faces": 37636,
+    "mb": 4.9,
+    "likes": 6,
+    "url": "https://sketchfab.com/3d-models/none-e2efb223c1814b7291818a9a7b4e80c5",
+    "thumb": "https://media.sketchfab.com/models/e2efb223c1814b7291818a9a7b4e80c5/thumbnails/d72ccfa0c48c4dcfb4ce2e2730c028f5/f053440a87a64db0819c8ebacd3d166a.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Su-35S",
+  "q": "Su-35S",
+  "c": [
+   {
+    "uid": "41879169786849428f31274a4f8ce70a",
+    "name": "T220 targeting pod (Su-35S)",
+    "user": "xFORTUNAx",
+    "lic": "CC Attribution",
+    "faces": 12736,
+    "mb": 17,
+    "likes": 4,
+    "url": "https://sketchfab.com/3d-models/none-41879169786849428f31274a4f8ce70a",
+    "thumb": "https://media.sketchfab.com/models/41879169786849428f31274a4f8ce70a/thumbnails/488057a32ad84fdfaa9d58d1b49e138f/7f6a29345e87444ba19e57bb6a3cd2e6.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "2cef02834191463b876e3f92651d0e59",
+    "name": "Su-35S",
+    "user": "yichentao1",
+    "lic": "CC Attribution",
+    "faces": 554193,
+    "mb": 11.7,
+    "likes": 1,
+    "url": "https://sketchfab.com/3d-models/none-2cef02834191463b876e3f92651d0e59",
+    "thumb": "https://media.sketchfab.com/models/2cef02834191463b876e3f92651d0e59/thumbnails/23481a3c7bc7498a8e59dfcd00baca24/dcd0ad0886a340fa8b0baeb940ad8658.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "067b831f2efc4091b3a794e0abb314e7",
+    "name": "Su-35S Interior only",
+    "user": "610member",
+    "lic": "CC Attribution",
+    "faces": 443372,
+    "mb": 7.5,
+    "likes": 13,
+    "url": "https://sketchfab.com/3d-models/none-067b831f2efc4091b3a794e0abb314e7",
+    "thumb": "https://media.sketchfab.com/models/067b831f2efc4091b3a794e0abb314e7/thumbnails/c5686794272d4ea7871ff9f62ead7487/c51ad1b5624b4a90b88950a3999ca39c.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "9b65952dbfe540e19e23cda4eb00d697",
+    "name": "Sukhoi Su-35S — 07 red",
+    "user": "mgg8",
+    "lic": "CC0 Public Domain",
+    "faces": 91572,
+    "mb": 1.8,
+    "likes": 4,
+    "url": "https://sketchfab.com/3d-models/none-9b65952dbfe540e19e23cda4eb00d697",
+    "thumb": "https://media.sketchfab.com/models/9b65952dbfe540e19e23cda4eb00d697/thumbnails/fa4656dfb69a44a8a29b11a3eb0f18fd/8dd84e30cd964a2e97478c70e49ace25.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Ka-52M",
+  "q": "Russian Ka-52",
+  "c": [
+   {
+    "uid": "6f29175ef23940fcb4c5364240e169f7",
+    "name": "[PBR] Kamov Ka-52",
+    "user": "Immersive3D",
+    "lic": "CC Attribution",
+    "faces": 21026,
+    "mb": 48,
+    "likes": 134,
+    "url": "https://sketchfab.com/3d-models/none-6f29175ef23940fcb4c5364240e169f7",
+    "thumb": "https://media.sketchfab.com/models/6f29175ef23940fcb4c5364240e169f7/thumbnails/83a492fa67bb47c0ba094c411ec5ae7d/90dfd755f9f848aea48a1bd833ea16f8.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "19c0058929534b699d79b6a2e72cdb42",
+    "name": "Russian Ka-52 \"58 Blue\"",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 168217,
+    "mb": 14.1,
+    "likes": 117,
+    "url": "https://sketchfab.com/3d-models/none-19c0058929534b699d79b6a2e72cdb42",
+    "thumb": "https://media.sketchfab.com/models/19c0058929534b699d79b6a2e72cdb42/thumbnails/117cbefb87114916970b8f5bef14cc90/45f65ee51c4940c884f8912f2414c465.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "a7f227659c1a42ec92ea7329ab1d90d6",
+    "name": "Ka-52",
+    "user": "maddex88",
+    "lic": "CC Attribution",
+    "faces": 85705,
+    "mb": 1.6,
+    "likes": 14,
+    "url": "https://sketchfab.com/3d-models/none-a7f227659c1a42ec92ea7329ab1d90d6",
+    "thumb": "https://media.sketchfab.com/models/a7f227659c1a42ec92ea7329ab1d90d6/thumbnails/3ed5c7d35e9d415cb71954ae229ee690/81aa6bcf5d814c9cb6f4811bd23605be.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "9b31733ceed24be49b2f621487b35ea9",
+    "name": "Russian Ka-52 Alligator",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 20339,
+    "mb": 19.9,
+    "likes": 158,
+    "url": "https://sketchfab.com/3d-models/none-9b31733ceed24be49b2f621487b35ea9",
+    "thumb": "https://media.sketchfab.com/models/9b31733ceed24be49b2f621487b35ea9/thumbnails/a9c63653e3d44b0dad9c5b75d2fd1971/5cb221b48e014889819dc3a077386747.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "1b47fb709d634ea987a3bb1a30c1507b",
+    "name": "Lowpoly Ka-52",
+    "user": "SIpriv",
+    "lic": "CC Attribution",
+    "faces": 18565,
+    "mb": 0.3,
+    "likes": 34,
+    "url": "https://sketchfab.com/3d-models/none-1b47fb709d634ea987a3bb1a30c1507b",
+    "thumb": "https://media.sketchfab.com/models/1b47fb709d634ea987a3bb1a30c1507b/thumbnails/72c2a44dffb840c99450f262f30874be/623fedfdb08944908de0c78227862f79.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "23b96a2ec877415a825052f574c8d04d",
+    "name": "Ka-52 (USSR)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 6137,
+    "mb": 2.1,
+    "likes": 29,
+    "url": "https://sketchfab.com/3d-models/none-23b96a2ec877415a825052f574c8d04d",
+    "thumb": "https://media.sketchfab.com/models/23b96a2ec877415a825052f574c8d04d/thumbnails/0665a878a500446dba070358a3fa0651/66be272800b1478da4f6f7d1dbb33662.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "BM-30 Smerch",
+  "q": "BM-30 Smerch",
+  "c": [
+   {
+    "uid": "0fa4d67b83c74f4b96e01f657860788f",
+    "name": "BM-30 Smerch (USSR)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 6986,
+    "mb": 1.1,
+    "likes": 37,
+    "url": "https://sketchfab.com/3d-models/none-0fa4d67b83c74f4b96e01f657860788f",
+    "thumb": "https://media.sketchfab.com/models/0fa4d67b83c74f4b96e01f657860788f/thumbnails/3e645e8ff84a42b1acad7378c6f17b72/1bf020b0bab143b2a0df0b48e7eacc63.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "36fba6ae49724379bd847d3040737fe4",
+    "name": "BM-30 SMERCH 8X8 (LOW POLY)",
+    "user": "LM3D",
+    "lic": "CC Attribution",
+    "faces": 6808,
+    "mb": 4.5,
+    "likes": 37,
+    "url": "https://sketchfab.com/3d-models/none-36fba6ae49724379bd847d3040737fe4",
+    "thumb": "https://media.sketchfab.com/models/36fba6ae49724379bd847d3040737fe4/thumbnails/202e1d436b77419786633fe9266e6288/cabf511f7fe543658d398a87d7f66dce.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "dac1ee1eeae04770a3d4cdff83351d6c",
+    "name": "Low poly Bm 30 Smerch",
+    "user": "SIpriv",
+    "lic": "CC Attribution",
+    "faces": 24902,
+    "mb": 0.4,
+    "likes": 13,
+    "url": "https://sketchfab.com/3d-models/none-dac1ee1eeae04770a3d4cdff83351d6c",
+    "thumb": "https://media.sketchfab.com/models/dac1ee1eeae04770a3d4cdff83351d6c/thumbnails/1471346c9776413785704a5dd773d442/ee41c39470f24897abb21fe0c777b0e8.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "2S7 Malka",
+  "q": "2S7 Pion",
+  "c": []
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Kinzhal",
+  "q": "Kinzhal missile",
+  "c": [
+   {
+    "uid": "faa04177a19c4d938f85484ac8c8b891",
+    "name": "Mig-31 Hardpoint for Kinzhal Missile",
+    "user": "guifly",
+    "lic": "CC Attribution",
+    "faces": 5192,
+    "mb": 0.2,
+    "likes": 10,
+    "url": "https://sketchfab.com/3d-models/none-faa04177a19c4d938f85484ac8c8b891",
+    "thumb": "https://media.sketchfab.com/models/faa04177a19c4d938f85484ac8c8b891/thumbnails/dfa023301ee44c5895880f5d661defb1/efee8d605f884385a3f4fc65d25e17af.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "fe4d4f2d98f845ecb4e75ef5fcf255fe",
+    "name": "Kh-47M2 Kinzhal Missile (Low Poly, Textured)",
+    "user": "xFORTUNAx",
+    "lic": "CC Attribution",
+    "faces": 5172,
+    "mb": 7.7,
+    "likes": 2,
+    "url": "https://sketchfab.com/3d-models/none-fe4d4f2d98f845ecb4e75ef5fcf255fe",
+    "thumb": "https://media.sketchfab.com/models/fe4d4f2d98f845ecb4e75ef5fcf255fe/thumbnails/84623d804b9e452990d03600147060f6/657018254ab348c7ac675e36035a4b9a.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Kalibr",
+  "q": "Kalibr missile",
+  "c": [
+   {
+    "uid": "63fc0ac8032c42e3bfd3e548192d5a9c",
+    "name": "Sizzler SS-N-27 Kalibr 3M-54",
+    "user": "mmickel",
+    "lic": "CC Attribution",
+    "faces": 6635,
+    "mb": 4.9,
+    "likes": 47,
+    "url": "https://sketchfab.com/3d-models/none-63fc0ac8032c42e3bfd3e548192d5a9c",
+    "thumb": "https://media.sketchfab.com/models/63fc0ac8032c42e3bfd3e548192d5a9c/thumbnails/a16d591eaa3040808ece29e8722a5511/d5707cf2fabe4760bf61b825b366c363.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Buk-M3",
+  "q": "Buk missile system",
+  "c": [
+   {
+    "uid": "7663f9fca2ce485da8c0fafcf2d40d10",
+    "name": "BUK Missile System",
+    "user": "azlan",
+    "lic": "CC Attribution",
+    "faces": 49002,
+    "mb": 3.6,
+    "likes": 72,
+    "url": "https://sketchfab.com/3d-models/none-7663f9fca2ce485da8c0fafcf2d40d10",
+    "thumb": "https://media.sketchfab.com/models/7663f9fca2ce485da8c0fafcf2d40d10/thumbnails/0e42713a9a1a4f7cbfdf57f74cd64f26/256x144.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "923878eda87a4b28bae10799023086c5",
+    "name": "Buk-M3 9K317 SAM",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 291419,
+    "mb": 34.1,
+    "likes": 92,
+    "url": "https://sketchfab.com/3d-models/none-923878eda87a4b28bae10799023086c5",
+    "thumb": "https://media.sketchfab.com/models/923878eda87a4b28bae10799023086c5/thumbnails/9a0fbcf8ebc544d1893cfdffee29e6e6/a55415e6093842feabba8fbc3deb9f91.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "Typhoon-K",
+  "q": "KamAZ Typhoon",
+  "c": [
+   {
+    "uid": "7917e553c5cd4ccaa64629fa025c1fbf",
+    "name": "Russian KamAZ-63968 Typhoon",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 25002,
+    "mb": 1,
+    "likes": 104,
+    "url": "https://sketchfab.com/3d-models/none-7917e553c5cd4ccaa64629fa025c1fbf",
+    "thumb": "https://media.sketchfab.com/models/7917e553c5cd4ccaa64629fa025c1fbf/thumbnails/d17531f8b1614387b4d88a5286c749dc/274f0d5f1fed4909a928908dd5295f85.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "0ed95f01f14b4121a5802aac36c33b86",
+    "name": "Kamaz Typhoon",
+    "user": "dugito03",
+    "lic": "CC Attribution",
+    "faces": 31358,
+    "mb": 8.3,
+    "likes": 16,
+    "url": "https://sketchfab.com/3d-models/none-0ed95f01f14b4121a5802aac36c33b86",
+    "thumb": "https://media.sketchfab.com/models/0ed95f01f14b4121a5802aac36c33b86/thumbnails/b61da509b0604d78aef82d2129fbb005/907ca97d1b0d4e58bdcd134c32a70faf.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "be101615c0e24fb287a3667475fd2bdb",
+    "name": "KamAZ Typhoon-K",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 61578,
+    "mb": 17.2,
+    "likes": 101,
+    "url": "https://sketchfab.com/3d-models/none-be101615c0e24fb287a3667475fd2bdb",
+    "thumb": "https://media.sketchfab.com/models/be101615c0e24fb287a3667475fd2bdb/thumbnails/31aa10fb69164226ada0c8e8719e2fbf/1ea9067d18514ab593a7047c73b9a5f0.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "58f838e78a004a3c9eaa311e76d8c6bd",
+    "name": "Kamaz typhoon",
+    "user": "ROIF",
+    "lic": "CC Attribution",
+    "faces": 15336,
+    "mb": 0.5,
+    "likes": 27,
+    "url": "https://sketchfab.com/3d-models/none-58f838e78a004a3c9eaa311e76d8c6bd",
+    "thumb": "https://media.sketchfab.com/models/58f838e78a004a3c9eaa311e76d8c6bd/thumbnails/f775d30a31124bc7be8dc151ce51d1a7/1277559629ce4da79614ad75e35b51c7.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "16f587943340491ab543cd6872b62532",
+    "name": "Kamaz Typhoon low poly",
+    "user": "Lertys245",
+    "lic": "CC Attribution",
+    "faces": 21488,
+    "mb": 1.7,
+    "likes": 21,
+    "url": "https://sketchfab.com/3d-models/none-16f587943340491ab543cd6872b62532",
+    "thumb": "https://media.sketchfab.com/models/16f587943340491ab543cd6872b62532/thumbnails/313f656173af48aba603ac617316f26b/a1872b72d9574b24af547636327ce392.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "KamAZ",
+  "q": "KamAZ military truck",
+  "c": [
+   {
+    "uid": "501381652ed74aeba73e1dd123acebb4",
+    "name": "Kamaz-4310",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 17648,
+    "mb": 2.6,
+    "likes": 127,
+    "url": "https://sketchfab.com/3d-models/none-501381652ed74aeba73e1dd123acebb4",
+    "thumb": "https://media.sketchfab.com/models/501381652ed74aeba73e1dd123acebb4/thumbnails/bfe12625cb24417c858518668d69941a/64a4a352b803426a8fc4e8c669d0dd10.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7917e553c5cd4ccaa64629fa025c1fbf",
+    "name": "Russian KamAZ-63968 Typhoon",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 25002,
+    "mb": 1,
+    "likes": 104,
+    "url": "https://sketchfab.com/3d-models/none-7917e553c5cd4ccaa64629fa025c1fbf",
+    "thumb": "https://media.sketchfab.com/models/7917e553c5cd4ccaa64629fa025c1fbf/thumbnails/d17531f8b1614387b4d88a5286c749dc/274f0d5f1fed4909a928908dd5295f85.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7da12f4bbf8c45889b507c9c2c515b28",
+    "name": "Kamaz_4310",
+    "user": "trystyrobot",
+    "lic": "CC Attribution",
+    "faces": 64198,
+    "mb": 33.9,
+    "likes": 91,
+    "url": "https://sketchfab.com/3d-models/none-7da12f4bbf8c45889b507c9c2c515b28",
+    "thumb": "https://media.sketchfab.com/models/7da12f4bbf8c45889b507c9c2c515b28/thumbnails/086bd4bbc8584505b133b5456bd1b9cf/5140ebb52e06472cb9bf7eddedf6b0c3.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "326a0fc70fd1470085b85e2486ca32bc",
+    "name": "KamAZ-5340",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 66203,
+    "mb": 8.5,
+    "likes": 79,
+    "url": "https://sketchfab.com/3d-models/none-326a0fc70fd1470085b85e2486ca32bc",
+    "thumb": "https://media.sketchfab.com/models/326a0fc70fd1470085b85e2486ca32bc/thumbnails/6f27630f94f24719aba123309e41fb8a/ef2a200f9ca844bc9613be30bf1d4062.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f908d5d003ac4836bf70ef0b70349741",
+    "name": "Kamaz-435029 Patrul-A",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 31173,
+    "mb": 5.5,
+    "likes": 67,
+    "url": "https://sketchfab.com/3d-models/none-f908d5d003ac4836bf70ef0b70349741",
+    "thumb": "https://media.sketchfab.com/models/f908d5d003ac4836bf70ef0b70349741/thumbnails/09e7eceb52334928945ab922f9bb3784/ec38d489288a42c2b80ec30f649635dc.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "33ff887ee873499aa9d2c0e13ba6ac6b",
+    "name": "Russian KamAZ-5350 (Rosgvardiya)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 11722,
+    "mb": 0.7,
+    "likes": 61,
+    "url": "https://sketchfab.com/3d-models/none-33ff887ee873499aa9d2c0e13ba6ac6b",
+    "thumb": "https://media.sketchfab.com/models/33ff887ee873499aa9d2c0e13ba6ac6b/thumbnails/8435e3830cd842a98fc5cd90baff20bd/f4d6395b79e94e7fb56c8c53c00e7d34.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "2S35 Koalitsiya",
+  "q": "2S35 Koalitsiya",
+  "c": [
+   {
+    "uid": "0913a2db376c4aabba22e5d978e8f6c8",
+    "name": "2S35 Koalitsiya Prototype test vehicle Pre 2002",
+    "user": "CloudHubOmniTeam",
+    "lic": "CC Attribution",
+    "faces": 448379,
+    "mb": 11.2,
+    "likes": 90,
+    "url": "https://sketchfab.com/3d-models/none-0913a2db376c4aabba22e5d978e8f6c8",
+    "thumb": "https://media.sketchfab.com/models/0913a2db376c4aabba22e5d978e8f6c8/thumbnails/e47252b3d4124b0dacba91cf376d3d97/16e5bd04dd1a4380bced6e9f6a500287.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "3eca311886834cccb5235865bc46291f",
+    "name": "2S35 Koalitsiya-SV",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 102895,
+    "mb": 9.6,
+    "likes": 168,
+    "url": "https://sketchfab.com/3d-models/none-3eca311886834cccb5235865bc46291f",
+    "thumb": "https://media.sketchfab.com/models/3eca311886834cccb5235865bc46291f/thumbnails/223817d2846c430e879f037e7a8b0bf1/f32fc31def744b059958a85976685623.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ru",
+  "country": "Россия",
+  "name": "FAB-500",
+  "q": "FAB-500 UMPK",
+  "c": [
+   {
+    "uid": "0406e870949f4c4183085ed8028aef6e",
+    "name": "FAB-500 M-62 with UMPK Glide Kit — Animated",
+    "user": "xFORTUNAx",
+    "lic": "CC Attribution",
+    "faces": 3312,
+    "mb": 4.6,
+    "likes": 8,
+    "url": "https://sketchfab.com/3d-models/none-0406e870949f4c4183085ed8028aef6e",
+    "thumb": "https://media.sketchfab.com/models/0406e870949f4c4183085ed8028aef6e/thumbnails/44a014b7f0f34957b2c9bd86167871dc/2315a24f602c4df680f852492fcb188e.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "T-64BV UA",
+  "q": "Ukrainian T-64BV",
+  "c": [
+   {
+    "uid": "5c0157b462aa4984a3c822046dbde981",
+    "name": "T-64BM1M",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 16205,
+    "mb": 9.2,
+    "likes": 54,
+    "url": "https://sketchfab.com/3d-models/none-5c0157b462aa4984a3c822046dbde981",
+    "thumb": "https://media.sketchfab.com/models/5c0157b462aa4984a3c822046dbde981/thumbnails/cdcbcd955b3e40bdbc03c3acf4f79633/8be5e151bfe34b3aab4cb8859b83c61e.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "b3335dc5e0d744c5988f06f976a41bf4",
+    "name": "Ukrainian T-64BM Bulat",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 15969,
+    "mb": 5.8,
+    "likes": 47,
+    "url": "https://sketchfab.com/3d-models/none-b3335dc5e0d744c5988f06f976a41bf4",
+    "thumb": "https://media.sketchfab.com/models/b3335dc5e0d744c5988f06f976a41bf4/thumbnails/0b966850163d4eed890ebe802581ac6f/3969642a7f834db8b50a574abb904709.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "04383128628d4c62b3ff3f352944a298",
+    "name": "T-64BM Bulat",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 32098,
+    "mb": 4.7,
+    "likes": 43,
+    "url": "https://sketchfab.com/3d-models/none-04383128628d4c62b3ff3f352944a298",
+    "thumb": "https://media.sketchfab.com/models/04383128628d4c62b3ff3f352944a298/thumbnails/39a0d971d2f0499982a226e168ad199c/1772b903b80e4786bb7e3e51a2486e73.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "a444ed7e3cbf4df99cbd5031eddffca6",
+    "name": "Ukrainian T-64BV (Donbass War)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 40699,
+    "mb": 10,
+    "likes": 31,
+    "url": "https://sketchfab.com/3d-models/none-a444ed7e3cbf4df99cbd5031eddffca6",
+    "thumb": "https://media.sketchfab.com/models/a444ed7e3cbf4df99cbd5031eddffca6/thumbnails/14dd01f8fa9b4a37b87949a3888d28bd/f514d82885b6489d82247747f78a0357.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "ca3fc6daf73b49f5bd13f0573c9c6401",
+    "name": "T-64BV - USSR",
+    "user": "unhappy_nation",
+    "lic": "CC Attribution",
+    "faces": 243400,
+    "mb": 7.3,
+    "likes": 24,
+    "url": "https://sketchfab.com/3d-models/none-ca3fc6daf73b49f5bd13f0573c9c6401",
+    "thumb": "https://media.sketchfab.com/models/ca3fc6daf73b49f5bd13f0573c9c6401/thumbnails/1818eb7f40054b87b0c61537aa816caf/3ecc1c453e764b1fa936d774dbfc2ccd.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d569b97040f74a66bfc705a3c8ae0831",
+    "name": "T-64BV - USSR",
+    "user": "unhappy_nation",
+    "lic": "CC Attribution",
+    "faces": 26554,
+    "mb": 5.6,
+    "likes": 19,
+    "url": "https://sketchfab.com/3d-models/none-d569b97040f74a66bfc705a3c8ae0831",
+    "thumb": "https://media.sketchfab.com/models/d569b97040f74a66bfc705a3c8ae0831/thumbnails/a6db79b772ec43009d1012caf9005321/d7b443288d594638b88af6d2a2340fb4.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "T-84 Oplot",
+  "q": "T-84 Oplot",
+  "c": [
+   {
+    "uid": "a65fb99334d24373982c70dbc27c3255",
+    "name": "T-84BM with cope cage armor",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 28377,
+    "mb": 5.8,
+    "likes": 66,
+    "url": "https://sketchfab.com/3d-models/none-a65fb99334d24373982c70dbc27c3255",
+    "thumb": "https://media.sketchfab.com/models/a65fb99334d24373982c70dbc27c3255/thumbnails/80d19209b2a140feaf97d849f1f81b92/6638640d2a114b3099844fe2481d159e.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "18d8148b39404bc19dfbf73433a877dd",
+    "name": "Ukrainian T-84BM Oplot-M",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 18993,
+    "mb": 4.6,
+    "likes": 34,
+    "url": "https://sketchfab.com/3d-models/none-18d8148b39404bc19dfbf73433a877dd",
+    "thumb": "https://media.sketchfab.com/models/18d8148b39404bc19dfbf73433a877dd/thumbnails/ffe5e8e6ba7b47eb89e9d64b01792199/14566c57583a49f7b9fa3e605e6f62c7.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "35b9558228aa417bb65edc2de8e01af6",
+    "name": "T-84 Oplot",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 12281,
+    "mb": 1.4,
+    "likes": 25,
+    "url": "https://sketchfab.com/3d-models/none-35b9558228aa417bb65edc2de8e01af6",
+    "thumb": "https://media.sketchfab.com/models/35b9558228aa417bb65edc2de8e01af6/thumbnails/3ca820f4eed141f7b736abfc7c00ed66/c6a12d208c9641a394cb14207491322e.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d3ae9b2bafe74c62a41fe321cf3c453e",
+    "name": "Ukranian Tank T-84 Oplot",
+    "user": "pon",
+    "lic": "CC Attribution",
+    "faces": 12364,
+    "mb": 0.3,
+    "likes": 15,
+    "url": "https://sketchfab.com/3d-models/none-d3ae9b2bafe74c62a41fe321cf3c453e",
+    "thumb": "https://media.sketchfab.com/models/d3ae9b2bafe74c62a41fe321cf3c453e/thumbnails/e8deae9d019e4c348105e00391993f12/ee31a8f894f743dab781cf1c682304f7.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "ff9093434d95427f888f8390418efe1c",
+    "name": "T-84BM - Ukraine",
+    "user": "Mr_Chiko",
+    "lic": "CC Attribution",
+    "faces": 152301,
+    "mb": 36.4,
+    "likes": 8,
+    "url": "https://sketchfab.com/3d-models/none-ff9093434d95427f888f8390418efe1c",
+    "thumb": "https://media.sketchfab.com/models/ff9093434d95427f888f8390418efe1c/thumbnails/3bed16b5328241ad8e2a47fd2aa9a4bb/bf0d1b7ae55f43a982efcf3db6b775df.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "98c26e7d386c466e982ec81e89d42b06",
+    "name": "T-84 OPLOT(LOW POLY)",
+    "user": "LM3D",
+    "lic": "CC Attribution",
+    "faces": 12412,
+    "mb": 36.1,
+    "likes": 77,
+    "url": "https://sketchfab.com/3d-models/none-98c26e7d386c466e982ec81e89d42b06",
+    "thumb": "https://media.sketchfab.com/models/98c26e7d386c466e982ec81e89d42b06/thumbnails/3437defc022b48b6a5d2391ae3dbe5aa/cdf9e305b5844c799f93fb3472920e03.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "BTR-4",
+  "q": "BTR-4 Bucephalus",
+  "c": [
+   {
+    "uid": "9033160ccdd6469c9b5f4221c18c827c",
+    "name": "BTR-4E Bucephalus",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 39421,
+    "mb": 10.8,
+    "likes": 78,
+    "url": "https://sketchfab.com/3d-models/none-9033160ccdd6469c9b5f4221c18c827c",
+    "thumb": "https://media.sketchfab.com/models/9033160ccdd6469c9b5f4221c18c827c/thumbnails/36171123d7e3495dbda69f665d4ce082/e5bcbbe3fc7a4dbd80067681cde0e74f.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "7e02baafff6b45f89d411e4f6182f1c5",
+    "name": "BTR-4MV (Cut content)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 13629,
+    "mb": 3.9,
+    "likes": 12,
+    "url": "https://sketchfab.com/3d-models/none-7e02baafff6b45f89d411e4f6182f1c5",
+    "thumb": "https://media.sketchfab.com/models/7e02baafff6b45f89d411e4f6182f1c5/thumbnails/c4599e22e6664f33ba7ca6e327f87840/119c9f352ca04101b710cada68d94e17.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Leopard 2A4 UA",
+  "q": "Ukrainian Leopard 2",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Bradley UA",
+  "q": "Ukrainian Bradley",
+  "c": [
+   {
+    "uid": "accfcb705d794fa3a47d008d98d6607e",
+    "name": "Ukrainian M2A3 Bradley",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 11879,
+    "mb": 1.7,
+    "likes": 52,
+    "url": "https://sketchfab.com/3d-models/none-accfcb705d794fa3a47d008d98d6607e",
+    "thumb": "https://media.sketchfab.com/models/accfcb705d794fa3a47d008d98d6607e/thumbnails/b5f6e022318a465697aae1866e028f3d/80bc7578cafa47b78ac6e14f0ee266d5.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Abrams UA",
+  "q": "Ukrainian Abrams",
+  "c": [
+   {
+    "uid": "9e35599ee5b7443db7055221772fdf50",
+    "name": "Ukrainian M1A2 Abrams",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 4650,
+    "mb": 4.1,
+    "likes": 30,
+    "url": "https://sketchfab.com/3d-models/none-9e35599ee5b7443db7055221772fdf50",
+    "thumb": "https://media.sketchfab.com/models/9e35599ee5b7443db7055221772fdf50/thumbnails/524936529801432daa05f3d19b88125d/fe4c48192a3041b19f0e7a620ad9287a.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Challenger UA",
+  "q": "Ukrainian Challenger 2",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "HIMARS UA",
+  "q": "Ukrainian HIMARS",
+  "c": [
+   {
+    "uid": "9335f45a54e74ffea9301acf17615630",
+    "name": "M142 HIMARS | FREE MODEL",
+    "user": "Denys Cherkasov",
+    "lic": "CC Attribution",
+    "faces": 80826,
+    "mb": 20.7,
+    "likes": 80,
+    "url": "https://sketchfab.com/3d-models/none-9335f45a54e74ffea9301acf17615630",
+    "thumb": "https://media.sketchfab.com/models/9335f45a54e74ffea9301acf17615630/thumbnails/74e80e58888c4764bf70039b75c87645/1b6a39ca9c6f482cbc779f323b36177d.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "95d255cd685e4cc5afc35ba5f58679d4",
+    "name": "Ukrainian M142 HIMARS",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 22534,
+    "mb": 5.7,
+    "likes": 70,
+    "url": "https://sketchfab.com/3d-models/none-95d255cd685e4cc5afc35ba5f58679d4",
+    "thumb": "https://media.sketchfab.com/models/95d255cd685e4cc5afc35ba5f58679d4/thumbnails/dc9f037139b94437ae24124dbd87cc94/e6cc5c21fc44417bb1bd7c56453a4d22.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "556d8480601d4c95ae0cf19a9c6fd296",
+    "name": "M-142 Himars",
+    "user": "pon",
+    "lic": "CC Attribution",
+    "faces": 593114,
+    "mb": 16.1,
+    "likes": 0,
+    "url": "https://sketchfab.com/3d-models/none-556d8480601d4c95ae0cf19a9c6fd296",
+    "thumb": "https://media.sketchfab.com/models/556d8480601d4c95ae0cf19a9c6fd296/thumbnails/151a6f5c43d149d18ede573916bd32d0/d6a1c372c8614939820a31b619078a2f.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Stryker UA",
+  "q": "Ukrainian Stryker",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Marder UA",
+  "q": "Marder 1A3",
+  "c": [
+   {
+    "uid": "53238479325448fcb158e5ea58568e38",
+    "name": "MARDER 1A3 INFANTRY COMBAT VEHICLE",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 33005,
+    "mb": 0.8,
+    "likes": 104,
+    "url": "https://sketchfab.com/3d-models/none-53238479325448fcb158e5ea58568e38",
+    "thumb": "https://media.sketchfab.com/models/53238479325448fcb158e5ea58568e38/thumbnails/59455ea491e345d8901c5464c71c4358/4a67e92aafbb45e9b12743ed04e8becf.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "123777ee18464c74b10adb71093f2983",
+    "name": "Marder 1A3",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 15933,
+    "mb": 7.4,
+    "likes": 32,
+    "url": "https://sketchfab.com/3d-models/none-123777ee18464c74b10adb71093f2983",
+    "thumb": "https://media.sketchfab.com/models/123777ee18464c74b10adb71093f2983/thumbnails/e3e98ff8cfa047a782d6cfc4d23b9f03/ddeb3521a6e7476e99b36d8dc466dd17.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "0897f55d01a24fca9577d3d8a8579aac",
+    "name": "Marder 1A3 | High-Quality model",
+    "user": "Scout",
+    "lic": "CC Attribution",
+    "faces": 199616,
+    "mb": 3.9,
+    "likes": 19,
+    "url": "https://sketchfab.com/3d-models/none-0897f55d01a24fca9577d3d8a8579aac",
+    "thumb": "https://media.sketchfab.com/models/0897f55d01a24fca9577d3d8a8579aac/thumbnails/47d1f6cfd181480090ccc5d8d779b811/cd825ddbd52946f2802a31948e9658ce.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "42ec9739505f44ffae803aae121d1cc4",
+    "name": "Marder 1A3 enkel poly W.I.P",
+    "user": "Malcolm Hopper",
+    "lic": "CC Attribution",
+    "faces": 14442,
+    "mb": 0.3,
+    "likes": 1,
+    "url": "https://sketchfab.com/3d-models/none-42ec9739505f44ffae803aae121d1cc4",
+    "thumb": "https://media.sketchfab.com/models/42ec9739505f44ffae803aae121d1cc4/thumbnails/d218ad28f0c34a389fd2fe98f045038d/917b6ce82e6b459498c9d63ef0173d0e.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d4df840369e7486a852871dd312a06a3",
+    "name": "Ukrainian Marder 1A3",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 201280,
+    "mb": 26.8,
+    "likes": 65,
+    "url": "https://sketchfab.com/3d-models/none-d4df840369e7486a852871dd312a06a3",
+    "thumb": "https://media.sketchfab.com/models/d4df840369e7486a852871dd312a06a3/thumbnails/1f556dc472274a0fa54be35a6b5da0c3/315ecac835db4ebe9c36ec5f23b4ab9a.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "CV90 UA",
+  "q": "Ukrainian CV90",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Krab",
+  "q": "AHS Krab",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Bohdana",
+  "q": "2S22 Bohdana",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Archer",
+  "q": "Archer artillery system",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Gepard",
+  "q": "Flakpanzer Gepard",
+  "c": [
+   {
+    "uid": "d74b1291d89a4948901e195b4b1f21b3",
+    "name": "Krauss-Maffei Flakpanzer Gepard 1A2",
+    "user": "OUTPISTON",
+    "lic": "CC Attribution-NonCommercial-ShareAlike",
+    "faces": 210081,
+    "mb": 19.2,
+    "likes": 66,
+    "url": "https://sketchfab.com/3d-models/none-d74b1291d89a4948901e195b4b1f21b3",
+    "thumb": "https://media.sketchfab.com/models/d74b1291d89a4948901e195b4b1f21b3/thumbnails/dfdb0ad2be5d4d6097fb1a7f65b00c95/76146b2fe376434e9f0fb5b933025187.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "e4a76617f98e49d6bf86ca4d06dbd0ee",
+    "name": "Flakepanzer Gepard Model",
+    "user": "Boagnnnnnnnnnnnnnnnnnn",
+    "lic": "CC Attribution",
+    "faces": 325748,
+    "mb": 2.9,
+    "likes": 39,
+    "url": "https://sketchfab.com/3d-models/none-e4a76617f98e49d6bf86ca4d06dbd0ee",
+    "thumb": "https://media.sketchfab.com/models/e4a76617f98e49d6bf86ca4d06dbd0ee/thumbnails/6d490d551d294e12822ecac4136f6322/13f6f5090f84407da5593bc69128a922.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "43746c9ec4a64f8d9a30db81b82843bd",
+    "name": "Flakpanzer Gepard | High-Quality model",
+    "user": "Scout",
+    "lic": "CC Attribution",
+    "faces": 142040,
+    "mb": 2.5,
+    "likes": 29,
+    "url": "https://sketchfab.com/3d-models/none-43746c9ec4a64f8d9a30db81b82843bd",
+    "thumb": "https://media.sketchfab.com/models/43746c9ec4a64f8d9a30db81b82843bd/thumbnails/aa9e8deb78414e4d9e211135713bf9d7/28c1318cdcc1472880eb97ab9491453a.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "075867bb1a954f88bcb1a93e994e5308",
+    "name": "2DAE02 Vanmassenhove Bruce Flakpanzer gepard",
+    "user": "Bruce_Vanmassenhove",
+    "lic": "CC Attribution",
+    "faces": 5344,
+    "mb": 31.1,
+    "likes": 5,
+    "url": "https://sketchfab.com/3d-models/none-075867bb1a954f88bcb1a93e994e5308",
+    "thumb": "https://media.sketchfab.com/models/075867bb1a954f88bcb1a93e994e5308/thumbnails/70c687aca69c4e64909bfddb3ab23a86/6acf0abff41b4b069d19059f8936d3c2.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7da5c6ae936d4d578c7f15daeffe415d",
+    "name": "flakepanzer_gepard_model",
+    "user": "chasewebb",
+    "lic": "CC Attribution",
+    "faces": 301887,
+    "mb": 2.9,
+    "likes": 4,
+    "url": "https://sketchfab.com/3d-models/none-7da5c6ae936d4d578c7f15daeffe415d",
+    "thumb": "https://media.sketchfab.com/models/7da5c6ae936d4d578c7f15daeffe415d/thumbnails/e7cfb24b54154a309fa80f9fddb53f5a/c8464e08ff604f0d90bbf5b5f35a6db7.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "3be39f68a70f4de6aec8d684322a8887",
+    "name": "Flakpanzer Gepard turret",
+    "user": "Bruce_Vanmassenhove",
+    "lic": "CC Attribution",
+    "faces": 482944,
+    "mb": 7.3,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-3be39f68a70f4de6aec8d684322a8887",
+    "thumb": "https://media.sketchfab.com/models/3be39f68a70f4de6aec8d684322a8887/thumbnails/611f5c0616ff4f5c918b4e21070dca41/d969de39fea6469c82b2b06db3006604.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "IRIS-T",
+  "q": "IRIS-T SLM",
+  "c": [
+   {
+    "uid": "b82295a01dad456cbf5fb9a179badcdb",
+    "name": "IRIS-T SLM/TADS (War Thunder) Leviathans",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 293426,
+    "mb": 19.8,
+    "likes": 48,
+    "url": "https://sketchfab.com/3d-models/none-b82295a01dad456cbf5fb9a179badcdb",
+    "thumb": "https://media.sketchfab.com/models/b82295a01dad456cbf5fb9a179badcdb/thumbnails/630daee46c1747beb576b8d455b0eac8/20372c051ece490fb38cd01e6827860e.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "NASAMS",
+  "q": "NASAMS",
+  "c": [
+   {
+    "uid": "5fb34fab137c430988fd5642a3b87db3",
+    "name": "Nasams 1 Surface-to-Air Missile System",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 3114,
+    "mb": 9.4,
+    "likes": 113,
+    "url": "https://sketchfab.com/3d-models/none-5fb34fab137c430988fd5642a3b87db3",
+    "thumb": "https://media.sketchfab.com/models/5fb34fab137c430988fd5642a3b87db3/thumbnails/0313a20ca999422983b0fa91779ad57b/2d9d812ad1524eba984816c802fc26d5.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "3cd0c368823c420c9a2c5d7c49cdd5e6",
+    "name": "US NASAMS 3 (TEL) (War Thunder) Line of Contact",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 319617,
+    "mb": 23.7,
+    "likes": 44,
+    "url": "https://sketchfab.com/3d-models/none-3cd0c368823c420c9a2c5d7c49cdd5e6",
+    "thumb": "https://media.sketchfab.com/models/3cd0c368823c420c9a2c5d7c49cdd5e6/thumbnails/4812581d46394580b99263c4794d4145/903d5057f0204a6bb46d274eb039485b.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "d6af5de3ee5d46d4b1d66883061da2c7",
+    "name": "NASAMS 3 (TEL) (War Thunder) Line Of Contact",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 319617,
+    "mb": 23.4,
+    "likes": 41,
+    "url": "https://sketchfab.com/3d-models/none-d6af5de3ee5d46d4b1d66883061da2c7",
+    "thumb": "https://media.sketchfab.com/models/d6af5de3ee5d46d4b1d66883061da2c7/thumbnails/dbe4bfcebefa4957aebaf9cbc4da1544/21698139c77141559267ceaad6655600.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "79039efeee784a6fbe0492343e5c3e4b",
+    "name": "US NASAMS 3 (TADS) (War Thunder) Line of Contact",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 196896,
+    "mb": 17.3,
+    "likes": 40,
+    "url": "https://sketchfab.com/3d-models/none-79039efeee784a6fbe0492343e5c3e4b",
+    "thumb": "https://media.sketchfab.com/models/79039efeee784a6fbe0492343e5c3e4b/thumbnails/3d0aad0b10934874bfcfdbcb020473c2/049fe532e0774cedbb0ff270382e1433.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "f12625b6ea2346ddb0f405ff6558a742",
+    "name": "NASAMS 3 (TADS) (War Thunder) Line Of Contact",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 196896,
+    "mb": 17.2,
+    "likes": 34,
+    "url": "https://sketchfab.com/3d-models/none-f12625b6ea2346ddb0f405ff6558a742",
+    "thumb": "https://media.sketchfab.com/models/f12625b6ea2346ddb0f405ff6558a742/thumbnails/9e0903b473fa497d897a28a391262439/e6f672dacfaa468498168727109cdb16.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "cfebef3005a743f0885fdc6f7b8bd9e9",
+    "name": "NASAMS AMRAAM Launcher (Textured)",
+    "user": "xFORTUNAx",
+    "lic": "CC Attribution",
+    "faces": 37326,
+    "mb": 23.7,
+    "likes": 8,
+    "url": "https://sketchfab.com/3d-models/none-cfebef3005a743f0885fdc6f7b8bd9e9",
+    "thumb": "https://media.sketchfab.com/models/cfebef3005a743f0885fdc6f7b8bd9e9/thumbnails/7aad2531c2594ba3b2b8cc6583a4095f/336465bc2814446db429ddc766edf667.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "M777 UA",
+  "q": "Ukrainian M777",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Kozak",
+  "q": "Kozak armored vehicle",
+  "c": [
+   {
+    "uid": "66e0dce99ab449d1b10bef7186fafcaa",
+    "name": "Ukrainian Kozak-5 (Kursk operation)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 49692,
+    "mb": 33,
+    "likes": 81,
+    "url": "https://sketchfab.com/3d-models/none-66e0dce99ab449d1b10bef7186fafcaa",
+    "thumb": "https://media.sketchfab.com/models/66e0dce99ab449d1b10bef7186fafcaa/thumbnails/65a3e1e1f7ad43edadadbc5bae20d56b/3ca754f713384dfd84f6f0ffd20bfcd8.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "6d80f2e9d08f4a6e8c72526c7dc91c0e",
+    "name": "Kozak-2M1",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 202435,
+    "mb": 44.6,
+    "likes": 74,
+    "url": "https://sketchfab.com/3d-models/none-6d80f2e9d08f4a6e8c72526c7dc91c0e",
+    "thumb": "https://media.sketchfab.com/models/6d80f2e9d08f4a6e8c72526c7dc91c0e/thumbnails/d7df503371ff47f0a2e1391095f9aaac/a4ae3f22d22545aaaa6a7f3b1b998010.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d3a59ee955e543f78f160ef2f7b31a7c",
+    "name": "Ukrainian Kozak-5",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 34593,
+    "mb": 2.2,
+    "likes": 50,
+    "url": "https://sketchfab.com/3d-models/none-d3a59ee955e543f78f160ef2f7b31a7c",
+    "thumb": "https://media.sketchfab.com/models/d3a59ee955e543f78f160ef2f7b31a7c/thumbnails/a46608d7085f4ca88ffdb546c413144c/7a762acf5f08447fae9bfb859de10f38.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "ee8ca62a7f674a28aadc203525a6b57e",
+    "name": "Ukrainain Kozak-2M1",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 37011,
+    "mb": 2.2,
+    "likes": 38,
+    "url": "https://sketchfab.com/3d-models/none-ee8ca62a7f674a28aadc203525a6b57e",
+    "thumb": "https://media.sketchfab.com/models/ee8ca62a7f674a28aadc203525a6b57e/thumbnails/c533eda6fbb04effac857df88dc5689d/5f292d4a16ee445188d4e3204501c51e.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "223fe1f034f84b60b6883e22d0b4c46d",
+    "name": "Ukrainian Kozak-2",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 499899,
+    "mb": 24.6,
+    "likes": 30,
+    "url": "https://sketchfab.com/3d-models/none-223fe1f034f84b60b6883e22d0b4c46d",
+    "thumb": "https://media.sketchfab.com/models/223fe1f034f84b60b6883e22d0b4c46d/thumbnails/c3887cbe0f924e99aeec6bb6ba5efba0/554b6b92f1ff466d8bfefa158f327b91.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "85574c76996b471d9e0e342eca30a436",
+    "name": "Low poly Ukrainian Kozak-2",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 4572,
+    "mb": 0.1,
+    "likes": 44,
+    "url": "https://sketchfab.com/3d-models/none-85574c76996b471d9e0e342eca30a436",
+    "thumb": "https://media.sketchfab.com/models/85574c76996b471d9e0e342eca30a436/thumbnails/eab7d5ce827844c099c81209b994a5f3/6c1f2898818c48c880eb295550f503c1.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Magura V5",
+  "q": "Magura V5 sea drone",
+  "c": [
+   {
+    "uid": "f0058b5a8d7f4dd3b8911f2aad3adcfc",
+    "name": "Magura V5 USV",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 4558,
+    "mb": 0.2,
+    "likes": 17,
+    "url": "https://sketchfab.com/3d-models/none-f0058b5a8d7f4dd3b8911f2aad3adcfc",
+    "thumb": "https://media.sketchfab.com/models/f0058b5a8d7f4dd3b8911f2aad3adcfc/thumbnails/bfdd7a2f3def4dce819fa2fbbd621522/3e7ef7c981204d1da64d356fdf54d251.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "FPV",
+  "q": "FPV drone kamikaze",
+  "c": [
+   {
+    "uid": "87f5bbb5b08641b782bc084ddd4082a7",
+    "name": "FPV kamikaze drone Low-poly",
+    "user": "Kvasovich",
+    "lic": "CC Attribution",
+    "faces": 24460,
+    "mb": 5.8,
+    "likes": 54,
+    "url": "https://sketchfab.com/3d-models/none-87f5bbb5b08641b782bc084ddd4082a7",
+    "thumb": "https://media.sketchfab.com/models/87f5bbb5b08641b782bc084ddd4082a7/thumbnails/0e059fd5eb5b4fefb18309412947e1e7/28a698c4247a4b099decec4847bb4626.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "cd3a5d5aef7041d7a324fe1939cd5e54",
+    "name": "Realistic FPV Kamikaze Drone",
+    "user": "loundzzz",
+    "lic": "CC Attribution",
+    "faces": 24994,
+    "mb": 22.2,
+    "likes": 23,
+    "url": "https://sketchfab.com/3d-models/none-cd3a5d5aef7041d7a324fe1939cd5e54",
+    "thumb": "https://media.sketchfab.com/models/cd3a5d5aef7041d7a324fe1939cd5e54/thumbnails/473045860af84b84ab2e5938000913b5/d69a1900a92343f592007531188f176a.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "4c8c3dc239a8483c8053f8ce7515441b",
+    "name": "[Tripo] Tail FPV Optic Fibre Drone",
+    "user": "LINE-O",
+    "lic": "CC Attribution",
+    "faces": 216610,
+    "mb": 18.4,
+    "likes": 15,
+    "url": "https://sketchfab.com/3d-models/none-4c8c3dc239a8483c8053f8ce7515441b",
+    "thumb": "https://media.sketchfab.com/models/4c8c3dc239a8483c8053f8ce7515441b/thumbnails/800fc2a68d404e6e9dd1316b8438df41/8168d9f9333d47c2b25c335677381d3c.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "3344e3a42fa44d7dbb4eeef8118d0ad0",
+    "name": "Tripo FPV Goggles",
+    "user": "LINE-O",
+    "lic": "CC Attribution",
+    "faces": 344374,
+    "mb": 19.8,
+    "likes": 15,
+    "url": "https://sketchfab.com/3d-models/none-3344e3a42fa44d7dbb4eeef8118d0ad0",
+    "thumb": "https://media.sketchfab.com/models/3344e3a42fa44d7dbb4eeef8118d0ad0/thumbnails/fb302f9b03014f16989cd58179ae405a/7207a00831b941b489d8536eb3666462.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "9c0bf39fc237471ab6b236b8ef56a45f",
+    "name": "[Tripo] Long FPV Optic Fibre Drone",
+    "user": "LINE-O",
+    "lic": "CC Attribution",
+    "faces": 78516,
+    "mb": 15.5,
+    "likes": 13,
+    "url": "https://sketchfab.com/3d-models/none-9c0bf39fc237471ab6b236b8ef56a45f",
+    "thumb": "https://media.sketchfab.com/models/9c0bf39fc237471ab6b236b8ef56a45f/thumbnails/e733006f9ed3489bb56910247ebde84c/51149d2f3d144a118c5cf763d015fdfb.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d23bd2c197314a7db5d9e24aba91eff6",
+    "name": "FPV drone",
+    "user": "XEPCOH_552",
+    "lic": "CC Attribution",
+    "faces": 15348,
+    "mb": 4.8,
+    "likes": 12,
+    "url": "https://sketchfab.com/3d-models/none-d23bd2c197314a7db5d9e24aba91eff6",
+    "thumb": "https://media.sketchfab.com/models/d23bd2c197314a7db5d9e24aba91eff6/thumbnails/2d75efe1fd6147708630cc09d2486257/ea14674409434bc89ddd6d1c0dfced96.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Mavic",
+  "q": "DJI Mavic 3",
+  "c": [
+   {
+    "uid": "c5a5abae1dea468ab73b1bdc7d616fa6",
+    "name": "DJI Mavic 3",
+    "user": "llirikslon",
+    "lic": "CC Attribution",
+    "faces": 127011,
+    "mb": 12.5,
+    "likes": 134,
+    "url": "https://sketchfab.com/3d-models/none-c5a5abae1dea468ab73b1bdc7d616fa6",
+    "thumb": "https://media.sketchfab.com/models/c5a5abae1dea468ab73b1bdc7d616fa6/thumbnails/ac7ad7b1d92942ab9216e8929c79c166/dcf47a1b2c874530866e45116b8d38cf.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "60d4a042a6eb4a1e944b1af2d4e9368b",
+    "name": "Mavic 3 Cine",
+    "user": "aurumjuda747",
+    "lic": "CC Attribution",
+    "faces": 127011,
+    "mb": 12.5,
+    "likes": 71,
+    "url": "https://sketchfab.com/3d-models/none-60d4a042a6eb4a1e944b1af2d4e9368b",
+    "thumb": "https://media.sketchfab.com/models/60d4a042a6eb4a1e944b1af2d4e9368b/thumbnails/a375c5dcf8e349519cddb8f106394c68/3c894d2eb80f4fcea6bf41a77a34266e.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "e380b27d1c2d40c485f60a0c73bb874d",
+    "name": "DJI Mavic 3 on a drone landing pad",
+    "user": "Eyes On Ukraine",
+    "lic": "CC Attribution",
+    "faces": 140690,
+    "mb": 54.5,
+    "likes": 8,
+    "url": "https://sketchfab.com/3d-models/none-e380b27d1c2d40c485f60a0c73bb874d",
+    "thumb": "https://media.sketchfab.com/models/e380b27d1c2d40c485f60a0c73bb874d/thumbnails/068cd5a031ef4350bd4842c185ba2175/678258b4268e4014aee08faa02511c1a.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Baba Yaga",
+  "q": "heavy bomber drone hexacopter",
+  "c": [
+   {
+    "uid": "f49e65781b32465c86841617e82fcae7",
+    "name": "Vampire UAV (BabaYaga)",
+    "user": "Karosio",
+    "lic": "CC Attribution-NonCommercial-ShareAlike",
+    "faces": 16254,
+    "mb": 3.8,
+    "likes": 45,
+    "url": "https://sketchfab.com/3d-models/none-f49e65781b32465c86841617e82fcae7",
+    "thumb": "https://media.sketchfab.com/models/f49e65781b32465c86841617e82fcae7/thumbnails/a7a205583c3247799983879ebb558270/1a08d084ca5547488e9edd631e9f925b.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "MiG-29 UA",
+  "q": "Ukrainian MiG-29",
+  "c": [
+   {
+    "uid": "57add1417a334b5a823ff263f92e1e9a",
+    "name": "fighter -MIG 29 Black night",
+    "user": "Denys Cherkasov",
+    "lic": "CC Attribution",
+    "faces": 191418,
+    "mb": 9.2,
+    "likes": 33,
+    "url": "https://sketchfab.com/3d-models/none-57add1417a334b5a823ff263f92e1e9a",
+    "thumb": "https://media.sketchfab.com/models/57add1417a334b5a823ff263f92e1e9a/thumbnails/d25b59b5c73c46a28587d674a2520245/af557bf7bc414b42b35890aa1b722f5d.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f53fae12952b43d8b6cc5b7af6576da5",
+    "name": "MiG-29 \"Ukrainian Falcons\"",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 375638,
+    "mb": 18.7,
+    "likes": 26,
+    "url": "https://sketchfab.com/3d-models/none-f53fae12952b43d8b6cc5b7af6576da5",
+    "thumb": "https://media.sketchfab.com/models/f53fae12952b43d8b6cc5b7af6576da5/thumbnails/49a056c4e5c8480386bdc8e73043d40c/921c370ab19943c9995dbe8582b01c4d.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "34afffebbf494ff281b5c2b00d03ad65",
+    "name": "MiG-29 Fighter Of The Ukrainian Air Force",
+    "user": "pon",
+    "lic": "CC Attribution",
+    "faces": 179472,
+    "mb": 3.8,
+    "likes": 6,
+    "url": "https://sketchfab.com/3d-models/none-34afffebbf494ff281b5c2b00d03ad65",
+    "thumb": "https://media.sketchfab.com/models/34afffebbf494ff281b5c2b00d03ad65/thumbnails/2b49e7fb16a448b8a8034eee8c53c3b1/8e17c631b0f94f3c90e57b93f48880da.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "cf0c0d3e8494460b8e4d9c579550d656",
+    "name": "Ghost of Kiev MiG-29",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 375638,
+    "mb": 24.6,
+    "likes": 31,
+    "url": "https://sketchfab.com/3d-models/none-cf0c0d3e8494460b8e4d9c579550d656",
+    "thumb": "https://media.sketchfab.com/models/cf0c0d3e8494460b8e4d9c579550d656/thumbnails/5f50df5ff37f458d9ddd63295df56a85/2904ea3905aa4b43b54cdd0c7cc34274.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "15201bfce51f46cdaddb28957acfac1c",
+    "name": "Ukrainian MiG-29MU1 (pixel)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 375638,
+    "mb": 20.3,
+    "likes": 24,
+    "url": "https://sketchfab.com/3d-models/none-15201bfce51f46cdaddb28957acfac1c",
+    "thumb": "https://media.sketchfab.com/models/15201bfce51f46cdaddb28957acfac1c/thumbnails/ec818ece938e4867a98274aeff4baa54/f36ffa61e5314f02a47305e7c61bbb63.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "6dad8b61907e4886b8b70f645008274c",
+    "name": "Mikoyan MiG-29 \"Fulcrum\"",
+    "user": "ETAN798",
+    "lic": "CC Attribution",
+    "faces": 4596,
+    "mb": 2.8,
+    "likes": 12,
+    "url": "https://sketchfab.com/3d-models/none-6dad8b61907e4886b8b70f645008274c",
+    "thumb": "https://media.sketchfab.com/models/6dad8b61907e4886b8b70f645008274c/thumbnails/7fb2f299a0304dfabd3f1bbdf042f5a5/323a2c9292e542ad848aa1be693c30f9.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Su-25 UA",
+  "q": "Ukrainian Su-25",
+  "c": [
+   {
+    "uid": "cf0fbad64705408aa472dc29bd8455d0",
+    "name": "Ukrainian Su-25M1 (modern)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 83950,
+    "mb": 2.4,
+    "likes": 37,
+    "url": "https://sketchfab.com/3d-models/none-cf0fbad64705408aa472dc29bd8455d0",
+    "thumb": "https://media.sketchfab.com/models/cf0fbad64705408aa472dc29bd8455d0/thumbnails/388894e183b64acba5e8088fc347e9cc/41dee29b8cf74621919779fe00015fe2.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7f342eea807e48b9bd9f0ef1e6913c5f",
+    "name": "Ukrainian Su-25M2 (combat markings)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 6594,
+    "mb": 1.4,
+    "likes": 24,
+    "url": "https://sketchfab.com/3d-models/none-7f342eea807e48b9bd9f0ef1e6913c5f",
+    "thumb": "https://media.sketchfab.com/models/7f342eea807e48b9bd9f0ef1e6913c5f/thumbnails/d75832a0701a4710967e04689feb09ae/c597a58b8ec949169f1d2cd8265dbe37.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "1e8042c7018548358af885a28294ec40",
+    "name": "Ukrainian Su-25 Frogfoot (old)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 5475,
+    "mb": 0.6,
+    "likes": 42,
+    "url": "https://sketchfab.com/3d-models/none-1e8042c7018548358af885a28294ec40",
+    "thumb": "https://media.sketchfab.com/models/1e8042c7018548358af885a28294ec40/thumbnails/111f7909da2c4e2cb6aecba11525b54a/cc9b0087075b49a8a51ac79a28a084c4.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "c96f73960f124ab7a22184008c33ea7c",
+    "name": "Ukrainian Su-25M (pixel)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 410911,
+    "mb": 15.3,
+    "likes": 36,
+    "url": "https://sketchfab.com/3d-models/none-c96f73960f124ab7a22184008c33ea7c",
+    "thumb": "https://media.sketchfab.com/models/c96f73960f124ab7a22184008c33ea7c/thumbnails/b15fd8e52bcf4aef96c1325b6819941c/268a0459cb5f4c15ab047068b30ad08f.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "a17e07be737b4d0c8d359949662a90a9",
+    "name": "Low poly Ukrainian Su-25M",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 74522,
+    "mb": 3.9,
+    "likes": 23,
+    "url": "https://sketchfab.com/3d-models/none-a17e07be737b4d0c8d359949662a90a9",
+    "thumb": "https://media.sketchfab.com/models/a17e07be737b4d0c8d359949662a90a9/thumbnails/a8d056fd0ff3488c84f059c16db19ff3/8bad5dcc37be41fbaf57f2df5215cc4e.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Su-27 UA",
+  "q": "Ukrainian Su-27",
+  "c": [
+   {
+    "uid": "a1fa957a39bb4f3db8bb669c2dd6afdb",
+    "name": "Ukrainian Su-27B",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 5978,
+    "mb": 5,
+    "likes": 47,
+    "url": "https://sketchfab.com/3d-models/none-a1fa957a39bb4f3db8bb669c2dd6afdb",
+    "thumb": "https://media.sketchfab.com/models/a1fa957a39bb4f3db8bb669c2dd6afdb/thumbnails/b300b2753f6f47c4a37b90d556a26f69/0de5a34455d5459b9eee9a37e2b8336a.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "5813f1fd45f74e97bb4a147f6db1de3c",
+    "name": "Ukrainian Su-27P (RIAT 1996)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 438886,
+    "mb": 65.2,
+    "likes": 30,
+    "url": "https://sketchfab.com/3d-models/none-5813f1fd45f74e97bb4a147f6db1de3c",
+    "thumb": "https://media.sketchfab.com/models/5813f1fd45f74e97bb4a147f6db1de3c/thumbnails/d4cc72c9f6dc449899fcf0a9f8fa8571/f7d35d13a65740deb533bbc2370b4c65.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "00bdea860d71406ba5b70ff58447b46c",
+    "name": "Ukrainian Su-27S1M \"Grey Ghost\"",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 438886,
+    "mb": 31.3,
+    "likes": 23,
+    "url": "https://sketchfab.com/3d-models/none-00bdea860d71406ba5b70ff58447b46c",
+    "thumb": "https://media.sketchfab.com/models/00bdea860d71406ba5b70ff58447b46c/thumbnails/b8f37c529e954e8586d86e1d35204d77/37a49609245f461398c84425ea370412.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "332c0e857b0b4d568ce576644a7e2839",
+    "name": "Ukrainian Su-27P1M",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 438886,
+    "mb": 38.2,
+    "likes": 19,
+    "url": "https://sketchfab.com/3d-models/none-332c0e857b0b4d568ce576644a7e2839",
+    "thumb": "https://media.sketchfab.com/models/332c0e857b0b4d568ce576644a7e2839/thumbnails/5bbf60645ebc4afb99f670fcfe75676b/f34ad259534346509800c265a29054d7.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "6248802e71d5410c9d4b0cd8e35cd2be",
+    "name": "Ukrainian Su-27P (late 1990s)",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 438886,
+    "mb": 25.7,
+    "likes": 16,
+    "url": "https://sketchfab.com/3d-models/none-6248802e71d5410c9d4b0cd8e35cd2be",
+    "thumb": "https://media.sketchfab.com/models/6248802e71d5410c9d4b0cd8e35cd2be/thumbnails/ab5b9fa851a547aa889dd34726dfc993/04d85bee93ff454281284e09808702a1.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "9425f53e2ab149b1a355f7068911ae56",
+    "name": "Su27 mid poly model",
+    "user": "CreaDX",
+    "lic": "CC Attribution",
+    "faces": 4384,
+    "mb": 0.1,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-9425f53e2ab149b1a355f7068911ae56",
+    "thumb": "https://media.sketchfab.com/models/9425f53e2ab149b1a355f7068911ae56/thumbnails/35dad031f973427dac19015e3c916bc1/b20e202bf7df48b9a4c46428c3520d9a.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "F-16 UA",
+  "q": "Ukrainian F-16",
+  "c": [
+   {
+    "uid": "1d74c97a06384d318b1d09e0e3811055",
+    "name": "F-16 Fighting Falcon | NATO | GameReady",
+    "user": "Pan_Ar4ik",
+    "lic": "CC Attribution",
+    "faces": 114684,
+    "mb": 30.3,
+    "likes": 27,
+    "url": "https://sketchfab.com/3d-models/none-1d74c97a06384d318b1d09e0e3811055",
+    "thumb": "https://media.sketchfab.com/models/1d74c97a06384d318b1d09e0e3811055/thumbnails/5c800f4844d54b56a4774814f989f516/a046939e55a4460e8fedeb25d3c51623.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "0793379abcf742aa881c319155c61220",
+    "name": "F-16 Fighting Falcon | GameReady",
+    "user": "Pan_Ar4ik",
+    "lic": "CC Attribution",
+    "faces": 114684,
+    "mb": 36.2,
+    "likes": 12,
+    "url": "https://sketchfab.com/3d-models/none-0793379abcf742aa881c319155c61220",
+    "thumb": "https://media.sketchfab.com/models/0793379abcf742aa881c319155c61220/thumbnails/c562b2d41cf9498594cbea7330955381/d5cb7ed3a5ac46b7b90933e3a8c01f6f.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Mi-8 UA",
+  "q": "Ukrainian Mi-8",
+  "c": [
+   {
+    "uid": "f2029b099c014d42b8d6c9f4b808567c",
+    "name": "Mi-8MT — Ukrainian Army Aviation",
+    "user": "renat3846",
+    "lic": "CC Attribution",
+    "faces": 43434,
+    "mb": 26.2,
+    "likes": 1,
+    "url": "https://sketchfab.com/3d-models/none-f2029b099c014d42b8d6c9f4b808567c",
+    "thumb": "https://media.sketchfab.com/models/f2029b099c014d42b8d6c9f4b808567c/thumbnails/bea7424dd65f492fbd28d114e6ae9e9a/cbe22d5be0024936a94fd66c8e401116.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Neptune",
+  "q": "Neptune missile R-360",
+  "c": [
+   {
+    "uid": "a64c109936da417eb7ce4346a801a276",
+    "name": "R-360 \"Neptune\" anti-ship cruise missile",
+    "user": "MrZeuglodon",
+    "lic": "CC Attribution",
+    "faces": 22320,
+    "mb": 53.4,
+    "likes": 164,
+    "url": "https://sketchfab.com/3d-models/none-a64c109936da417eb7ce4346a801a276",
+    "thumb": "https://media.sketchfab.com/models/a64c109936da417eb7ce4346a801a276/thumbnails/e88e71a68dd34a0eb3b59885b6e588b2/d7197ea418654b8f86d44a1acbbbd7e3.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "ATACMS",
+  "q": "ATACMS missile",
+  "c": []
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Storm Shadow",
+  "q": "Storm Shadow missile",
+  "c": [
+   {
+    "uid": "d1ad04ce964f46dd9cbac6a64cd19b1b",
+    "name": "Storm Shadow Ukraine",
+    "user": "Viktor_",
+    "lic": "CC Attribution",
+    "faces": 12478,
+    "mb": 28.2,
+    "likes": 183,
+    "url": "https://sketchfab.com/3d-models/none-d1ad04ce964f46dd9cbac6a64cd19b1b",
+    "thumb": "https://media.sketchfab.com/models/d1ad04ce964f46dd9cbac6a64cd19b1b/thumbnails/07a8f18f10914e52bcc1b039216e109a/e79df8afec8e4568a9b07fe7cd9030f4.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "277154c4744c4313baab1d4011e3b872",
+    "name": "Ukrainian Su-24 with Storm Shadow AGMs",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 51794,
+    "mb": 4,
+    "likes": 66,
+    "url": "https://sketchfab.com/3d-models/none-277154c4744c4313baab1d4011e3b872",
+    "thumb": "https://media.sketchfab.com/models/277154c4744c4313baab1d4011e3b872/thumbnails/4006fdd371b24726946fe5b6f71491f7/182203ee9c774950a26b2c3550371c26.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "ua",
+  "country": "Украина",
+  "name": "Javelin",
+  "q": "FGM-148 Javelin",
+  "c": [
+   {
+    "uid": "d8fe79b60b2d42308e11fbd22f4dec4f",
+    "name": "FGM-148 Javelin",
+    "user": "STALKER",
+    "lic": "CC Attribution",
+    "faces": 11787,
+    "mb": 2.8,
+    "likes": 118,
+    "url": "https://sketchfab.com/3d-models/none-d8fe79b60b2d42308e11fbd22f4dec4f",
+    "thumb": "https://media.sketchfab.com/models/d8fe79b60b2d42308e11fbd22f4dec4f/thumbnails/4cc8622b2616463298d7eb098a9fdfd5/3031a938541e4ed5a2c9288f568866ab.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "59d3279712c1474287e551fdb0f103eb",
+    "name": "Javelin 148 FGM",
+    "user": "rociomichiojeda",
+    "lic": "CC Attribution",
+    "faces": 7066,
+    "mb": 9.4,
+    "likes": 52,
+    "url": "https://sketchfab.com/3d-models/none-59d3279712c1474287e551fdb0f103eb",
+    "thumb": "https://media.sketchfab.com/models/59d3279712c1474287e551fdb0f103eb/thumbnails/953600dc123d4d8591d0dc53654fef63/605e8ae210d74b75af3c5033a28dada2.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "140a6ed5943b4b668401a46750fb0686",
+    "name": "FGM-148 Javelin (Low-Poly)",
+    "user": "GoldbergR",
+    "lic": "CC Attribution",
+    "faces": 6860,
+    "mb": 0.1,
+    "likes": 32,
+    "url": "https://sketchfab.com/3d-models/none-140a6ed5943b4b668401a46750fb0686",
+    "thumb": "https://media.sketchfab.com/models/140a6ed5943b4b668401a46750fb0686/thumbnails/ed48f76e8a9a454d835eca1a4837b2ba/28c58b28ffeb4778b49e621e987542e1.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "00882b7e0aa54997836e6a3461c3abd5",
+    "name": "FGM-148 Javelin",
+    "user": "DisgracefulSoldier",
+    "lic": "CC Attribution",
+    "faces": 55281,
+    "mb": 1.1,
+    "likes": 5,
+    "url": "https://sketchfab.com/3d-models/none-00882b7e0aa54997836e6a3461c3abd5",
+    "thumb": "https://media.sketchfab.com/models/00882b7e0aa54997836e6a3461c3abd5/thumbnails/4159f0d25b78499d999ae9b3cd8777ad/8191c2c95873484e8bd62967aa8b0155.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Type 96",
+  "q": "ZTZ-96",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Type 15",
+  "q": "Type 15 light tank China",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "ZBD-04",
+  "q": "ZBD-04 IFV",
+  "c": [
+   {
+    "uid": "b36e44ca383e4ab296e28321167e5ba4",
+    "name": "ZBD-97",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 12161,
+    "mb": 1.1,
+    "likes": 29,
+    "url": "https://sketchfab.com/3d-models/none-b36e44ca383e4ab296e28321167e5ba4",
+    "thumb": "https://media.sketchfab.com/models/b36e44ca383e4ab296e28321167e5ba4/thumbnails/82942e3c1ab64fc4987ed8bc1baa5496/b379da425fb24645906d64f9ebdde7ed.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "ZBL-08",
+  "q": "ZBL-08 Type 08",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "PLZ-05",
+  "q": "PLZ-05 howitzer",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "PHL-03",
+  "q": "PHL-03 PHL-16 rocket",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "DF-41",
+  "q": "DF-41 missile",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "DF-21",
+  "q": "DF-21 DF-26 missile launcher",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "DF-17",
+  "q": "DF-17 hypersonic",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "HQ-9",
+  "q": "HQ-9 missile",
+  "c": [
+   {
+    "uid": "246c635701c0421ca02e67202a6494e9",
+    "name": "Chinese HQ-9",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 17172,
+    "mb": 1.1,
+    "likes": 32,
+    "url": "https://sketchfab.com/3d-models/none-246c635701c0421ca02e67202a6494e9",
+    "thumb": "https://media.sketchfab.com/models/246c635701c0421ca02e67202a6494e9/thumbnails/ba355d737d7d443494b69cede96429e7/85b8754796be49e0ac15636462604ee7.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "J-10",
+  "q": "Chengdu J-10",
+  "c": [
+   {
+    "uid": "defd2f527f0e4365b28d89858a7eb6d2",
+    "name": "chengdu j 10",
+    "user": "Chenzoss",
+    "lic": "CC Attribution",
+    "faces": 119997,
+    "mb": 8.4,
+    "likes": 7,
+    "url": "https://sketchfab.com/3d-models/none-defd2f527f0e4365b28d89858a7eb6d2",
+    "thumb": "https://media.sketchfab.com/models/defd2f527f0e4365b28d89858a7eb6d2/thumbnails/41cb786aa3b1400398c6c20e99a66d23/8ce584025ca8409498f6b8f8ed7edfcd.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "aa7c517fbded47439a526cafb78b4618",
+    "name": "Chengdu J-10S",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 73972,
+    "mb": 13.8,
+    "likes": 121,
+    "url": "https://sketchfab.com/3d-models/none-aa7c517fbded47439a526cafb78b4618",
+    "thumb": "https://media.sketchfab.com/models/aa7c517fbded47439a526cafb78b4618/thumbnails/a75b0857f6a0411cbd45f02644f6efcc/fef3ee38b09b41bab0321ba026fd936d.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "6060d4d53f2c4e80abdf4059b912db3a",
+    "name": "Chengdu J-10 — 65357",
+    "user": "mgg8",
+    "lic": "CC0 Public Domain",
+    "faces": 83816,
+    "mb": 1.2,
+    "likes": 2,
+    "url": "https://sketchfab.com/3d-models/none-6060d4d53f2c4e80abdf4059b912db3a",
+    "thumb": "https://media.sketchfab.com/models/6060d4d53f2c4e80abdf4059b912db3a/thumbnails/669c01ae6146444f97932c82e0b31887/6ca4f898cf5a4e8ea242cd83e9e4acc1.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "J-16",
+  "q": "Shenyang J-16",
+  "c": [
+   {
+    "uid": "2b950f910677457fbb52b6096f81e70b",
+    "name": "Shenyang J16 \"Hidden Dragon\"",
+    "user": "andertan",
+    "lic": "CC Attribution",
+    "faces": 14442,
+    "mb": 5.2,
+    "likes": 128,
+    "url": "https://sketchfab.com/3d-models/none-2b950f910677457fbb52b6096f81e70b",
+    "thumb": "https://media.sketchfab.com/models/2b950f910677457fbb52b6096f81e70b/thumbnails/bbcef4ae09ca4e2aa52be3f6be305795/ad14ac9cfe06459cb09581537f4f3d00.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "J-35",
+  "q": "Shenyang J-35 FC-31",
+  "c": [
+   {
+    "uid": "23dbff530e21491299ac67bbab42b553",
+    "name": "Shenyang J31 \"Gyrfalcon\"",
+    "user": "andertan",
+    "lic": "CC Attribution",
+    "faces": 51612,
+    "mb": 2.7,
+    "likes": 162,
+    "url": "https://sketchfab.com/3d-models/none-23dbff530e21491299ac67bbab42b553",
+    "thumb": "https://media.sketchfab.com/models/23dbff530e21491299ac67bbab42b553/thumbnails/0a43bc7ca0744d308d54294070a66570/d800f3f7af59484281ef0a7622a8badf.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "H-6",
+  "q": "Xian H-6 bomber",
+  "c": [
+   {
+    "uid": "b34495b411b840a0826b3646165e7fc2",
+    "name": "xian h-6 Chinese military bomber aircraft",
+    "user": "Chenzoss",
+    "lic": "CC Attribution",
+    "faces": 119997,
+    "mb": 9.5,
+    "likes": 10,
+    "url": "https://sketchfab.com/3d-models/none-b34495b411b840a0826b3646165e7fc2",
+    "thumb": "https://media.sketchfab.com/models/b34495b411b840a0826b3646165e7fc2/thumbnails/8d2c3e697a354900a0672184c405a21a/6e5ee6ca641d49bf8c9170f273a8b569.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "07b448a2e9924f48a5fc1c91529f2280",
+    "name": "Xian H-6 Strategic Bomber",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 7248,
+    "mb": 3.7,
+    "likes": 96,
+    "url": "https://sketchfab.com/3d-models/none-07b448a2e9924f48a5fc1c91529f2280",
+    "thumb": "https://media.sketchfab.com/models/07b448a2e9924f48a5fc1c91529f2280/thumbnails/c76f32a0ceda49308de8eb02ecdce360/08e908ab85ea4bf287d3d7ee1b97341a.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "6990848462c54f4397cce71dffa1409f",
+    "name": "Chinese Xi'an H-6",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 75796,
+    "mb": 16.5,
+    "likes": 51,
+    "url": "https://sketchfab.com/3d-models/none-6990848462c54f4397cce71dffa1409f",
+    "thumb": "https://media.sketchfab.com/models/6990848462c54f4397cce71dffa1409f/thumbnails/00c69e9642674c528eebcdb49e45bad7/b9be083f999b47f49c3bdb4bb3565c4d.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "5f3d9e6f518548418761ba774ea35cff",
+    "name": "Xian H-6 — 20213",
+    "user": "mgg8",
+    "lic": "CC0 Public Domain",
+    "faces": 172768,
+    "mb": 2.8,
+    "likes": 5,
+    "url": "https://sketchfab.com/3d-models/none-5f3d9e6f518548418761ba774ea35cff",
+    "thumb": "https://media.sketchfab.com/models/5f3d9e6f518548418761ba774ea35cff/thumbnails/72f9f348bbb247f7978a066ee7c0c092/62d67a297c404cf8995f1cc9902db559.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Y-20",
+  "q": "Xian Y-20",
+  "c": [
+   {
+    "uid": "40ce0195eb07494f83304574aafbb3bc",
+    "name": "Xi'an Y20 \"Kunpeng\"",
+    "user": "andertan",
+    "lic": "CC Attribution",
+    "faces": 49316,
+    "mb": 3.9,
+    "likes": 108,
+    "url": "https://sketchfab.com/3d-models/none-40ce0195eb07494f83304574aafbb3bc",
+    "thumb": "https://media.sketchfab.com/models/40ce0195eb07494f83304574aafbb3bc/thumbnails/6168b69f52634750a120d5dad12bbe6d/586ea0ad718e4df69dbf51d66f58bd21.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "1df63a1d32cc4e9289c63c8b8c735d28",
+    "name": "Xi'an Y-20",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 59188,
+    "mb": 1.3,
+    "likes": 74,
+    "url": "https://sketchfab.com/3d-models/none-1df63a1d32cc4e9289c63c8b8c735d28",
+    "thumb": "https://media.sketchfab.com/models/1df63a1d32cc4e9289c63c8b8c735d28/thumbnails/6a9ae4aa8b3f44dc98d4a71b67c92ebd/e956c2fb40d44e7a8b08e5b5b5b467af.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Z-10",
+  "q": "Z-10 helicopter",
+  "c": [
+   {
+    "uid": "519df675d6c9482f8caae4b9ed6fa90a",
+    "name": "Changhe Z-10",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 9424,
+    "mb": 3.6,
+    "likes": 59,
+    "url": "https://sketchfab.com/3d-models/none-519df675d6c9482f8caae4b9ed6fa90a",
+    "thumb": "https://media.sketchfab.com/models/519df675d6c9482f8caae4b9ed6fa90a/thumbnails/f1133e771fa24c3d9d31b175cca51492/877c3ae35e30448ab0be317852397ca8.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Z-20",
+  "q": "Z-20 helicopter",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Wing Loong",
+  "q": "Wing Loong drone",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Mengshi",
+  "q": "Dongfeng Mengshi",
+  "c": []
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Type 055",
+  "q": "Type 055 destroyer",
+  "c": [
+   {
+    "uid": "f0a96b2475da407eb6ea2b430ba9ea85",
+    "name": "Type-055 Destroyer",
+    "user": "SB-129",
+    "lic": "CC Attribution",
+    "faces": 78045,
+    "mb": 0.3,
+    "likes": 24,
+    "url": "https://sketchfab.com/3d-models/none-f0a96b2475da407eb6ea2b430ba9ea85",
+    "thumb": "https://media.sketchfab.com/models/f0a96b2475da407eb6ea2b430ba9ea85/thumbnails/7c03bfbbec2a40ceb0caa1d36fc9ed3f/d4211886e5604867b2dcfd2cd2075c60.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "8850f8cf1eee409abe08519fd54809cd",
+    "name": "CN TYPE 055 Nanchang v3.0",
+    "user": "FeriseCAT",
+    "lic": "CC Attribution",
+    "faces": 202892,
+    "mb": 3.6,
+    "likes": 20,
+    "url": "https://sketchfab.com/3d-models/none-8850f8cf1eee409abe08519fd54809cd",
+    "thumb": "https://media.sketchfab.com/models/8850f8cf1eee409abe08519fd54809cd/thumbnails/5bc3c13e57894a63b8f69c962bc52324/02f3270ed0bf4adf81dd010416da8c64.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "cn",
+  "country": "Китай",
+  "name": "Liaoning",
+  "q": "Chinese aircraft carrier Liaoning Shandong",
+  "c": []
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "Chonma-ho",
+  "q": "Chonma-ho North Korea tank",
+  "c": [
+   {
+    "uid": "40c541c1da1d4f7a995b9e64e58b93a2",
+    "name": "Chonma-ho V (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 6320,
+    "mb": 1.2,
+    "likes": 21,
+    "url": "https://sketchfab.com/3d-models/none-40c541c1da1d4f7a995b9e64e58b93a2",
+    "thumb": "https://media.sketchfab.com/models/40c541c1da1d4f7a995b9e64e58b93a2/thumbnails/00d42e5692324e7e86341c989ac9b11b/1619992502fa4f489065e485f45dd55b.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "M2020",
+  "q": "M2020 North Korean tank",
+  "c": []
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "Koksan",
+  "q": "M1978 Koksan",
+  "c": [
+   {
+    "uid": "3a86079420464152ac9d70b32f7c1514",
+    "name": "M1978 Koksan (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 7209,
+    "mb": 1.3,
+    "likes": 33,
+    "url": "https://sketchfab.com/3d-models/none-3a86079420464152ac9d70b32f7c1514",
+    "thumb": "https://media.sketchfab.com/models/3a86079420464152ac9d70b32f7c1514/thumbnails/7192a4e970ef4aeabc8de9af0ed538f4/b0ac3019215d4dd39778578b8ef0e526.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "Hwasong-17",
+  "q": "Hwasong-17",
+  "c": [
+   {
+    "uid": "8e799057b0a645a2ae238ed19deace3a",
+    "name": "Hwasong 17 Missile",
+    "user": "Chenzoss",
+    "lic": "CC Attribution",
+    "faces": 499870,
+    "mb": 36.9,
+    "likes": 17,
+    "url": "https://sketchfab.com/3d-models/none-8e799057b0a645a2ae238ed19deace3a",
+    "thumb": "https://media.sketchfab.com/models/8e799057b0a645a2ae238ed19deace3a/thumbnails/86a054ccc5d24e95926392988444b8bf/bf475e1546d34a3fa5a2507181014019.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d064c0cbce1e44eebc0173cb61b71a3d",
+    "name": "Hwasong-17",
+    "user": "huyhva2h2009007",
+    "lic": "CC Attribution",
+    "faces": 849444,
+    "mb": 12,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-d064c0cbce1e44eebc0173cb61b71a3d",
+    "thumb": "https://media.sketchfab.com/models/d064c0cbce1e44eebc0173cb61b71a3d/thumbnails/4679c85c731147ff9331997af82d4302/9d1c84105dc74dbb979cd0a5e855fba0.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "KN-23",
+  "q": "KN-23 missile North Korea",
+  "c": []
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "North Korea A",
+  "q": "North Korean army vehicle",
+  "c": []
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "North Korea B",
+  "q": "North Korea military",
+  "c": [
+   {
+    "uid": "3a86079420464152ac9d70b32f7c1514",
+    "name": "M1978 Koksan (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 7209,
+    "mb": 1.3,
+    "likes": 33,
+    "url": "https://sketchfab.com/3d-models/none-3a86079420464152ac9d70b32f7c1514",
+    "thumb": "https://media.sketchfab.com/models/3a86079420464152ac9d70b32f7c1514/thumbnails/7192a4e970ef4aeabc8de9af0ed538f4/b0ac3019215d4dd39778578b8ef0e526.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "40c541c1da1d4f7a995b9e64e58b93a2",
+    "name": "Chonma-ho V (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 6320,
+    "mb": 1.2,
+    "likes": 21,
+    "url": "https://sketchfab.com/3d-models/none-40c541c1da1d4f7a995b9e64e58b93a2",
+    "thumb": "https://media.sketchfab.com/models/40c541c1da1d4f7a995b9e64e58b93a2/thumbnails/00d42e5692324e7e86341c989ac9b11b/1619992502fa4f489065e485f45dd55b.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "62086e9eaa0a47bda9dd3a0f47d4669d",
+    "name": "MiG-23ML (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 5750,
+    "mb": 1.3,
+    "likes": 17,
+    "url": "https://sketchfab.com/3d-models/none-62086e9eaa0a47bda9dd3a0f47d4669d",
+    "thumb": "https://media.sketchfab.com/models/62086e9eaa0a47bda9dd3a0f47d4669d/thumbnails/a96e3ba0fee8445da443b8136946f66d/1857ce70b6914269abcd70cdd6594591.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "1c5640c758b3427bbf5fd639a02313c9",
+    "name": "Sukhoi Su-7BMK (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 3864,
+    "mb": 1.1,
+    "likes": 15,
+    "url": "https://sketchfab.com/3d-models/none-1c5640c758b3427bbf5fd639a02313c9",
+    "thumb": "https://media.sketchfab.com/models/1c5640c758b3427bbf5fd639a02313c9/thumbnails/a2aa5d4df4344edb870e2dbd89afd1e3/a1fa33cab17845cd8c63896200e940b6.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f93834a642754dd181a83f44e2f22f53",
+    "name": "Su-25K (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 4592,
+    "mb": 1.3,
+    "likes": 14,
+    "url": "https://sketchfab.com/3d-models/none-f93834a642754dd181a83f44e2f22f53",
+    "thumb": "https://media.sketchfab.com/models/f93834a642754dd181a83f44e2f22f53/thumbnails/7f39c2b5d07a461f90853584bd7da82d/5ca6ac760ecb4c4d9cc18d9c9cbab979.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "5694631164d4471e8b9b3ae3d74f79b7",
+    "name": "Shenyang J-5B (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 4488,
+    "mb": 1.4,
+    "likes": 14,
+    "url": "https://sketchfab.com/3d-models/none-5694631164d4471e8b9b3ae3d74f79b7",
+    "thumb": "https://media.sketchfab.com/models/5694631164d4471e8b9b3ae3d74f79b7/thumbnails/b0a43ddcf50146b2ab35c73a72744dac/0091b04e4c2e47b08af6801b5935f288.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "MiG-29 KP",
+  "q": "MiG-29 North Korea",
+  "c": [
+   {
+    "uid": "f680a9ebf0374ae693bc086dfadf98db",
+    "name": "MiG-29 9-12B (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 3742,
+    "mb": 1.4,
+    "likes": 10,
+    "url": "https://sketchfab.com/3d-models/none-f680a9ebf0374ae693bc086dfadf98db",
+    "thumb": "https://media.sketchfab.com/models/f680a9ebf0374ae693bc086dfadf98db/thumbnails/f19ed741fc514adabaee7d9a21970a50/b6840641182f459aaacdb7cda7a2292c.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "kp",
+  "country": "КНДР",
+  "name": "MiG-21 KP",
+  "q": "MiG-21 North Korea",
+  "c": [
+   {
+    "uid": "96540612f5d844c9b746826c130b3f2d",
+    "name": "MiG-21PFM (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 4184,
+    "mb": 1.3,
+    "likes": 11,
+    "url": "https://sketchfab.com/3d-models/none-96540612f5d844c9b746826c130b3f2d",
+    "thumb": "https://media.sketchfab.com/models/96540612f5d844c9b746826c130b3f2d/thumbnails/fcfe4958836b49089dd1dc2e951a7bc6/283d282ff283481589aeee944666f9d8.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "dbb51d17314a456e91f28f9ee969fd62",
+    "name": "Chengdu J-7B (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 4470,
+    "mb": 1.4,
+    "likes": 11,
+    "url": "https://sketchfab.com/3d-models/none-dbb51d17314a456e91f28f9ee969fd62",
+    "thumb": "https://media.sketchfab.com/models/dbb51d17314a456e91f28f9ee969fd62/thumbnails/9d6a471202824e348999e2d673a48a78/789b9c3a04c040069786b82b3b54e202.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "6659008286f04472ab6ea7e54be4f70c",
+    "name": "MiG-21bis (North Korea)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 4244,
+    "mb": 1.3,
+    "likes": 12,
+    "url": "https://sketchfab.com/3d-models/none-6659008286f04472ab6ea7e54be4f70c",
+    "thumb": "https://media.sketchfab.com/models/6659008286f04472ab6ea7e54be4f70c/thumbnails/5a8927cabe61414b9f19ba1f5293a232/2b1990eb9cad4dadba5e61e1a3c14c60.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Германия",
+  "name": "Leopard 2A7",
+  "q": "Leopard 2A7",
+  "c": [
+   {
+    "uid": "b29d1cb2e65e4fa8a6e99f88e11b013b",
+    "name": "Leopard 2 A7",
+    "user": "king_st0ne",
+    "lic": "CC Attribution-ShareAlike",
+    "faces": 639598,
+    "mb": 10.5,
+    "likes": 9,
+    "url": "https://sketchfab.com/3d-models/none-b29d1cb2e65e4fa8a6e99f88e11b013b",
+    "thumb": "https://media.sketchfab.com/models/b29d1cb2e65e4fa8a6e99f88e11b013b/thumbnails/c066aa77b6f14337930b139544a25706/d2d207921fde434a91eab8bd7f4c8aa3.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "659654c78dba4df1b80664afc42cbab2",
+    "name": "Leopard 2A7V Main Battle Tank",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 110712,
+    "mb": 9.2,
+    "likes": 197,
+    "url": "https://sketchfab.com/3d-models/none-659654c78dba4df1b80664afc42cbab2",
+    "thumb": "https://media.sketchfab.com/models/659654c78dba4df1b80664afc42cbab2/thumbnails/cd5eea62d369415aa0dff256f335dab4/72076591dd4e4edc8a3536f709d942d2.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "8b8e574d667e44f89e9a995e765eaeea",
+    "name": "Leopard 2A7V (War Thunder)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 249228,
+    "mb": 25.5,
+    "likes": 60,
+    "url": "https://sketchfab.com/3d-models/none-8b8e574d667e44f89e9a995e765eaeea",
+    "thumb": "https://media.sketchfab.com/models/8b8e574d667e44f89e9a995e765eaeea/thumbnails/21aa2896b0104284b92149473cd6e238/3878956e848c4e3c9a2efec9ca40193a.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "d526ff439dce4bdd93780e8b84e3b8f2",
+    "name": "Leopard 2A7V",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 249228,
+    "mb": 28.1,
+    "likes": 37,
+    "url": "https://sketchfab.com/3d-models/none-d526ff439dce4bdd93780e8b84e3b8f2",
+    "thumb": "https://media.sketchfab.com/models/d526ff439dce4bdd93780e8b84e3b8f2/thumbnails/94068c567374490197fa0d7041d0ae6f/d55f1babb2f2431cbd7e1936349918d9.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Германия",
+  "name": "KF51 Panther",
+  "q": "KF51 Panther",
+  "c": [
+   {
+    "uid": "e896ed3d4358422abe6b5ab99933b24a",
+    "name": "KF51 Panther [OLD]",
+    "user": "VRASHKA",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 5580,
+    "mb": 0.1,
+    "likes": 15,
+    "url": "https://sketchfab.com/3d-models/none-e896ed3d4358422abe6b5ab99933b24a",
+    "thumb": "https://media.sketchfab.com/models/e896ed3d4358422abe6b5ab99933b24a/thumbnails/79b64140515c40a4b4d358dd17c24589/6d336539db0543adbcde41087388fe3f.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "adeaceafa23e4f50b0c39c9fb998f191",
+    "name": "KF51 Panther (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 114482,
+    "mb": 31.7,
+    "likes": 14,
+    "url": "https://sketchfab.com/3d-models/none-adeaceafa23e4f50b0c39c9fb998f191",
+    "thumb": "https://media.sketchfab.com/models/adeaceafa23e4f50b0c39c9fb998f191/thumbnails/4de2f4ce22e54b10b5781f28da521f01/b05757ebab6d4a00b117ee4f4be1a354.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Германия",
+  "name": "Lynx KF41",
+  "q": "Lynx KF41",
+  "c": [
+   {
+    "uid": "7046edac3a914c0eb196f796bfb07c61",
+    "name": "KF41 Lynx | High-Quality model",
+    "user": "Scout",
+    "lic": "CC Attribution",
+    "faces": 253692,
+    "mb": 4.7,
+    "likes": 41,
+    "url": "https://sketchfab.com/3d-models/none-7046edac3a914c0eb196f796bfb07c61",
+    "thumb": "https://media.sketchfab.com/models/7046edac3a914c0eb196f796bfb07c61/thumbnails/8be3dfb10729476a859c475b585fd2c3/b5077757c98a4378b30a918088f9e154.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "c79e435613524501b761a9ab7ad4355c",
+    "name": "KF41 Lynx Prototype (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 146568,
+    "mb": 21.5,
+    "likes": 16,
+    "url": "https://sketchfab.com/3d-models/none-c79e435613524501b761a9ab7ad4355c",
+    "thumb": "https://media.sketchfab.com/models/c79e435613524501b761a9ab7ad4355c/thumbnails/cacfeaec038f4ce5b55da6d206281944/ec892a9f6edb4bf198d979419a64c097.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Германия",
+  "name": "Fennek",
+  "q": "Fennek",
+  "c": [
+   {
+    "uid": "7788d024a89c492abd520a43f87a0f54",
+    "name": "KNDS Fennek",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 12994,
+    "mb": 4.4,
+    "likes": 27,
+    "url": "https://sketchfab.com/3d-models/none-7788d024a89c492abd520a43f87a0f54",
+    "thumb": "https://media.sketchfab.com/models/7788d024a89c492abd520a43f87a0f54/thumbnails/bd5324ceb5f3485baced2c5689e6cd21/fac0073a4add4b6fb16123e7a5a4982b.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "92bd87dad9df471a91a2ee1a27b9ac35",
+    "name": "EX-UNSC Fennek",
+    "user": "𝖟𝖙𝖗𝖟𝖙𝖗",
+    "lic": "CC Attribution",
+    "faces": 120674,
+    "mb": 4.6,
+    "likes": 0,
+    "url": "https://sketchfab.com/3d-models/none-92bd87dad9df471a91a2ee1a27b9ac35",
+    "thumb": "https://media.sketchfab.com/models/92bd87dad9df471a91a2ee1a27b9ac35/thumbnails/651e74472b2845e9aded26ae270dff00/f9b98918e7fa41c9a11f958b44013fec.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "d1d35961db334630977a8395c7fa1772",
+    "name": "Fennek Scout Car",
+    "user": "spacelynxcanfly",
+    "lic": "CC Attribution",
+    "faces": 3051,
+    "mb": 4.8,
+    "likes": 42,
+    "url": "https://sketchfab.com/3d-models/none-d1d35961db334630977a8395c7fa1772",
+    "thumb": "https://media.sketchfab.com/models/d1d35961db334630977a8395c7fa1772/thumbnails/0e80bce4c4bf41c2b49304634dbda337/d3234fd95c4243959d9bca7c44f73757.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Германия",
+  "name": "Wiesel",
+  "q": "Wiesel",
+  "c": [
+   {
+    "uid": "7f64c4535b1d4af4ac3c2bde282e4fc9",
+    "name": "Wiesel 2 Ozelot Anti- Air Unit Tank",
+    "user": "Aditya Voxel",
+    "lic": "CC Attribution",
+    "faces": 34282,
+    "mb": 0.5,
+    "likes": 46,
+    "url": "https://sketchfab.com/3d-models/none-7f64c4535b1d4af4ac3c2bde282e4fc9",
+    "thumb": "https://media.sketchfab.com/models/7f64c4535b1d4af4ac3c2bde282e4fc9/thumbnails/4002941613754f5993e22039aad01cb1/6a51bbff4a6c462683e12f844e76cc92.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "bd17584841e54dc287e4461e323925e9",
+    "name": "Wiesel AWC Mk. 20",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 7566,
+    "mb": 3.2,
+    "likes": 39,
+    "url": "https://sketchfab.com/3d-models/none-bd17584841e54dc287e4461e323925e9",
+    "thumb": "https://media.sketchfab.com/models/bd17584841e54dc287e4461e323925e9/thumbnails/c15c09239ddb41f0bcc0832a2d4fd732/104bf7bd89424ff18f623ca5ed54128a.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "6f98e0e71eb5459e99ffc78de6512805",
+    "name": "Wiesel 1A4 | High-Quality model",
+    "user": "Scout",
+    "lic": "CC Attribution",
+    "faces": 163556,
+    "mb": 3.4,
+    "likes": 29,
+    "url": "https://sketchfab.com/3d-models/none-6f98e0e71eb5459e99ffc78de6512805",
+    "thumb": "https://media.sketchfab.com/models/6f98e0e71eb5459e99ffc78de6512805/thumbnails/31f9b93049c84ae794f92bdf49ff3abf/22974d8150424ba7a0de0eefd8e7c713.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "192b4709ba7e4491b97c96b68f3af5ae",
+    "name": "Wiesel 1 20mm",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 11512,
+    "mb": 4.2,
+    "likes": 24,
+    "url": "https://sketchfab.com/3d-models/none-192b4709ba7e4491b97c96b68f3af5ae",
+    "thumb": "https://media.sketchfab.com/models/192b4709ba7e4491b97c96b68f3af5ae/thumbnails/0535913c72504e2cb97f98d120badf49/d9d762503de3468697e0e5deadb462f8.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "ba971a5f693b497c9ca85254aa5e7a16",
+    "name": "Wiesel TOW (WARNO)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 21005,
+    "mb": 12.7,
+    "likes": 22,
+    "url": "https://sketchfab.com/3d-models/none-ba971a5f693b497c9ca85254aa5e7a16",
+    "thumb": "https://media.sketchfab.com/models/ba971a5f693b497c9ca85254aa5e7a16/thumbnails/fb82e3c44f2242b0af92773acfd88433/b50665360555449396c72112b72cd1d1.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "59cf0c458ea247a0a555b3e3af5d0f63",
+    "name": "Wiesel MK20 (WARNO)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 18793,
+    "mb": 11.8,
+    "likes": 18,
+    "url": "https://sketchfab.com/3d-models/none-59cf0c458ea247a0a555b3e3af5d0f63",
+    "thumb": "https://media.sketchfab.com/models/59cf0c458ea247a0a555b3e3af5d0f63/thumbnails/a753cafee57a41539c8b846d53f3ccb1/58d1070bfc9440eaafb044a3fb012f89.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Франция",
+  "name": "Jaguar EBRC",
+  "q": "EBRC Jaguar",
+  "c": [
+   {
+    "uid": "f7972bf5f63a4676bacac015ef4f33c0",
+    "name": "EBRC Jaguar Infantry Fighting Vehicle",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 45940,
+    "mb": 17.1,
+    "likes": 314,
+    "url": "https://sketchfab.com/3d-models/none-f7972bf5f63a4676bacac015ef4f33c0",
+    "thumb": "https://media.sketchfab.com/models/f7972bf5f63a4676bacac015ef4f33c0/thumbnails/609d55f23f7f454495cc4f9bb481e687/c5bcc434b9d54162bd50982ba8ee7a20.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "e902d96413f64e7d9d74e1689c4d1772",
+    "name": "Jaguar EBRC (War Thunder) Spearhead",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 251867,
+    "mb": 27.9,
+    "likes": 61,
+    "url": "https://sketchfab.com/3d-models/none-e902d96413f64e7d9d74e1689c4d1772",
+    "thumb": "https://media.sketchfab.com/models/e902d96413f64e7d9d74e1689c4d1772/thumbnails/2d221868889945ca802c28c6fb507e2d/da131f6a83694d39993f6b8261d94a27.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "55f7fadce57f40eab10c0d9904d33aa5",
+    "name": "EBRC Jaguar (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 200343,
+    "mb": 25,
+    "likes": 25,
+    "url": "https://sketchfab.com/3d-models/none-55f7fadce57f40eab10c0d9904d33aa5",
+    "thumb": "https://media.sketchfab.com/models/55f7fadce57f40eab10c0d9904d33aa5/thumbnails/6b17db709a3244fa909905070f0ea618/7ec0f7ebad6a488f9f67101747633a27.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "81d637c740ce4c13b189dc28c5091cf2",
+    "name": "Jaguar EBRC",
+    "user": "ROIF",
+    "lic": "CC Attribution",
+    "faces": 4812,
+    "mb": 0.1,
+    "likes": 18,
+    "url": "https://sketchfab.com/3d-models/none-81d637c740ce4c13b189dc28c5091cf2",
+    "thumb": "https://media.sketchfab.com/models/81d637c740ce4c13b189dc28c5091cf2/thumbnails/57e76bcf95c5464faf512486794efbdf/e9b0ce17178342adb872e3423156a250.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Франция",
+  "name": "Griffon",
+  "q": "VBMR Griffon",
+  "c": []
+ },
+ {
+  "hall": "eu",
+  "country": "Франция",
+  "name": "VBCI",
+  "q": "VBCI",
+  "c": [
+   {
+    "uid": "e802d8efd53d4526ac6ea182ec18517b",
+    "name": "VBCI-2 (MCT30) | High-Quality model",
+    "user": "Scout",
+    "lic": "CC Attribution",
+    "faces": 182761,
+    "mb": 3.7,
+    "likes": 33,
+    "url": "https://sketchfab.com/3d-models/none-e802d8efd53d4526ac6ea182ec18517b",
+    "thumb": "https://media.sketchfab.com/models/e802d8efd53d4526ac6ea182ec18517b/thumbnails/329e5b9860c740eb83a2fa0afb676ea1/159bcf9251bf4a51823784d5668d6cfe.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "5918133603d6473aa5e2e57aa9d1e534",
+    "name": "VBCI (War Thunder) (Storm Warning)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 212319,
+    "mb": 18.8,
+    "likes": 22,
+    "url": "https://sketchfab.com/3d-models/none-5918133603d6473aa5e2e57aa9d1e534",
+    "thumb": "https://media.sketchfab.com/models/5918133603d6473aa5e2e57aa9d1e534/thumbnails/98a43ce94b3b497c9a29e9d60457a200/e8eb0339d6ab42bd90553fac68ee675f.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Франция",
+  "name": "Charles de Gaulle",
+  "q": "Charles de Gaulle aircraft carrier",
+  "c": [
+   {
+    "uid": "55377c7ca8a24e0c839ae6cae22019e8",
+    "name": "Charles de Gaulle French Aircraft Carrier",
+    "user": "UZ Labs",
+    "lic": "CC Attribution",
+    "faces": 3387,
+    "mb": 5.3,
+    "likes": 104,
+    "url": "https://sketchfab.com/3d-models/none-55377c7ca8a24e0c839ae6cae22019e8",
+    "thumb": "https://media.sketchfab.com/models/55377c7ca8a24e0c839ae6cae22019e8/thumbnails/c539fd9ecad44b3bbb254b983ef803d0/5b4448376bc84e679830f2dee2131b59.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "4ed9674d1adf406bb1b358dd4a8c93a1",
+    "name": "Charles De Gaulle Aircraft Carrier",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 14011,
+    "mb": 7.6,
+    "likes": 97,
+    "url": "https://sketchfab.com/3d-models/none-4ed9674d1adf406bb1b358dd4a8c93a1",
+    "thumb": "https://media.sketchfab.com/models/4ed9674d1adf406bb1b358dd4a8c93a1/thumbnails/dd245e1282944dd4b455a0205ecc90d3/9e9ef4dc316d44b5815a091e91f8d7a4.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Польша",
+  "name": "PT-91 Twardy",
+  "q": "PT-91 Twardy",
+  "c": [
+   {
+    "uid": "a3ad0a1cce8043d5842ff83b6c9533aa",
+    "name": "PT-91A Twardy",
+    "user": "42manako",
+    "lic": "CC Attribution",
+    "faces": 20769,
+    "mb": 6.6,
+    "likes": 41,
+    "url": "https://sketchfab.com/3d-models/none-a3ad0a1cce8043d5842ff83b6c9533aa",
+    "thumb": "https://media.sketchfab.com/models/a3ad0a1cce8043d5842ff83b6c9533aa/thumbnails/c07df3d7a03f4deaadb303efb2350683/4ae27169dbfc4865a6755dd8ec377d5f.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "58e43cb3320a46d6a5cb8495437903ab",
+    "name": "Malaysian PT-91M Pendekar",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 13276,
+    "mb": 7.1,
+    "likes": 20,
+    "url": "https://sketchfab.com/3d-models/none-58e43cb3320a46d6a5cb8495437903ab",
+    "thumb": "https://media.sketchfab.com/models/58e43cb3320a46d6a5cb8495437903ab/thumbnails/48e7b30d26944f9594a8c6ddbfb01ac6/ece9693e3c8b4e6889e283a2c4bffe58.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "dd475f76b89649ae8487fa9c745a13b7",
+    "name": "PT-91 Twardy (Poland)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 7531,
+    "mb": 1.3,
+    "likes": 11,
+    "url": "https://sketchfab.com/3d-models/none-dd475f76b89649ae8487fa9c745a13b7",
+    "thumb": "https://media.sketchfab.com/models/dd475f76b89649ae8487fa9c745a13b7/thumbnails/710e8e528765479f89117f96fb86aba2/b8be543b15384476b58dc7b58666c9ca.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Польша",
+  "name": "Rosomak",
+  "q": "KTO Rosomak",
+  "c": [
+   {
+    "uid": "779d15dada5e4b0eb174a98b2ca03fd4",
+    "name": "KTO Rosomak (old version)",
+    "user": "Stachwel",
+    "lic": "CC Attribution",
+    "faces": 14195,
+    "mb": 10.4,
+    "likes": 100,
+    "url": "https://sketchfab.com/3d-models/none-779d15dada5e4b0eb174a98b2ca03fd4",
+    "thumb": "https://media.sketchfab.com/models/779d15dada5e4b0eb174a98b2ca03fd4/thumbnails/ceb7c07435644fed81388c307ad7f5f5/b83edb7a3c4746d0a100482f6747c323.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "34d3c61ce8a04ab099037cdcf8c7bd68",
+    "name": "KTO Rosomak",
+    "user": "Stachwel",
+    "lic": "CC Attribution",
+    "faces": 62710,
+    "mb": 41.2,
+    "likes": 67,
+    "url": "https://sketchfab.com/3d-models/none-34d3c61ce8a04ab099037cdcf8c7bd68",
+    "thumb": "https://media.sketchfab.com/models/34d3c61ce8a04ab099037cdcf8c7bd68/thumbnails/c65654543ce948fead2d61bca6df8374/c022e27878fe4298b0de92b04082142f.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Польша",
+  "name": "Borsuk",
+  "q": "Borsuk IFV",
+  "c": []
+ },
+ {
+  "hall": "eu",
+  "country": "Швеция",
+  "name": "CV90",
+  "q": "CV9040 CV90",
+  "c": []
+ },
+ {
+  "hall": "eu",
+  "country": "Швеция",
+  "name": "Strv 122",
+  "q": "Strv 122",
+  "c": []
+ },
+ {
+  "hall": "eu",
+  "country": "Италия",
+  "name": "Centauro",
+  "q": "B1 Centauro",
+  "c": [
+   {
+    "uid": "0749835a413a41a0a9349299f6abf9ef",
+    "name": "B1 CENTAURO 105mm",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 26365,
+    "mb": 3.3,
+    "likes": 37,
+    "url": "https://sketchfab.com/3d-models/none-0749835a413a41a0a9349299f6abf9ef",
+    "thumb": "https://media.sketchfab.com/models/0749835a413a41a0a9349299f6abf9ef/thumbnails/2578e801eed04a68b92cbcea69f5ea9e/14834d0d617143ac8e97896a84e2127f.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "f05005700fe940ff9ebebfd877174a72",
+    "name": "B1 Centauro (Italy)",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 19018,
+    "mb": 6.9,
+    "likes": 31,
+    "url": "https://sketchfab.com/3d-models/none-f05005700fe940ff9ebebfd877174a72",
+    "thumb": "https://media.sketchfab.com/models/f05005700fe940ff9ebebfd877174a72/thumbnails/c1f13fcdc0a040ee9f0d8cded1cea4ec/0aa1fb1b99d64ba3ac378c045a146fc3.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "7e3df070c4e04244a40c3cb8fa1ccc81",
+    "name": "Tank B1-centauro",
+    "user": "fahmy",
+    "lic": "CC Attribution",
+    "faces": 19217,
+    "mb": 0.7,
+    "likes": 5,
+    "url": "https://sketchfab.com/3d-models/none-7e3df070c4e04244a40c3cb8fa1ccc81",
+    "thumb": "https://media.sketchfab.com/models/7e3df070c4e04244a40c3cb8fa1ccc81/thumbnails/49dab31f330e4afd87ae29f939818b83/a5304a0cb1614cc5add16adc36d83c5c.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "636ea262a3eb43f89608889822fb9e8d",
+    "name": "B1-CENTAURO(LOW POLY)",
+    "user": "LM3D",
+    "lic": "CC Attribution",
+    "faces": 28724,
+    "mb": 5.7,
+    "likes": 36,
+    "url": "https://sketchfab.com/3d-models/none-636ea262a3eb43f89608889822fb9e8d",
+    "thumb": "https://media.sketchfab.com/models/636ea262a3eb43f89608889822fb9e8d/thumbnails/82076ad95a2043f59880334fc6f54f4c/fb1fc1ee73ea4f4d9cdd5644358d7ae0.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "4118601f91a942aa8d211a8361825e06",
+    "name": "B1 Centauro 155 (Armored Warfare)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 27946,
+    "mb": 23,
+    "likes": 12,
+    "url": "https://sketchfab.com/3d-models/none-4118601f91a942aa8d211a8361825e06",
+    "thumb": "https://media.sketchfab.com/models/4118601f91a942aa8d211a8361825e06/thumbnails/5c7182cd27b245f8b17beb7d6c0dc1a3/ba0d815105e9499daa08301057588da7.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Италия",
+  "name": "Freccia",
+  "q": "VBM Freccia Dardo",
+  "c": []
+ },
+ {
+  "hall": "eu",
+  "country": "Европа",
+  "name": "A400M",
+  "q": "Airbus A400M",
+  "c": [
+   {
+    "uid": "17792743f04d415a8a22edd2a0fcab0e",
+    "name": "Airbus+A400M",
+    "user": "CloudHubOmniTeam",
+    "lic": "CC Attribution",
+    "faces": 57864,
+    "mb": 3.2,
+    "likes": 20,
+    "url": "https://sketchfab.com/3d-models/none-17792743f04d415a8a22edd2a0fcab0e",
+    "thumb": "https://media.sketchfab.com/models/17792743f04d415a8a22edd2a0fcab0e/thumbnails/e22c883a65a04da898c9c7c3381b1d78/dfd17a956dc64417aa7cb106ac226381.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "3469fd009fc548f5a4e89b9da87325e3",
+    "name": "Airbus A400M Atlas",
+    "user": "Spark_Customs",
+    "lic": "CC Attribution",
+    "faces": 41314,
+    "mb": 0.9,
+    "likes": 4,
+    "url": "https://sketchfab.com/3d-models/none-3469fd009fc548f5a4e89b9da87325e3",
+    "thumb": "https://media.sketchfab.com/models/3469fd009fc548f5a4e89b9da87325e3/thumbnails/f8c6eb2aa60e48c5881a9d22efc4ebcb/4bc15e0f711341e4adc3477bed01a246.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "31265c33e48146c28124fdd11e34a674",
+    "name": "Airbus A400M Atlas — ZM403",
+    "user": "mgg8",
+    "lic": "CC0 Public Domain",
+    "faces": 296196,
+    "mb": 4,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-31265c33e48146c28124fdd11e34a674",
+    "thumb": "https://media.sketchfab.com/models/31265c33e48146c28124fdd11e34a674/thumbnails/19129ff94b7546569aafa40cb026d3f4/b85b7f5e21ac4af08501a13b6ae00560.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "1e66ae0cd3224ac0a7fb7a65bd6ecd60",
+    "name": "LEGO Airbus A400M MOC [#0328B]",
+    "user": "The Bobby Brix Channel",
+    "lic": "CC Attribution-NonCommercial-ShareAlike",
+    "faces": 315752,
+    "mb": 3.5,
+    "likes": 3,
+    "url": "https://sketchfab.com/3d-models/none-1e66ae0cd3224ac0a7fb7a65bd6ecd60",
+    "thumb": "https://media.sketchfab.com/models/1e66ae0cd3224ac0a7fb7a65bd6ecd60/thumbnails/e0312b71b8a74388ad352545a6a6d2d8/84d8b2cb061742ebb274f8d51d459acc.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Европа",
+  "name": "NH90",
+  "q": "NH90 helicopter",
+  "c": [
+   {
+    "uid": "2dfee6cde31348abb21c9793ec6d5b62",
+    "name": "NHIndustries NH90 NFH — 3-08",
+    "user": "mgg8",
+    "lic": "CC0 Public Domain",
+    "faces": 150218,
+    "mb": 1.8,
+    "likes": 2,
+    "url": "https://sketchfab.com/3d-models/none-2dfee6cde31348abb21c9793ec6d5b62",
+    "thumb": "https://media.sketchfab.com/models/2dfee6cde31348abb21c9793ec6d5b62/thumbnails/669e7e1567a44528ba345e697db933b7/4daf1a69c7aa491496634285bad15bac.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "eu",
+  "country": "Чехия",
+  "name": "Dana",
+  "q": "DANA howitzer",
+  "c": []
+ },
+ {
+  "hall": "eu",
+  "country": "Чехия",
+  "name": "T-72M4 CZ",
+  "q": "T-72M4 CZ",
+  "c": []
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Ajax",
+  "q": "Ajax armoured vehicle British",
+  "c": [
+   {
+    "uid": "597f01947b9e4a8a999ee883ff3a333a",
+    "name": "Ajax IFV",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 8671,
+    "mb": 2.3,
+    "likes": 39,
+    "url": "https://sketchfab.com/3d-models/none-597f01947b9e4a8a999ee883ff3a333a",
+    "thumb": "https://media.sketchfab.com/models/597f01947b9e4a8a999ee883ff3a333a/thumbnails/d38cae8764e548d9841d2bd4f4c2cc33/686364abcff44aa38aa9c45afb9ab434.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "AS-90",
+  "q": "AS-90 howitzer",
+  "c": [
+   {
+    "uid": "7dd83312922f43f3861719654b8aea61",
+    "name": "AS-90 Mk.2 Braveheart",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 250640,
+    "mb": 29.8,
+    "likes": 21,
+    "url": "https://sketchfab.com/3d-models/none-7dd83312922f43f3861719654b8aea61",
+    "thumb": "https://media.sketchfab.com/models/7dd83312922f43f3861719654b8aea61/thumbnails/b7ec99179bea4440bbccfbccc5c39859/6affc76fea6d471ea0cac81e57461554.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Challenger 3",
+  "q": "Challenger 3",
+  "c": [
+   {
+    "uid": "0b90ad3d8c7c421095f2a0c97c5d267e",
+    "name": "Dodge Challenger SRT HCR (Project Cars 3)",
+    "user": "VuckyZ",
+    "lic": "CC Attribution",
+    "faces": 112417,
+    "mb": 5,
+    "likes": 49,
+    "url": "https://sketchfab.com/3d-models/none-0b90ad3d8c7c421095f2a0c97c5d267e",
+    "thumb": "https://media.sketchfab.com/models/0b90ad3d8c7c421095f2a0c97c5d267e/thumbnails/1eb2a73281b84bdb817aa2c805a217fe/879a543eceb642cb823384e856ab6f54.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "c77e08342273429fb18f3e77b14c4897",
+    "name": "Challenger 3",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 15355,
+    "mb": 5.9,
+    "likes": 40,
+    "url": "https://sketchfab.com/3d-models/none-c77e08342273429fb18f3e77b14c4897",
+    "thumb": "https://media.sketchfab.com/models/c77e08342273429fb18f3e77b14c4897/thumbnails/8bbaf5adeeb14a3f991005705ad946cc/b12c0b6b0a8f4bd58b91ae25bb381b76.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "36e48dc32e6442f3bd2885801070557d",
+    "name": "CHALLENGER SRT",
+    "user": "WolfGames36",
+    "lic": "CC Attribution",
+    "faces": 56737,
+    "mb": 1,
+    "likes": 14,
+    "url": "https://sketchfab.com/3d-models/none-36e48dc32e6442f3bd2885801070557d",
+    "thumb": "https://media.sketchfab.com/models/36e48dc32e6442f3bd2885801070557d/thumbnails/2058913bbf1c4d1c90154c930d733168/7b4778525f5f443c9be72d0c05c67818.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "4deed3c5fafc4b7cbecc8fd51a4c7142",
+    "name": "Challenger 3 TD MBT",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 158404,
+    "mb": 27.9,
+    "likes": 57,
+    "url": "https://sketchfab.com/3d-models/none-4deed3c5fafc4b7cbecc8fd51a4c7142",
+    "thumb": "https://media.sketchfab.com/models/4deed3c5fafc4b7cbecc8fd51a4c7142/thumbnails/2f778b0df1864361bea714d948b48cb8/f191b609918a480d995b344229ab64d6.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "5b013d21816f4288ab478be082568598",
+    "name": "Challenger 1 Mk.3",
+    "user": "Jeyhun1985",
+    "lic": "CC Attribution",
+    "faces": 182223,
+    "mb": 25.2,
+    "likes": 57,
+    "url": "https://sketchfab.com/3d-models/none-5b013d21816f4288ab478be082568598",
+    "thumb": "https://media.sketchfab.com/models/5b013d21816f4288ab478be082568598/thumbnails/d2642ed451b643e4abeae5c8843bbf26/3882c4935a094a32b797c610ba8b8d98.jpeg",
+    "flag": true
+   },
+   {
+    "uid": "cdd23d780c2b4844b8e3213561e9a69d",
+    "name": "Challenger 3 TD (War Thunder)",
+    "user": "KojfDiscord",
+    "lic": "CC Attribution",
+    "faces": 158404,
+    "mb": 24.8,
+    "likes": 33,
+    "url": "https://sketchfab.com/3d-models/none-cdd23d780c2b4844b8e3213561e9a69d",
+    "thumb": "https://media.sketchfab.com/models/cdd23d780c2b4844b8e3213561e9a69d/thumbnails/ee7dda10b47d493c8eea6019a40898ba/a176ea0a17434989859488c0ae8d9a72.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Scimitar",
+  "q": "FV107 Scimitar",
+  "c": []
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Jackal",
+  "q": "Jackal MWMIK Supacat",
+  "c": [
+   {
+    "uid": "a3a24c3cf3254467a365a568e6c3252f",
+    "name": "Jackal \"MWMIK\"",
+    "user": "Mayess",
+    "lic": "CC Attribution",
+    "faces": 27217,
+    "mb": 48.7,
+    "likes": 39,
+    "url": "https://sketchfab.com/3d-models/none-a3a24c3cf3254467a365a568e6c3252f",
+    "thumb": "https://media.sketchfab.com/models/a3a24c3cf3254467a365a568e6c3252f/thumbnails/569902de3dbd4972b6032d86b97db31b/fb604dce339a487fbc90d8d29b680ffe.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Foxhound",
+  "q": "Foxhound Ocelot",
+  "c": [
+   {
+    "uid": "5b7dcb3a702d4551a4adb1ef4ee5fe21",
+    "name": "Foxhound MRAP",
+    "user": "42manako",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 13200,
+    "mb": 1.9,
+    "likes": 172,
+    "url": "https://sketchfab.com/3d-models/none-5b7dcb3a702d4551a4adb1ef4ee5fe21",
+    "thumb": "https://media.sketchfab.com/models/5b7dcb3a702d4551a4adb1ef4ee5fe21/thumbnails/7569b672c9694592bf1b381d7361b759/6a1848b7fffc4340b9b990dda3db310f.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Mastiff",
+  "q": "Mastiff PPV British",
+  "c": []
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Land Rover",
+  "q": "Land Rover Defender military",
+  "c": [
+   {
+    "uid": "3a1073a461df4b42bca0618d5778fd72",
+    "name": "1988 Land Rover Defender 110 | Raw Scan",
+    "user": "Sircher",
+    "lic": "CC Attribution",
+    "faces": 344686,
+    "mb": 25.6,
+    "likes": 16,
+    "url": "https://sketchfab.com/3d-models/none-3a1073a461df4b42bca0618d5778fd72",
+    "thumb": "https://media.sketchfab.com/models/3a1073a461df4b42bca0618d5778fd72/thumbnails/d3f4653326444bb5acf011159833bb2e/f439f808316d458e9951bd27bb636abd.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Merlin",
+  "q": "AW101 Merlin",
+  "c": [
+   {
+    "uid": "10ce28cff53d40d5b7feb9a017a02806",
+    "name": "Agusta Westland Merlin AW101",
+    "user": "CloudHubOmniTeam",
+    "lic": "CC Attribution",
+    "faces": 58126,
+    "mb": 1.7,
+    "likes": 62,
+    "url": "https://sketchfab.com/3d-models/none-10ce28cff53d40d5b7feb9a017a02806",
+    "thumb": "https://media.sketchfab.com/models/10ce28cff53d40d5b7feb9a017a02806/thumbnails/b627e248aff44bcc95b8d960a5096690/063f8f27e6434144b1fae7eb6282cfe4.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Wildcat",
+  "q": "AW159 Wildcat Lynx helicopter",
+  "c": []
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Vulcan",
+  "q": "Avro Vulcan",
+  "c": [
+   {
+    "uid": "1d868f3e9b48480d84c5833b0d87810d",
+    "name": "Avro Vulcan Strategic Bomber",
+    "user": "Chenzoss",
+    "lic": "CC Attribution-NonCommercial",
+    "faces": 499980,
+    "mb": 32.7,
+    "likes": 4,
+    "url": "https://sketchfab.com/3d-models/none-1d868f3e9b48480d84c5833b0d87810d",
+    "thumb": "https://media.sketchfab.com/models/1d868f3e9b48480d84c5833b0d87810d/thumbnails/7167f52827d64f0f99674745cde795c2/94757172790541839aef412637af3ef4.jpeg",
+    "flag": false
+   },
+   {
+    "uid": "accfa2763c574b4991d4d6234a318b2b",
+    "name": "Avro Vulcan B.2 — XH558",
+    "user": "mgg8",
+    "lic": "CC0 Public Domain",
+    "faces": 292020,
+    "mb": 4.3,
+    "likes": 4,
+    "url": "https://sketchfab.com/3d-models/none-accfa2763c574b4991d4d6234a318b2b",
+    "thumb": "https://media.sketchfab.com/models/accfa2763c574b4991d4d6234a318b2b/thumbnails/7471004ae1104ccbbb01fb9de55835ee/83700bf9c0ed4be3bf768121d9877834.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Queen Elizabeth",
+  "q": "HMS Queen Elizabeth carrier",
+  "c": [
+   {
+    "uid": "b7394547685749ae9e1c48afe29586ab",
+    "name": "HMS Queen Elizabeth R08 Aircraft Carrier",
+    "user": "Muhamad Mirza Arrafi",
+    "lic": "CC Attribution",
+    "faces": 17140,
+    "mb": 2.2,
+    "likes": 113,
+    "url": "https://sketchfab.com/3d-models/none-b7394547685749ae9e1c48afe29586ab",
+    "thumb": "https://media.sketchfab.com/models/b7394547685749ae9e1c48afe29586ab/thumbnails/0e4dcfc809134eba8de58cc4195fe534/1dd14859fd3642e09770f212910be689.jpeg",
+    "flag": true
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Type 45",
+  "q": "Type 45 destroyer",
+  "c": [
+   {
+    "uid": "d32c32a836214f60ac150dbce89015e7",
+    "name": "HMS Daring",
+    "user": "ammar_ssr",
+    "lic": "CC Attribution",
+    "faces": 820580,
+    "mb": 25.5,
+    "likes": 13,
+    "url": "https://sketchfab.com/3d-models/none-d32c32a836214f60ac150dbce89015e7",
+    "thumb": "https://media.sketchfab.com/models/d32c32a836214f60ac150dbce89015e7/thumbnails/6d1b6215637249aa944374f87303e4c0/0d352ad965fe4e7a8603efc9307e60bf.jpeg",
+    "flag": false
+   }
+  ]
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Astute",
+  "q": "Astute class submarine",
+  "c": []
+ },
+ {
+  "hall": "gb",
+  "country": "Великобритания",
+  "name": "Starstreak",
+  "q": "Starstreak NLAW",
+  "c": []
+ }
+]

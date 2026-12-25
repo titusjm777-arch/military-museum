@@ -1,0 +1,13 @@
+import fs from 'fs'; import path from 'path';
+const api='https://api.polyhaven.com'; const j=async u=>{const r=await fetch(u,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw new Error(r.status+' '+u);return r.json()};
+const [T,M]=await Promise.all([j(api+'/assets?t=textures'),j(api+'/assets?t=models')]);
+const pick=(o,names)=>names.find(n=>o[n]);
+const tex={marble:pick(T,['marble_01','marble_tiles']),concrete:pick(T,['concrete_floor_worn_001','concrete_floor_02','concrete_floor']),wall:pick(T,['concrete_wall_008','concrete_wall_006','concrete_wall_001']),plaster:pick(T,['beige_wall_001','white_plaster_02','painted_plaster_wall']),brick:pick(T,['red_brick_03','red_brick_04','brick_wall_001']),mud:pick(T,['brown_mud_02','brown_mud','brown_mud_03']),sand:pick(T,['coast_sand_01','sand_01','aerial_beach_01']),snow:pick(T,['snow_02','snow_01']),asphalt:pick(T,['asphalt_02','aerial_asphalt_01','asphalt_04']),cobble:pick(T,['cobblestone_floor_08','cobblestone_floor_04']),grass:pick(T,['aerial_grass_rock','leafy_grass','forrest_ground_01']),wood:pick(T,['wood_floor_deck','wood_floor','dark_wooden_planks']),metal:pick(T,['metal_plate','corrugated_iron_02','metal_plate_02'])};
+const models=['wooden_military_crate','old_military_crate','ammo_box','metal_jerrycan_green','concrete_road_barrier','cannon_01','modular_chainlink_fence','old_military_compressor','stick_grenade','vintage_radio_transceiver'].filter(n=>M[n]);
+console.log(tex,models);
+const jobs=[]; const add=(u,f)=>jobs.push([u,f]);
+await Promise.all([...Object.entries(tex).filter(([,n])=>n).map(async([k,n])=>{const f=await j(api+'/files/'+n);const d=f.Diffuse||f.diffuse||f.Color,no=f.nor_gl,a=f.arm||f.ARM;add(d['1k'].jpg.url,`public/textures/${k}_d.jpg`);if(no)add(no['1k'].jpg.url,`public/textures/${k}_n.jpg`);if(a)add(a['1k'].jpg.url,`public/textures/${k}_a.jpg`)}),
+ ...models.map(async n=>{const g=(await j(api+'/files/'+n)).gltf['1k'].gltf;const b=`raw/polyhaven/${n}/`;add(g.url,b+n+'.gltf');for(const[p,i]of Object.entries(g.include)){if(p.includes('..')||path.isAbsolute(p))continue;add(i.url,b+p)}}),
+ (async()=>{const f=await j(api+'/files/small_hangar_01');add(f.hdri['1k'].hdr.url,'public/textures/hangar.hdr')})()]);
+let i=0,bytes=0,fail=[];await Promise.all(Array.from({length:10},async()=>{while(i<jobs.length){const[u,f]=jobs[i++];try{const r=await fetch(u,{signal:AbortSignal.timeout(40000)});if(!r.ok)throw new Error(r.status);const b=Buffer.from(await r.arrayBuffer());fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b);bytes+=b.length}catch(e){fail.push(f+' '+e.message)}}}));
+console.log('files',jobs.length,'MB',(bytes/1e6).toFixed(1),'failed',fail);

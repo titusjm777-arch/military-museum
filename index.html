@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#081430">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="Прогулка по 3D-музею военной техники прямо в браузере">
+<title>Музей военной техники</title>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="place"></div>
+  <div id="cross"></div>
+  <button id="card" type="button"><b></b><span></span><i></i></button>
+  <nav id="tools">
+    <button data-act="map" type="button">Карта <kbd>M</kbd></button>
+    <button data-act="list" type="button">Каталог <kbd>C</kbd></button>
+    <button data-act="fly" type="button">Полёт <kbd>F</kbd></button>
+    <button data-act="quality" type="button"></button>
+  </nav>
+  <div id="stick"><i></i></div>
+</div>
+<section id="start">
+  <h1>Музей военной техники</h1>
+  <p id="lead"></p>
+  <button id="enter" type="button" disabled>Загрузка</button>
+  <p id="keys"></p>
+  <p id="by"><a href="authors.html">Авторы моделей и лицензии</a></p>
+</section>
+<section id="info" hidden>
+  <button class="close" data-act="leave" type="button" aria-label="Закрыть">×</button>
+  <h2></h2><dl></dl><p class="fact"></p><p class="src"></p>
+</section>
+<section id="panel" hidden>
+  <header><h2></h2><input id="find" type="search" placeholder="Название или страна"><button class="close" data-act="close" type="button" aria-label="Закрыть">×</button></header>
+  <div id="body"></div>
+</section>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+ww2t|USSR|IS-2|IS-2 heavy tank Soviet|^(?!.*zis).*\bis-? ?2\b
+ww2t|USSR|IS-3|IS-3 tank|\bis-? ?3\b
+ww2t|USSR|BT-7|BT-7 tank|bt-? ?7
+ww2t|USSR|T-26|T-26 tank|t-? ?26
+ww2t|USSR|T-35|T-35 heavy tank|t-? ?35
+ww2t|USSR|BM-13 Katyusha HD|BM-13 Katyusha HD|katyusha
+ww2t|USSR|SU-100|SU-100 tank destroyer|su-? ?(85|100)\b
+ww2t|USSR|ZIS-5|ZIS-5 truck|zis-? ?5|gaz-? ?(aa|mm)
+ww2t|Germany|Jagdpanther|Jagdpanther|jagdpanther
+ww2t|Germany|Jagdtiger|Jagdtiger|jagdtiger
+ww2t|Germany|Hetzer|Hetzer Jagdpanzer 38|hetzer
+ww2t|Germany|Sd.Kfz. 251|Sd.Kfz 251 half-track|251|half-?track
+ww2t|Germany|Flak 88|Flak 88 gun|flak.*(88|8.8|36)|88
+ww2t|Germany|Kubelwagen|Kubelwagen|k(u|ü)belwagen
+ww2t|USA|M26 Pershing|M26 Pershing|pershing
+ww2t|USA|M3 Lee|M3 Lee tank|\blee\b|m3 (lee|grant)
+ww2t|USA|M18 Hellcat|M18 Hellcat|hellcat
+ww2t|USA|M3 half-track|M3 half track American|m(3|16|5).*(half|track)|half-?track
+ww2t|France|Char B1|Char B1 bis tank|\bb1\b
+ww2t|Poland|7TP|7TP tank|7 ?tp
+ww2t|Canada|Bofors 40 mm|Bofors 40mm|bofors
+ww2t|Germany|V-2|V-2 rocket|v-? ?2\b
+cold|USSR|PT-76|PT-76|pt-? ?76
+cold|USSR|BTR-60|BTR-60|btr-? ?(60|70)
+cold|USSR|BMD-1|BMD-1 airborne|bmd
+cold|USSR|T-64|T-64 tank|t-? ?64
+cold|USSR|T-80|T-80 tank|t-? ?80
+cold|USSR|2K12 Kub|2K12 Kub SA-6|kub|sa-? ?6
+cold|USSR|D-30|D-30 howitzer|d-? ?30
+cold|USSR|Scud|Scud missile launcher|scud|r-? ?17
+cold|USSR|S-75|S-75 Dvina SA-2|s-? ?75|sa-? ?2\b
+cold|USSR|UAZ-469|UAZ-469|uaz
+cold|USSR|Ural-4320|Ural-4320|ural
+cold|USA|M48 Patton|M48 Patton|m48
+cold|USA|M551 Sheridan|M551 Sheridan|sheridan
+cold|USA|M109|M109 howitzer Paladin|m109|paladin
+cold|UK|Centurion|Centurion tank British|centurion
+cold|France|AMX-13|AMX-13|amx-? ?13
+cold|France|AMX-30|AMX-30|amx-? ?30
+cold|China|Type 59|Type 59 tank|type 59
+modern|Russia|Pantsir-S1|Pantsir S1|pantsir
+modern|Russia|Buk-M1|Buk M1 missile|\bbuk
+modern|Russia|Tor-M1|Tor M1 SAM|\btor\b|sa-15
+modern|Russia|TOS-1A|TOS-1A|tos-? ?1
+modern|Russia|Topol-M|Topol-M missile|topol|yars
+modern|Russia|Tigr|GAZ Tigr|tigr
+modern|Russia|BMPT|BMPT Terminator|bmpt|terminator
+modern|USA|Stryker|M1126 Stryker|stryker
+modern|USA|M270 MLRS|M270 MLRS|m270|mlrs
+modern|USA|M777|M777 howitzer|m777
+modern|USA|Oshkosh M-ATV|Oshkosh M-ATV|m-?atv
+modern|Germany|Puma|Puma IFV|puma
+modern|Germany|Boxer|Boxer AFV GTK|boxer
+modern|France|CAESAR|CAESAR howitzer|caesar
+modern|UK|Warrior|FV510 Warrior|warrior|fv510
+modern|Japan|Type 90|Type 90 tank JGSDF|type ?(90|10)\b
+modern|India|Arjun|Arjun MBT|arjun
+modern|Turkey|Altay|Altay tank|altay
+modern|Israel|Iron Dome|Iron Dome launcher|iron dome
+modern|Iran|Shahed-136|Shahed 136|shahed|geran
+modern|Finland|Patria AMV|Patria AMV|patria
+modern|South Africa|Rooikat|Rooikat|rooikat|ratel
+jets|USSR|MiG-25|MiG-25 Foxbat|mig-? ?25
+jets|USSR|MiG-31|MiG-31 Foxhound|mig-? ?31
+jets|USSR|MiG-29|MiG-29 Fighter Jet Free|mig-? ?29.*free
+jets|USSR|Su-24|Su-24 Fencer|su-? ?24
+jets|USSR|Su-34|Su-34 Fullback|su-? ?34
+jets|USSR|Il-76|Il-76|il-? ?76
+jets|USSR|An-124|Antonov An-124|an-? ?(124|225)
+jets|USA|F-86 Sabre|F-86 Sabre|f-? ?86
+jets|USA|F-104|F-104 Starfighter|f-? ?104
+jets|USA|F-111|F-111 Aardvark|f-? ?111
+jets|USA|F/A-18|F/A-18F Super Hornet|18
+jets|USA|F-22|F-22 Raptor Fighter Jet Free|f-? ?22.*free
+jets|USA|B-1B|B-1B Lancer|b-? ?1
+jets|USA|C-130|C-130 Hercules|c-? ?130
+jets|USA|AC-130|AC-130 gunship|ac-? ?130
+jets|USA|E-3|E-3 Sentry AWACS|e-? ?3|awacs
+jets|Sweden|Saab 37 Viggen|Saab 37 Viggen|viggen
+jets|Sweden|Saab 35 Draken|Saab 35 Draken|draken
+jets|India|Tejas|HAL Tejas|tejas
+jets|Germany|Tornado|Panavia Tornado|tornado
+heli|USSR|Mi-26|Mi-26 Halo|mi-? ?26
+heli|Russia|Mi-28|Mi-28 Havoc|mi-? ?28
+heli|USA|AH-1 Cobra|AH-1 Cobra|cobra|ah-? ?1
+heli|USA|V-22 Osprey|V-22 Osprey|osprey|v-? ?22
+heli|Germany|Tiger EC665|Eurocopter Tiger|tiger
+navy|UK|HMS Dreadnought|HMS Dreadnought 1906|dreadnought
+navy|UK|HMS Hood|HMS Hood battlecruiser|hood
+navy|Russia|Admiral Kuznetsov|Admiral Kuznetsov carrier|kuznetsov
+navy|USA|Ohio class|Ohio class submarine|ohio
+navy|USA|PT boat|PT-109 torpedo boat|pt-? ?(109|boat)|torpedo boat
+navy|USA|Zumwalt|USS Zumwalt|zumwalt
