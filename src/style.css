@@ -45,7 +45,7 @@ kbd{font:600 11px/1 inherit;border:1px solid var(--line);border-radius:3px;paddi
 .touch #tools{top:calc(8px + env(safe-area-inset-top));right:calc(8px + env(safe-area-inset-right))}.touch #tools button{min-height:44px;padding:8px 12px}.touch #place{top:calc(14px + env(safe-area-inset-top));left:calc(14px + env(safe-area-inset-left))}
 .touch #stick{left:calc(28px + env(safe-area-inset-left));bottom:calc(32px + env(safe-area-inset-bottom))}.touch .rows button,.touch .legend button{min-height:44px;align-items:center}
 @media(orientation:portrait){.touch #place{top:calc(62px + env(safe-area-inset-top))}.touch #tools{left:8px;justify-content:space-between}}
-@media(orientation:landscape) and (max-height:500px){.touch #card{bottom:14px}.touch #info{top:0;bottom:0;max-height:none;width:min(320px,44vw)}#start h1{font-size:34px;margin-bottom:8px}#start{padding:20px 32px}#enter{margin:14px 0}#panel{inset:6px}#panel header{padding:8px 56px 8px 16px}}
+@media(orientation:landscape) and (max-height:500px){.touch #card{bottom:14px}.touch #info{top:0;bottom:0;max-height:none;width:min(320px,44vw)}#start h1{font-size:34px;margin:auto 0 8px;max-width:none}#start{padding:40px 32px 16px;justify-content:flex-start;overflow:auto}#enter{margin:14px 0}#panel{inset:6px}#panel header{padding:8px 56px 8px 16px}}
 @media(max-width:520px){#panel header{flex-wrap:wrap;gap:8px}#find{max-width:none;flex-basis:100%}}
 @media(prefers-reduced-motion:no-preference){#start{transition:opacity .5s}#start.gone{opacity:0;pointer-events:none}}
 

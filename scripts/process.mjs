@@ -62,13 +62,25 @@ function squash(doc, target, err = 0.04) { // err: допустимая ошиб
   }
 }
 // Обрезка в исходных координатах: круг (x, z, r), границы по высоте y…y1 или рамка x0…x1, z0…z1
-function crop(doc, { x = 0, z = 0, r = 1e9, y = -1e9, y1 = 1e9, x0 = -1e9, x1 = 1e9, z0 = -1e9, z1 = 1e9 }) {
+function crop(doc, { x = 0, z = 0, r = 1e9, y = -1e9, y1 = 1e9, x0 = -1e9, x1 = 1e9, z0 = -1e9, z1 = 1e9, sx = 0, sz = 0 }) { // sx, sz: наклон нижней границы, если земля под сканом не ровная
   for (const n of doc.getRoot().listNodes()) { let m = n.getMesh(); if (!m) continue; const W = n.getWorldMatrix();
     const src0 = m; m = src0.clone(); n.setMesh(m); for (const old of m.listPrimitives()) m.removePrimitive(old).addPrimitive(old.clone()); // сетка может быть общей у двух узлов
     for (const p of m.listPrimitives()) { const P = p.getAttribute('POSITION'), I = p.getIndices(), N = P.getCount(), ok = new Uint8Array(N), v = [];
-      for (let i = 0; i < N; i++) { P.getElement(i, v); const q = [0, 1, 2].map((k) => W[k] * v[0] + W[4 + k] * v[1] + W[8 + k] * v[2] + W[12 + k]); ok[i] = q[1] >= y && q[1] <= y1 && q[0] >= x0 && q[0] <= x1 && q[2] >= z0 && q[2] <= z1 && Math.hypot(q[0] - x, q[2] - z) <= r; }
+      for (let i = 0; i < N; i++) { P.getElement(i, v); const q = [0, 1, 2].map((k) => W[k] * v[0] + W[4 + k] * v[1] + W[8 + k] * v[2] + W[12 + k]); ok[i] = q[1] >= y + sx * q[0] + sz * q[2] && q[1] <= y1 && q[0] >= x0 && q[0] <= x1 && q[2] >= z0 && q[2] <= z1 && Math.hypot(q[0] - x, q[2] - z) <= r; }
       const src = I ? I.getArray() : Uint32Array.from({ length: N }, (_, i) => i), out = []; for (let i = 0; i < src.length; i += 3) if (ok[src[i]] && ok[src[i + 1]] && ok[src[i + 2]]) out.push(src[i], src[i + 1], src[i + 2]);
       p.setIndices(doc.createAccessor().setType('SCALAR').setArray(new Uint32Array(out)).setBuffer(doc.getRoot().listBuffers()[0])); if (out.length) compactPrimitive(p); else m.removePrimitive(p); } }
+}
+// Убирает оторванные куски сканов: острова, где треугольников меньше доли min
+function islands(doc, min) {
+  const id = new Map(), up = [], find = (a) => { while (up[a] !== a) a = up[a] = up[up[a]]; return a; }, all = [];
+  for (const n of doc.getRoot().listNodes()) { const m = n.getMesh(); if (!m) continue; const W = n.getWorldMatrix(), v = [];
+    for (const p of m.listPrimitives()) { const P = p.getAttribute('POSITION'), I = p.getIndices(), N = P.getCount(), key = new Int32Array(N);
+      for (let i = 0; i < N; i++) { P.getElement(i, v); const k = [0, 1, 2].map((k) => Math.round((W[k] * v[0] + W[4 + k] * v[1] + W[8 + k] * v[2] + W[12 + k]) * 1e4)).join(); if (!id.has(k)) { id.set(k, up.length); up.push(up.length); } key[i] = id.get(k); }
+      const src = I ? I.getArray() : Uint32Array.from({ length: N }, (_, i) => i); all.push({ m, p, key, src });
+      for (let i = 0; i < src.length; i += 3) { const a = find(key[src[i]]); up[find(key[src[i + 1]])] = a; up[find(key[src[i + 2]])] = a; } } }
+  const cnt = new Map(); let T = 0; for (const { key, src } of all) for (let i = 0; i < src.length; i += 3) { const a = find(key[src[i]]); cnt.set(a, (cnt.get(a) || 0) + 1); T++; }
+  for (const { m, p, key, src } of all) { const out = []; for (let i = 0; i < src.length; i += 3) if (cnt.get(find(key[src[i]])) >= T * min) out.push(src[i], src[i + 1], src[i + 2]);
+    p.setIndices(doc.createAccessor().setType('SCALAR').setArray(new Uint32Array(out)).setBuffer(doc.getRoot().listBuffers()[0])); if (out.length) compactPrimitive(p); else m.removePrimitive(p); }
 }
 // Площадь по осям: угол главной оси в плане и габариты без антенн и прутьев (0,4% площади с каждого края)
 function shape(doc) {
@@ -105,6 +117,7 @@ async function run(id, err) {
   await doc.transform(metalRough(), flatten(), dedup(), prune());
   // поворот, посадка на пол, масштаб
   if (fix.crop) crop(doc, fix.crop);
+  if (fix.islands) islands(doc, fix.islands);
   const deg = Math.PI / 180, [rx, ry, rz] = (fix.rot || [0, 0, 0]).map((v) => v * deg);
   const R = (a, t) => { const c = Math.cos(t), s = Math.sin(t); return a === 'x' ? [1, 0, 0, 0, 0, c, s, 0, 0, -s, c, 0, 0, 0, 0, 1] : a === 'y' ? [c, 0, -s, 0, 0, 1, 0, 0, s, 0, c, 0, 0, 0, 0, 1] : [c, s, 0, 0, -s, c, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]; };
   let M = mul(R('y', ry), mul(R('x', rx), R('z', rz)));
