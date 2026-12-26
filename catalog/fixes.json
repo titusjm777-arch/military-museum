@@ -828,5 +828,40 @@
   "lite": 16000,
   "liteErr": 0.001,
   "yaw": -90
+ },
+ "imr2": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 28000,
+  "liteErr": 0.0008
+ },
+ "bat2": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 28000,
+  "liteErr": 0.0008
+ },
+ "ejder": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "qalqon": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "bmd1uz": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
  }
 }

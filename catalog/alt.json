@@ -628,5 +628,50 @@
   "faces": 60000,
   "mb": 0,
   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "imr2": {
+  "uid": "own-imr2",
+  "name": "ИМР-2",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "bat2": {
+  "uid": "own-bat2",
+  "name": "БАТ-2",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "ejder": {
+  "uid": "own-ejder",
+  "name": "Ejder Yalçın",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "qalqon": {
+  "uid": "own-qalqon",
+  "name": "«Калкон»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "bmd1uz": {
+  "uid": "own-bmd1uz",
+  "name": "БМД-1",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
  }
 }
