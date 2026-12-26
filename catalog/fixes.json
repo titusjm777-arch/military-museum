@@ -763,5 +763,70 @@
   "real": true,
   "noturn": true,
   "tris": 90000
+ },
+ "brm1k": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "brem1": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "d1": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 16000,
+  "liteErr": 0.001
+ },
+ "giatsintb": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 16000,
+  "liteErr": 0.001
+ },
+ "sani": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "m160": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 16000,
+  "liteErr": 0.001
+ },
+ "m2b11": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 16000,
+  "liteErr": 0.001,
+  "yaw": -90
+ },
+ "m120": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 16000,
+  "liteErr": 0.001
+ },
+ "bm37": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 16000,
+  "liteErr": 0.001,
+  "yaw": -90
  }
 }

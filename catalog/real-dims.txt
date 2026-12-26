@@ -203,3 +203,8 @@ c295 A 24.5
 mushshak A 7.0
 anka A 8.6
 wingloong A 9.05
+brm1k 2.94 1.92
+brem1 3.46 2.425
+d1 1.9 1.8
+giatsintb 2.788 2.76
+sani 2.342 2.52

@@ -70,6 +70,8 @@ export const whip = (k, x, y, z, h = 1.6) => { k.cyl('paint', 0.045, 0.1, { at: 
 export function shovel(k, x, y, z, o = {}) { k.cyl('wood', 0.018, 0.75, { axis: 'x', at: [x, y, z], n: 8, ...o }); k.box('gun', 0.26, 0.17, 0.012, { at: [x + 0.48, y, z], ...o }); }
 export const cable = (k, pts, r = 0.014) => k.tube('steel', pts, r, { seg: pts.length * 9, n: 6 });
 
+// Маховик наводки
+export const wheelHand = (k, x, y, z, r, o = {}) => { k.add('steel', new THREE.TorusGeometry(r, r * 0.09, 6, 22), { at: [x, y, z], ...o }); for (const a of [0, 60, 120]) k.box('steel', r * 1.9, r * 0.12, 0.012, { at: [x, y, z], r: [o.r?.[0] ?? 0, o.r?.[1] ?? 0, a], c: 0 }); };
 // ---- авиация ----
 // Фюзеляж: сечения [x, y центра, полувысота верх, полувысота низ, полуширина, показатель (2 круг, 3+ ящик)]
 export const body = (k, mat, sec, o = {}) => { const n = o.n ?? 36; return k.loft(mat, sec.map(([x, y, u, d, w, e = 2]) => [...Array(n)].map((_, i) => { const a = (i / n) * 6.2832, c = Math.cos(a), s = Math.sin(a), f = (t) => Math.sign(t) * Math.pow(Math.abs(t), 2 / e); return [x, y + f(s) * (s > 0 ? u : d), f(c) * w]; })), { crease: 42, ...o }); };

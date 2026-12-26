@@ -1,9 +1,8 @@
 // Буксируемые пушки и броневики своей работы: node scripts/forge/wheeled.mjs [d20|mt12|maxxprouz|rg33]
 import * as THREE from 'three'; import { Kit, rad } from './kit.mjs';
-import { mats, along, rod, bar, at, hull, tyre, barrel, brake, hatch, scope, m2hb, lamp, hook, stow, whip, cable } from './parts.mjs';
+import { mats, along, rod, bar, at, hull, tyre, barrel, brake, hatch, scope, m2hb, lamp, hook, stow, whip, cable, wheelHand } from './parts.mjs';
 const S2 = [-1, 1], GREEN = [92, 98, 68], TAN = [166, 138, 92];
 const arch = (xc, yc, r, n = 10) => [...Array(n + 1)].map((_, i) => { const a = (i / n) * Math.PI; return [xc + Math.cos(a) * r, yc + Math.sin(a) * r]; }); // арка колеса, справа налево
-const wheelHand = (k, x, y, z, r, o = {}) => { k.add('steel', new THREE.TorusGeometry(r, r * 0.09, 6, 22), { at: [x, y, z], ...o }); for (const a of [0, 60, 120]) k.box('steel', r * 1.9, r * 0.12, 0.012, { at: [x, y, z], r: [o.r?.[0] ?? 0, o.r?.[1] ?? 0, a], c: 0 }); };
 
 const make = {
   async d20(k) { const gy = 1.24, wx = 0;

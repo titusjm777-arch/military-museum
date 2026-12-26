@@ -41,11 +41,12 @@
 
 ## Свои модели
 
-18 машин сделаны кодом по открытым размерам и фотографиям: чистых моделей на Sketchfab для них не нашлось.
+27 машин сделаны кодом по открытым размерам и фотографиям: чистых моделей на Sketchfab для них не нашлось.
 
 - `node scripts/forge/tank.mjs [t62|t62m|t64|t80uz]`: танки
-- `node scripts/forge/tracked.mjs [gvozdika|pion|giatsint|nona|btrd]`: гусеничные машины
+- `node scripts/forge/tracked.mjs [gvozdika|pion|giatsint|nona|btrd|brm1k|brem1]`: гусеничные машины
 - `node scripts/forge/wheeled.mjs [d20|mt12|maxxprouz|rg33]`: пушки и броневики
+- `node scripts/forge/towed.mjs [d1|giatsintb|m2b11|bm37|sani|m120|m160]`: буксируемые орудия, миномёты, «Сани» на ГАЗ-66
 - `node scripts/forge/air.mjs [c295|mushshak|anka|wingloong|s200]`: самолёты, беспилотники, С-200
 
 После этого запустить `node scripts/process.mjs <id>` и `node scripts/layout.mjs`. Общие детали лежат в `scripts/forge/kit.mjs` и `scripts/forge/parts.mjs`. Посмотреть модель до обработки: `review.html?raw=1&ids=pion`.

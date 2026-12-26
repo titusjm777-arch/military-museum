@@ -547,5 +547,86 @@
   "faces": 60000,
   "mb": 0,
   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "brm1k": {
+  "uid": "own-brm1k",
+  "name": "БРМ-1К",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "brem1": {
+  "uid": "own-brem1",
+  "name": "БРЭМ-1",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "d1": {
+  "uid": "own-d1",
+  "name": "Д-1",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "giatsintb": {
+  "uid": "own-giatsintb",
+  "name": "2А36 «Гиацинт-Б»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "sani": {
+  "uid": "own-sani",
+  "name": "2С12 «Сани»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "m160": {
+  "uid": "own-m160",
+  "name": "М-160",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "m2b11": {
+  "uid": "own-m2b11",
+  "name": "2Б11",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "m120": {
+  "uid": "own-m120",
+  "name": "М-120",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "bm37": {
+  "uid": "own-bm37",
+  "name": "БМ-37",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
  }
 }
