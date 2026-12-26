@@ -103,6 +103,12 @@ out.spine = { x0: -SPINE / 2, x1: SPINE / 2, z0: spineEnd, z1: -ATR.d / 2, h: 12
   out.halls.push({ ...hall, x0: -depth / 2, x1: depth / 2, z0: spineEnd - span, z1: spineEnd, door: { x: 0, z: spineEnd, w: 14, axis: 'x' }, count: items.length });
 }
 
+{ // крыло «Фронты»: галерея на юг от атриума, ворота попарно друг против друга, хронология слева направо
+  const F = JSON.parse(fs.readFileSync('catalog/fronts.json', 'utf8')), z0 = ATR.d / 2, first = z0 + 30, step = 32;
+  out.fronts = F.map((f, i) => ({ ...f, side: i % 2 ? -1 : 1, seg: i >> 1, z: first + (i >> 1) * step, near: (i >> 1) < 3 }));
+  out.fspine = { x0: -SPINE / 2, x1: SPINE / 2, z0, z1: first + (Math.ceil(F.length / 2) - 1) * step + step / 2 + 6, h: 12, step };
+}
+
 // Проверка: никто не пересекается и не торчит из зала
 const errs = [];
 for (const a of out.exhibits) {

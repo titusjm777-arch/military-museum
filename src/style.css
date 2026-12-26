@@ -41,10 +41,12 @@ kbd{font:600 11px/1 inherit;border:1px solid var(--line);border-radius:3px;paddi
 .group h3{margin:22px 0 8px;font-size:15px;color:var(--dim);font-weight:600}
 .rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 16px}
 .rows button{display:flex;justify-content:space-between;gap:10px;text-align:left;padding:7px 8px;border-radius:5px;font-size:14px}.rows button:hover{background:#fff1}.rows small{color:var(--dim);white-space:nowrap}
+#body svg .war{fill:#4a2f1a;stroke:#a97b45}#body svg .war:hover{fill:#6b4424}#body svg text.yr{font-size:11px;fill:#e8d3ae}
+.wars{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.wars button{height:150px;border-radius:8px;background-size:cover;background-position:center;background-color:#14305f;display:flex;flex-direction:column;justify-content:flex-end;text-align:left;padding:12px 14px}.wars button:hover{outline:2px solid var(--hot)}.wars b{font-size:16px;line-height:1.2}.wars small{color:#d8cfbc;margin-top:4px;font-size:13px;line-height:1.3}
 /* телефон */
 .touch #tools{top:calc(8px + env(safe-area-inset-top));right:calc(8px + env(safe-area-inset-right))}.touch #tools button{min-height:44px;padding:8px 12px}.touch #place{top:calc(14px + env(safe-area-inset-top));left:calc(14px + env(safe-area-inset-left))}
 .touch #stick{left:calc(28px + env(safe-area-inset-left));bottom:calc(32px + env(safe-area-inset-bottom))}.touch .rows button,.touch .legend button{min-height:44px;align-items:center}
-@media(orientation:portrait){.touch #place{top:calc(62px + env(safe-area-inset-top))}.touch #tools{left:8px;justify-content:space-between}}
+@media(orientation:portrait){.touch #place{top:calc(62px + env(safe-area-inset-top))}.touch #tools{left:8px;justify-content:space-between}.touch #tools [data-act=quality]{margin-left:auto}.touch #place{max-width:calc(100vw - 165px)}}
 @media(orientation:landscape) and (max-height:500px){.touch #card{bottom:14px}.touch #info{top:0;bottom:0;max-height:none;width:min(320px,44vw)}#start h1{font-size:34px;margin:auto 0 8px;max-width:none}#start{padding:40px 32px 16px;justify-content:flex-start;overflow:auto}#enter{margin:14px 0}#panel{inset:6px}#panel header{padding:8px 56px 8px 16px}}
 @media(max-width:520px){#panel header{flex-wrap:wrap;gap:8px}#find{max-width:none;flex-basis:100%}}
 @media(prefers-reduced-motion:no-preference){#start{transition:opacity .5s}#start.gone{opacity:0;pointer-events:none}}
