@@ -863,5 +863,71 @@
   "tris": 90000,
   "lite": 24000,
   "liteErr": 0.0016
+ },
+ "hq12": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "hq7": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "tu134": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "wj600": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "ch92": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "scaneagle": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "orbiter2": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "orbiter3": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "flexrotor": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "lochin": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "lochind": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
  }
 }

@@ -1,5 +1,5 @@
 // Буксируемые пушки и броневики своей работы: node scripts/forge/wheeled.mjs [d20|mt12|maxxprouz|rg33|ejder|qalqon]
-import * as THREE from 'three'; import { Kit, rad } from './kit.mjs';
+import * as THREE from 'three'; import { Kit, V, rad } from './kit.mjs';
 import { mats, along, rod, bar, at, hull, tyre, barrel, brake, hatch, scope, m2hb, lamp, hook, stow, whip, cable, wheelHand, UZB } from './parts.mjs';
 const S2 = [-1, 1], GREEN = [92, 98, 68], TAN = [166, 138, 92];
 const arch = (xc, yc, r, n = 10) => [...Array(n + 1)].map((_, i) => { const a = (i / n) * Math.PI; return [xc + Math.cos(a) * r, yc + Math.sin(a) * r]; }); // арка колеса, справа налево
@@ -159,6 +159,9 @@ const make = {
     k.lathe('paint', [[0.44, 0], [0.44, 0.05], [0.38, 0.09], [0, 0.1]], { at: [-0.55, D, 0], n: 32 }); k.box('gun', 0.34, 0.03, 0.03, { at: [-0.55, D + 0.12, 0], c: 0 }); k.box('paint', 0.6, 0.05, 0.62, { at: [-1.62, D + 0.015, 0], c: 0.015 }); whip(k, -2.1, D, 0.45, 1.5);
     // корма: две створки
     for (const s of S2) { k.box('paint', 0.04, 1.02, 0.72, { at: [-2.515, 1.25, s * 0.38], c: 0.012 }); k.box('gun', 0.03, 0.24, 0.32, { at: [-2.43, 2.06, s * 0.38], r: [0, 0, -16], c: 0 }); k.box('glass', 0.04, 0.16, 0.24, { at: [-2.435, 2.06, s * 0.38], r: [0, 0, -16], c: 0 }); for (const y of [0.95, 1.55]) k.cyl('gun', 0.024, 0.14, { at: [-2.54, y, s * 0.76], n: 10 }); } k.box('gun', 0.05, 0.16, 0.05, { at: [-2.55, 1.3, 0.1], c: 0.01 }); k.box('gun', 0.24, 0.05, 1.5, { at: [-2.5, 0.54, 0], c: 0.01 });
+    // заводские габариты из каталога: 5840×2150×2350 мм. Колёса остаются круглыми: база растянута между арками, верх и ширина поджаты
+    for (const L of Object.values(k.parts)) for (const g of L) { const P = g.attributes.position, N = g.attributes.normal; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), sy = y > 1 ? 0.925 : 1; P.setXYZ(i, x + 0.07 * Math.max(-1, Math.min(1, x / 0.9)), y > 1 ? 1 + (y - 1) * sy : y, z * 0.92); const n = V(N.getX(i), N.getY(i) / sy, N.getZ(i) / 0.92).normalize(); N.setXYZ(i, n.x, n.y, n.z); } }
+    k.tube('gun', [[2.86, 0.6, -0.52], [3.06, 0.72, -0.54], [3.12, 1.02, -0.52], [3.08, 1.3, -0.44], [3.08, 1.34, 0], [3.08, 1.3, 0.44], [3.12, 1.02, 0.52], [3.06, 0.72, 0.54], [2.86, 0.6, 0.52]], 0.026, { seg: 80, n: 9, t: 0.3 }); for (const y of [0.78, 1.04]) k.cyl('gun', 0.021, 1.05, { axis: 'z', at: [3.09 + (y - 0.78) * 0.1, y, 0], n: 10 }); for (const s of S2) { rod(k, 'gun', [2.8, 1.04, s * 0.46], [3.11, 1.04, s * 0.5], 0.02); rod(k, 'gun', [3.07, 0.74, s * 0.2], [3.08, 1.32, s * 0.2], 0.018); }
     const p = await mats([50, 55, 62], [], { seed: 30, rough: 0.62, metal: 0.12, dust: 0.05 }), f = await mats([74, 81, 90], [], { seed: 32, rough: 0.62, metal: 0.12, dust: 0.05 }); return { ...p, fender: f.paint, ...UZB };
   },
 };

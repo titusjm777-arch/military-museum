@@ -212,3 +212,10 @@ bmd1uz 2.63 1.97
 imr2 - 3.68
 bat2 4.0 3.69
 ejder 2.48 -
+qalqon 2.15 2.35
+tu134 A 29.0
+wj600 A 5.3
+ch92 A 4.1
+scaneagle A 1.71
+lochin A 2.06
+lochind A 1.8

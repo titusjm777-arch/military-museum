@@ -673,5 +673,104 @@
   "faces": 60000,
   "mb": 0,
   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "hq12": {
+  "uid": "own-hq12",
+  "name": "HQ-12 (KS-1C)",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "hq7": {
+  "uid": "own-hq7",
+  "name": "HQ-7 (FM-90)",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "tu134": {
+  "uid": "own-tu134",
+  "name": "Ту-134",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "wj600": {
+  "uid": "own-wj600",
+  "name": "WJ-600",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "ch92": {
+  "uid": "own-ch92",
+  "name": "CH-92A",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "scaneagle": {
+  "uid": "own-scaneagle",
+  "name": "ScanEagle",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "orbiter2": {
+  "uid": "own-orbiter2",
+  "name": "Orbiter 2",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "orbiter3": {
+  "uid": "own-orbiter3",
+  "name": "Orbiter 3",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "flexrotor": {
+  "uid": "own-flexrotor",
+  "name": "Flexrotor",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "lochin": {
+  "uid": "own-lochin",
+  "name": "Lochin HA-341 M1",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "lochind": {
+  "uid": "own-lochind",
+  "name": "Lochin D-341",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
  }
 }
