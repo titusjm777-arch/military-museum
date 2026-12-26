@@ -7,9 +7,9 @@ cromwell|2
 7tp|2
 il2|2
 t55|1
-t64|3
+t64|alt|{"year":1985,"mass":42.4,"fact":"Т-64 первым в мире получил комбинированную броню и автомат заряжания в серии. На Т-64БВ добавили динамическую защиту «Контакт-1»."}
 t72|2
-t80|2
+t80|2|{"name":"Т-80У","year":1985,"mass":46,"fact":"Развитие первого серийного танка с газотурбинным двигателем как основным."}
 pt76|3
 bmp2|1
 bmd1|3|{"name":"БМД-2","year":1985,"size":5.91,"mass":8.2,"fact":"Десантная боевая машина: её сбрасывают с самолёта на парашютах. Вооружена 30-мм пушкой."}
@@ -50,12 +50,12 @@ akatsiyauz|2
 su25uz|5
 cougaruz|1
 t72b3|3
-t62m|t62#5
+t62m|alt
 bmd4m|1
 btr82a|4
 typhoonk|3
 kamaz|4
-bulat|=t64|{"note":"«Булат» — украинская модернизация Т-64Б. Показана базовая модель Т-64."}
+bulat|=t64|{"note":"«Булат» — украинская модернизация Т-64Б. Показан Т-64БВ, из которого его делали."}
 oplot|3
 leo2ua|=leo2|{"name":"Leopard 2A6"}
 bradleyua|bradley#4
@@ -126,3 +126,40 @@ camel|alt
 leo1|alt|{"name":"Leopard 1A4","year":1974,"mass":42.4}
 bmp2uz|=bmp2
 uazuz|=uaz
+reaper|alt
+t80uz|alt
+t62muz|=t62m
+bmp1uz|alt
+bmd2uz|=bmd1
+btr60uz|=btr60
+btr70uz|alt
+humveeuz|=humvee
+tigruz|=tigr
+typhoonkuz|=typhoonk
+shilkauz|=shilka
+strela1uz|alt
+uraganuz|alt
+tochkauz|alt
+orlanuz|=orlan
+j10uz|=j10
+su27uz|=su27
+su24uz|=su24
+su17uz|alt
+tucanouz|alt
+l39uz|alt
+il76uz|=il76
+an12uz|alt
+an26uz|alt
+c390uz|alt
+pc12uz|alt
+mi24uz|=mi24
+mi26uz|=mi26
+h215uz|alt
+h125uz|alt
+uh60uz|=uh60
+tb2uz|=tb2
+aksunguruz|alt
+s125uz|alt
+hq9uz|alt
+f4|alt
+mig23|alt|{"name":"МиГ-23МЛ"}

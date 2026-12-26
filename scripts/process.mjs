@@ -92,6 +92,14 @@ function shape(doc) {
   const span = (f) => { const l = pts.map((o, i) => [f(o), w[i]]).sort((a, b) => a[0] - b[0]); let c = 0, lo, hi; for (const [x, a] of l) { c += a; if (lo === undefined && c > A * 0.004) lo = x; if (c < A * 0.996) hi = x; } return hi - lo; };
   return { ang: Math.atan2(2 * xz, xx - zz) / 2, span, sx: span((o) => o[0]), sy: span((o) => o[1]), sz: span((o) => o[2]) };
 }
+// Силуэт: размах по высоте и ширине в 64 ломтях вдоль машины. Если после упрощения ломоть усох вдвое, порвался ствол, мачта или балка
+function outline(doc, [x0, x1]) {
+  const n = 64, h = (x1 - x0) / n, S = Array.from({ length: n }, () => [1e9, -1e9, 1e9, -1e9]), v = [], put = (x, y, z) => { const q = S[Math.max(0, Math.min(n - 1, Math.floor((x - x0) / h)))]; if (y < q[0]) q[0] = y; if (y > q[1]) q[1] = y; if (z < q[2]) q[2] = z; if (z > q[3]) q[3] = z; };
+  for (const nd of doc.getRoot().listNodes()) { const m = nd.getMesh(); if (!m) continue; const W = nd.getWorldMatrix(), g = (P, i) => { P.getElement(i, v); return [0, 1, 2].map((k) => W[k] * v[0] + W[4 + k] * v[1] + W[8 + k] * v[2] + W[12 + k]); };
+    for (const p of m.listPrimitives()) { const P = p.getAttribute('POSITION'), I = p.getIndices(); if (!P || p.getMode() !== 4) continue; const N = I ? I.getCount() : P.getCount(); for (let i = 0; i < N; i += 3) { const t = [0, 1, 2].map((k) => g(P, I ? I.getScalar(i + k) : i + k)); for (let e = 0; e < 3; e++) { const a = t[e], b = t[(e + 1) % 3], c = Math.min(200, Math.ceil(Math.abs(b[0] - a[0]) / (h * 0.45))) || 1; for (let j = 0; j <= c; j++) put(a[0] + ((b[0] - a[0]) * j) / c, a[1] + ((b[1] - a[1]) * j) / c, a[2] + ((b[2] - a[2]) * j) / c); } } } }
+  return S.map(([a, b, c, d]) => (b < a ? [0, 0] : [b - a, d - c]));
+}
+const torn = (A, B) => A.some(([h, w], i) => h > 0.02 && B[i][0] < h * 0.5 && B[i][1] < w * 0.5);
 const tris = (doc) => doc.getRoot().listMeshes().flatMap((m) => m.listPrimitives()).reduce((s, p) => s + (p.getIndices()?.getCount() ?? p.getAttribute('POSITION')?.getCount() ?? 0) / 3, 0);
 
 const PROPS = process.argv.includes('--props'); // предметы Poly Haven: уже в метрах, не масштабируем
@@ -137,9 +145,10 @@ async function run(id, err) {
   for (const n of root.listNodes()) { const m = n.getMesh(); if (!m) continue; const mm = m.listParents().filter((p) => p.propertyType === 'Node').length > 1 ? m.clone() : m; n.setMesh(mm); transformMesh(mm, K ? mul(K, n.getMatrix()) : n.getMatrix()); n.setMatrix([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]); }
   for (const m of root.listMaterials()) { // тяжёлые эффекты материалов не нужны
     for (const x of m.listExtensions()) if (!/unlit/i.test(x.extensionName)) m.setExtension(x.extensionName, null);
+    if (fix.tint) m.setBaseColorFactor([...fix.tint, 1]); // подкрасить, сохранив текстуру
     if (fix.paint && (!fix.paintRe || new RegExp(fix.paintRe).test(m.getName()))) m.setBaseColorTexture(null).setEmissiveTexture(null).setEmissiveFactor([0, 0, 0]).setBaseColorFactor([...fix.paint, 1]).setMetallicFactor(0.15).setRoughnessFactor(0.72).setMetallicRoughnessTexture(null).setAlphaMode('OPAQUE');
   }
-  const full = getBounds(scene);
+  const full = getBounds(scene), X = [full.min[0], full.max[0]], shape0 = outline(doc, X);
   await doc.transform(join({ keepNamed: false }), weld());
   const mid = tris(doc);
   if (mid > TRIS) await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio: TRIS / mid, error: 0.002, lockBorder: false }));
@@ -147,14 +156,14 @@ async function run(id, err) {
   if (tris(doc) > TRIS * 1.35) squash(doc, TRIS * 1.2, fix.err);
   await doc.transform(prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [TEX, TEX], quality: 82 }), unpartition());
   const after = tris(doc), box = getBounds(scene), body = shape(doc);
-  const lost = [0, 2].some((k) => box.max[k] - box.min[k] < (full.max[k] - full.min[k]) * 0.97); // упрощение съело ствол или крыло: повторяем бережнее
+  const lost = [0, 2].some((k) => box.max[k] - box.min[k] < (full.max[k] - full.min[k]) * 0.97) || torn(shape0, outline(doc, X)); // упрощение съело ствол или крыло: повторяем бережнее
   if (lost && !(err <= 0.0012)) return run(id, err ? err / 2.5 : 0.006);
   if (!PROPS) { // лёгкая версия для телефона
     let lite; for (const e of [undefined, 0.006, 0.0025, 0.001]) { // бережнее, пока не уцелеют ствол и крылья
       lite = cloneDocument(doc); lite.setLogger(doc.getLogger()); const er = e ?? fix.err;
       if (after > 15000) await lite.transform(simplify({ simplifier: MeshoptSimplifier, ratio: 15000 / after, error: er || 0.01 }));
       if (tris(lite) > 20000) squash(lite, 17000, er);
-      const q = getBounds(lite.getRoot().getDefaultScene() || lite.getRoot().listScenes()[0]); if (![0, 2].some((k) => q.max[k] - q.min[k] < (box.max[k] - box.min[k]) * 0.97)) break;
+      const q = getBounds(lite.getRoot().getDefaultScene() || lite.getRoot().listScenes()[0]); if (![0, 2].some((k) => q.max[k] - q.min[k] < (box.max[k] - box.min[k]) * 0.97) && !torn(shape0, outline(lite, X))) break;
     }
     await lite.transform(prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [512, 512], quality: 78 }), unpartition(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
     fs.mkdirSync('public/lite', { recursive: true }); await io.write(`public/lite/${id}.glb`, lite);

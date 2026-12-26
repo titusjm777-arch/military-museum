@@ -149,7 +149,7 @@ export function buildWorld(scene, data) {
   flush();
   // залы
   for (const h of data.halls) {
-    const uz = h.id === 'uz', big = h.h >= 18; b.box(uz ? M.girih : M[h.floor], h.x0, h.x1, -0.2, 0, h.z0, h.z1); roof(h, h.h, h.id === 'ww1' || h.id === 'navy' ? M.lamp : M.sky, M.oyma, big ? M.steel : M.beam);
+    const uz = h.id.startsWith('uz'), big = h.h >= 18; b.box(uz ? M.girih : M[h.floor], h.x0, h.x1, -0.2, 0, h.z0, h.z1); roof(h, h.h, h.id === 'ww1' || h.id === 'navy' ? M.lamp : M.sky, M.oyma, big ? M.steel : M.beam);
     const W = h.wall === 'brick' ? M.brick : M.ganch, d = h.door, gap = d.axis === 'z' ? { a: d.z - d.w / 2, b: d.z + d.w / 2, h: DH } : { a: d.x - d.w / 2, b: d.x + d.w / 2, h: 10 };
     const o = d.axis === 'z' ? 0.3 : 0;
     wall(W, h.side === 1 ? h.x0 + o : h.x0 - T, h.side === 1 ? h.x0 + o + 0.3 : h.x0, h.z0, h.z1, h.h, h.side === 1 ? gap : null);

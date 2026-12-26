@@ -5,6 +5,7 @@ import fs from 'fs';
 
 const exhibits = JSON.parse(fs.readFileSync('catalog/exhibits.json', 'utf8'));
 const dims = fs.existsSync('public/models/dims.json') ? JSON.parse(fs.readFileSync('public/models/dims.json', 'utf8')) : {};
+for (const id of Object.keys(dims)) if (!fs.existsSync(`public/models/${id}.glb`)) delete dims[id]; // модель убрали или меняем: пока каркас
 const SHIP_SCALE = 1 / 40;
 
 // zlen: сколько зал занимает вдоль галереи; глубина считается по содержимому
@@ -15,7 +16,8 @@ const HALLS = [
   { id: 'ru', side: -1, zlen: 64, h: 15, title: 'Армия России', years: 'техника войны с 2022 года', floor: 'concrete', wall: 'wall', base: 'mud', tint: '#eef2f6' },
   { id: 'eu', side: -1, zlen: 52, h: 14, title: 'Армии Европы', years: 'наши дни', floor: 'marble', wall: 'plaster', base: 'cobble', tint: '#ffffff' },
   { id: 'gb', side: -1, zlen: 50, h: 14, title: 'Армия Великобритании', years: 'наши дни', floor: 'wood', wall: 'brick', base: 'grass', tint: '#fff3e0' },
-  { id: 'uz', side: 1, zlen: 58, h: 14, title: 'Армия Узбекистана', years: 'наши дни', floor: 'marble', wall: 'plaster', base: 'sand', tint: '#fff4dc' },
+  { id: 'uz', side: 1, zlen: 58, h: 14, title: 'Сухопутные войска Узбекистана', years: 'наши дни', floor: 'marble', wall: 'plaster', base: 'sand', tint: '#fff4dc' },
+  { id: 'uzair', side: 1, zlen: 116, h: 19, title: 'ВВС и ПВО Узбекистана', years: 'наши дни', floor: 'marble', wall: 'plaster', base: 'asphalt', tint: '#fff4dc' },
   { id: 'navy', side: 1, zlen: 36, h: 11, title: 'Флот. Модели 1:40', years: 'XVIII–XXI века', floor: 'wood', wall: 'plaster', base: 'metal', tint: '#b8dcff' },
   { id: 'cold', side: 1, zlen: 56, h: 13, title: 'Холодная война', years: '1946–1991', floor: 'concrete', wall: 'wall', base: 'snow', tint: '#dfeaff' },
   { id: 'ua', side: 1, zlen: 72, h: 15, title: 'Армия Украины', years: 'техника войны с 2022 года', floor: 'concrete', wall: 'wall', base: 'mud', tint: '#eef2f6' },
@@ -26,7 +28,7 @@ const HALLS = [
   { id: 'jets', side: 0, h: 34, title: 'Авиационный ангар', years: 'реактивная эра', floor: 'concrete', wall: 'metal', base: 'asphalt', tint: '#ffffff' },
 ];
 
-const AIR = new Set(['ww2a', 'jets', 'heli']);
+const AIR = new Set(['ww2a', 'jets', 'heli', 'uzair']);
 function footprint(e) {
   const d = dims[e.same || e.id];
   if (e.hall === 'navy') {

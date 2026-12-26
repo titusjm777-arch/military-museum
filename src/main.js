@@ -52,7 +52,7 @@ function stream() {
   const q = Q[quality], here = zone();
   for (const o of scene.children) { const z = o.userData.zone; if (z) { const h = halls.get(z); o.visible = z === here.id || (!halls.has(here.id) && Math.hypot(h.door.x - cam.position.x, h.door.z - cam.position.z) < 45); } }
   for (const e of E) e.d = Math.hypot(Math.max(0, Math.abs(cam.position.x - e.x) - e.l / 2), Math.max(0, Math.abs(cam.position.z - e.z) - e.w / 2));
-  const want = E.filter((e) => e.d < q.near && (here.id === e.hall || (!halls.has(here.id) && e.d < 60))).sort((a, b) => a.d - b.d).slice(0, q.cap), keep = new Set(want.map((e) => e.id));
+  const want = E.filter((e) => e.d < q.near * Math.min(3, Math.max(1, e.l / 9)) && (here.id === e.hall || (!halls.has(here.id) && e.d < 60))).sort((a, b) => a.d - b.d).slice(0, q.cap), keep = new Set(want.map((e) => e.id));
   for (const [id, s] of live) if (!keep.has(id) && s.state !== 'loading') { s.obj && free(s.obj); live.delete(id); }
   for (const e of want) {
     if (live.has(e.id)) continue;
@@ -112,7 +112,7 @@ function inspect(e) {
   orbit = new OrbitControls(cam, renderer.domElement); orbit.target.copy(c); orbit.enableDamping = true; orbit.minDistance = Math.max(0.6, e.l * 0.25); orbit.maxDistance = r * 1.5; orbit.maxPolarAngle = 1.56; orbit.enablePan = false; orbit.enabled = false;
   const n = (v) => v.toLocaleString('ru-RU'), I = $('#info'); I.querySelector('h2').textContent = e.name; I.querySelector('.fact').textContent = e.fact + (e.note ? ' ' + e.note : '');
   I.querySelector('dl').innerHTML = [['Страна', e.country], ['Год', e.year], [e.hall === 'navy' ? 'Длина корабля' : 'Наибольший размер', n(e.size) + ' м'], [e.hall === 'navy' ? 'Водоизмещение' : 'Масса', n(e.mass) + ' т'], ['Зал', H.title]].map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
-  const s = I.querySelector('.src'); if (!e.ready) s.textContent = 'Модель скоро появится. Каркас показывает настоящий размер машины.'; else { s.textContent = 'Модель: '; const a = document.createElement('a'); a.href = e.src.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = e.src.title; s.append(a, `, автор ${e.src.author}, лицензия ${e.src.license}. Модель облегчена для браузера.`); } I.hidden = false; $('#cross').hidden = true; frameView();
+  const s = I.querySelector('.src'); if (!e.ready) s.textContent = 'Модель скоро появится. Каркас показывает настоящий размер машины.'; else { s.textContent = 'Модель: '; const a = document.createElement('a'); a.href = e.src.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = e.src.title; s.append(a, e.src.license === 'own' ? ', сделана для этого музея.' : `, автор ${e.src.author}, лицензия ${e.src.license}. Модель облегчена для браузера.`); } I.hidden = false; $('#cross').hidden = true; frameView();
 }
 function leave() { orbit?.dispose(); orbit = look = null; $('#info').hidden = true; frameView(); $('#panel').hidden = true; $('#cross').hidden = false; mode = 'walk'; lock(); }
 function panel(kind) {

@@ -107,7 +107,11 @@
    0.12,
    0.15,
    0.08
-  ]
+  ],
+  "yaw": 180,
+  "crop": {
+   "z1": 25
+  }
  },
  "cougaruz": {
   "paint": [
@@ -118,17 +122,9 @@
   "yaw": 180
  },
  "t64": {
-  "paint": [
-   0.12,
-   0.15,
-   0.07
-  ],
-  "yaw": 180,
-  "crop": {
-   "y1": 2.6
-  },
-  "high": 2.3,
-  "wide": 3.42
+  "real": true,
+  "noturn": true,
+  "tris": 90000
  },
  "hurricane": {
   "yaw": 90
@@ -345,7 +341,9 @@
   "yaw": 180
  },
  "t62m": {
-  "yaw": 180
+  "real": true,
+  "noturn": true,
+  "tris": 90000
  },
  "typhoonk": {
   "yaw": 180
@@ -381,9 +379,6 @@
  },
  "tu95": {
   "yaw": 90
- },
- "reaper": {
-  "yaw": -90
  },
  "bt7": {
   "drop": [
@@ -434,5 +429,249 @@
    0,
    0
   ]
+ },
+ "a10": {
+  "yaw": -90
+ },
+ "b2": {
+  "yaw": -90
+ },
+ "bf109": {
+  "yaw": -90
+ },
+ "b17": {
+  "yaw": 90
+ },
+ "c130": {
+  "yaw": 90
+ },
+ "yak9": {
+  "yaw": 90
+ },
+ "tb2": {
+  "yaw": 90
+ },
+ "patria": {
+  "yaw": 180
+ },
+ "pt76": {
+  "yaw": 180,
+  "crop": {
+   "y": -166,
+   "sx": -0.00839,
+   "sz": 0.00529
+  }
+ },
+ "t55": {
+  "yaw": 180,
+  "axis": true,
+  "crop": {
+   "y": -263.24,
+   "sx": -0.02156,
+   "sz": -0.00253
+  },
+  "islands": 0.01
+ },
+ "t72": {
+  "crop": {
+   "y": -118.28,
+   "sx": -0.00871,
+   "sz": 0.0067
+  },
+  "islands": 0.01
+ },
+ "m60": {
+  "crop": {
+   "y": 90.6,
+   "sx": 0.0018,
+   "sz": -0.00623
+  },
+  "islands": 0.01
+ },
+ "btr60": {
+  "crop": {
+   "y": -0.0095,
+   "sx": 0.01928,
+   "sz": 0.00583
+  },
+  "islands": 0.05
+ },
+ "marderua": {
+  "crop": {
+   "y": 24.508,
+   "sx": 0.07385,
+   "sz": -0.017
+  },
+  "islands": 0.03
+ },
+ "amx13": {
+  "crop": {
+   "y": -0.719,
+   "sx": 0.01136,
+   "sz": 0.0038
+  },
+  "islands": 0.03,
+  "size": 4.92
+ },
+ "neptune": {
+  "yaw": 180,
+  "drop": [
+   "Material\\.00[12]"
+  ]
+ },
+ "himars": {
+  "yaw": 180,
+  "drop": [
+   "^Default_2_"
+  ]
+ },
+ "himarsua": {
+  "yaw": 180,
+  "drop": [
+   "missle"
+  ]
+ },
+ "tor": {
+  "crop": {
+   "x1": 2.6
+  }
+ },
+ "merkava": {
+  "tris": 110000,
+  "err": 0.0008,
+  "size": 8.18
+ },
+ "t80uz": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "abrams": {
+  "yaw": 180
+ },
+ "an12uz": {
+  "yaw": 90
+ },
+ "an26uz": {
+  "yaw": -90
+ },
+ "camel": {
+  "yaw": 90,
+  "drop": [
+   "ground1"
+  ]
+ },
+ "c390uz": {
+  "yaw": -90
+ },
+ "leo2": {
+  "yaw": 180
+ },
+ "mi35uz": {
+  "yaw": 180
+ },
+ "msta": {
+  "yaw": 180,
+  "wide": 3.4
+ },
+ "osprey": {
+  "yaw": 90
+ },
+ "pantsir": {
+  "yaw": 180
+ },
+ "smerch": {
+  "yaw": 180
+ },
+ "strela1uz": {
+  "yaw": 180
+ },
+ "uraganuz": {
+  "yaw": 180
+ },
+ "tochkauz": {
+  "yaw": 180
+ },
+ "kirov": {
+  "paint": [
+   0.1,
+   0.12,
+   0.135
+  ],
+  "yaw": 180
+ },
+ "t62": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "bradley": {
+  "yaw": 180,
+  "crop": {
+   "y": -3.2525,
+   "sx": -0.0023,
+   "sz": 0.0163
+  },
+  "islands": 0.01
+ },
+ "leo1": {
+  "crop": {
+   "y": -122.44
+  },
+  "islands": 0.01
+ },
+ "sherman": {
+  "yaw": 180,
+  "crop": {
+   "y": -4.33
+  },
+  "islands": 0.01
+ },
+ "aksunguruz": {
+  "yaw": 90,
+  "paint": [
+   0.26,
+   0.28,
+   0.3
+  ]
+ },
+ "f4": {
+  "yaw": 180
+ },
+ "gepard": {
+  "yaw": 180,
+  "wide": 3.27
+ },
+ "su27ua": {
+  "yaw": 180
+ },
+ "tucanouz": {
+  "yaw": -90
+ },
+ "centauro": {
+  "tint": [
+   0.3,
+   0.5,
+   0.36
+  ]
+ },
+ "reaper": {
+  "yaw": -90,
+  "size": 25.28,
+  "span": 20.1
+ },
+ "h125uz": {
+  "yaw": 180
+ },
+ "hq9uz": {
+  "wide": 3.1,
+  "high": 3.8
+ },
+ "pc12uz": {
+  "noturn": true,
+  "yaw": 62
+ },
+ "h215uz": {
+  "size": 15.53
  }
 }

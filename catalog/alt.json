@@ -117,13 +117,13 @@
   "url": "https://sketchfab.com/3d-models/none-1fa666abffa24e19addee3c106391503"
  },
  "t62": {
-  "uid": "9d24c10f1bb0488897305a5131f1846b",
-  "name": "T-62 Soviet Main Battle Tank",
-  "user": "Bung Wrag",
-  "lic": "CC Attribution",
-  "faces": 174650,
-  "mb": 4.8,
-  "url": "https://sketchfab.com/3d-models/none-9d24c10f1bb0488897305a5131f1846b"
+  "uid": "own-t62",
+  "name": "Т-62",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
  },
  "smerch": {
   "uid": "dac1ee1eeae04770a3d4cdff83351d6c",
@@ -214,5 +214,212 @@
   "faces": 583464,
   "mb": 39,
   "url": "https://sketchfab.com/3d-models/none-84183131e08248d58a927e4c4c97b4c5"
+ },
+ "reaper": {
+  "uid": "eff549610fee4f20904f7b388a3a0830",
+  "name": "MQ-9 Reaper",
+  "user": "Tyler V Howell",
+  "lic": "CC Attribution",
+  "faces": 41432,
+  "mb": 26.8,
+  "url": "https://sketchfab.com/3d-models/none-eff549610fee4f20904f7b388a3a0830"
+ },
+ "bmp1uz": {
+  "uid": "9b00c6b1da094bb3802af5ca6a3081bf",
+  "name": "BMP-1 (outdated)",
+  "user": "buh",
+  "lic": "CC Attribution",
+  "faces": 549849,
+  "mb": 68.6,
+  "url": "https://sketchfab.com/3d-models/none-9b00c6b1da094bb3802af5ca6a3081bf"
+ },
+ "btr70uz": {
+  "uid": "48bcde35d8d34e2eae3109aab3f4f126",
+  "name": "btr70",
+  "user": "slavka",
+  "lic": "CC Attribution",
+  "faces": 38822,
+  "mb": 31.4,
+  "url": "https://sketchfab.com/3d-models/none-48bcde35d8d34e2eae3109aab3f4f126"
+ },
+ "strela1uz": {
+  "uid": "63cabb6bcc324921b023e46a8a102504",
+  "name": "9K31 Strela-1 SAM (9P31 on BRDM-2, Animated)",
+  "user": "xFORTUNAx",
+  "lic": "CC Attribution",
+  "faces": 138886,
+  "mb": 16.5,
+  "url": "https://sketchfab.com/3d-models/none-63cabb6bcc324921b023e46a8a102504"
+ },
+ "uraganuz": {
+  "uid": "536cf77932ae4784ad5ad1d69937eaa2",
+  "name": "BM-27 Uragan",
+  "user": "javanilga",
+  "lic": "CC Attribution",
+  "faces": 45728,
+  "mb": 4.2,
+  "url": "https://sketchfab.com/3d-models/none-536cf77932ae4784ad5ad1d69937eaa2"
+ },
+ "tochkauz": {
+  "uid": "c226bb3076424b0aac8fd1133cf47c32",
+  "name": "Tochka-U TEL with 9M79 Missile (Animated)",
+  "user": "xFORTUNAx",
+  "lic": "CC Attribution",
+  "faces": 67712,
+  "mb": 22.6,
+  "url": "https://sketchfab.com/3d-models/none-c226bb3076424b0aac8fd1133cf47c32"
+ },
+ "su17uz": {
+  "uid": "c1b7858d971c46c0b8a7c67c186551c4",
+  "name": "SU 17M4 (Subdive Ready)",
+  "user": "Andante",
+  "lic": "CC Attribution",
+  "faces": 1329686,
+  "mb": 24.9,
+  "url": "https://sketchfab.com/3d-models/none-c1b7858d971c46c0b8a7c67c186551c4"
+ },
+ "tucanouz": {
+  "uid": "017824164b9e40749a67b87edbbcab92",
+  "name": "EMB-314 / A-29 \"Super Tucano\"",
+  "user": "KOG_THORNS",
+  "lic": "CC Attribution",
+  "faces": 45262,
+  "mb": 16.8,
+  "url": "https://sketchfab.com/3d-models/none-017824164b9e40749a67b87edbbcab92"
+ },
+ "l39uz": {
+  "uid": "3f3983e62e6d410db8c607a44742f1f0",
+  "name": "Aero L-39C Albatros",
+  "user": "mgg8",
+  "lic": "CC0 Public Domain",
+  "faces": 133478,
+  "mb": 2.4,
+  "url": "https://sketchfab.com/3d-models/none-3f3983e62e6d410db8c607a44742f1f0"
+ },
+ "an12uz": {
+  "uid": "707e22f6edc64871b8c02f556be03075",
+  "name": "Antonov An 12",
+  "user": "helijah",
+  "lic": "CC Attribution",
+  "faces": 109591,
+  "mb": 10.5,
+  "url": "https://sketchfab.com/3d-models/none-707e22f6edc64871b8c02f556be03075"
+ },
+ "an26uz": {
+  "uid": "5f506ca9bcb34aee877d1c5ef61032e9",
+  "name": "antonov-an-26-full-interior",
+  "user": "David070785",
+  "lic": "CC Attribution",
+  "faces": 62782,
+  "mb": 4.3,
+  "url": "https://sketchfab.com/3d-models/none-5f506ca9bcb34aee877d1c5ef61032e9"
+ },
+ "c390uz": {
+  "uid": "ed745ffba2fe45b796cbc833116e3adc",
+  "name": "Embraer KC-390 \"Millennium\"",
+  "user": "KOG_THORNS",
+  "lic": "CC Attribution",
+  "faces": 107912,
+  "mb": 12.6,
+  "url": "https://sketchfab.com/3d-models/none-ed745ffba2fe45b796cbc833116e3adc"
+ },
+ "pc12uz": {
+  "uid": "796b6de21be54e4995fc102ea0b09d05",
+  "name": "Pc12",
+  "user": "manilov.ap",
+  "lic": "CC Attribution",
+  "faces": 14378,
+  "mb": 0.7,
+  "url": "https://sketchfab.com/3d-models/none-796b6de21be54e4995fc102ea0b09d05"
+ },
+ "h215uz": {
+  "uid": "caea6ddba5ed457d960a75cb4ef2e7c9",
+  "name": "AS332 Super Puma \"old\"",
+  "user": "Arthur C. Galuppo",
+  "lic": "CC Attribution",
+  "faces": 4938,
+  "mb": 0.1,
+  "url": "https://sketchfab.com/3d-models/none-caea6ddba5ed457d960a75cb4ef2e7c9"
+ },
+ "h125uz": {
+  "uid": "76cf31c232bf4514ab1794d28a2b0ee1",
+  "name": "AS350 B2",
+  "user": "Artyotrix",
+  "lic": "CC Attribution",
+  "faces": 5740,
+  "mb": 1.7,
+  "url": "https://sketchfab.com/3d-models/none-76cf31c232bf4514ab1794d28a2b0ee1"
+ },
+ "aksunguruz": {
+  "uid": "2aed2bffd1bd4d98b9766ab393b34cca",
+  "name": "Aksungur İHA",
+  "user": "Yasirovski",
+  "lic": "CC Attribution",
+  "faces": 16850,
+  "mb": 0.2,
+  "url": "https://sketchfab.com/3d-models/none-2aed2bffd1bd4d98b9766ab393b34cca"
+ },
+ "s125uz": {
+  "uid": "4482f05be23b49099c2cf553a2f38dcd",
+  "name": "ЗРК С-125 «Нева / SAM S-125 \"Neva\"",
+  "user": "teanid",
+  "lic": "CC Attribution",
+  "faces": 192126,
+  "mb": 5.8,
+  "url": "https://sketchfab.com/3d-models/none-4482f05be23b49099c2cf553a2f38dcd"
+ },
+ "hq9uz": {
+  "uid": "cc99a75021604283b6ecc2289d8b6a4e",
+  "name": "china hq 9 defence system",
+  "user": "Chenzoss",
+  "lic": "CC Attribution",
+  "faces": 119999,
+  "mb": 12,
+  "url": "https://sketchfab.com/3d-models/none-cc99a75021604283b6ecc2289d8b6a4e"
+ },
+ "f4": {
+  "uid": "f7d8189af9fb40db9b4968830aabe29e",
+  "name": "F4",
+  "user": "manilov.ap",
+  "lic": "CC Attribution",
+  "faces": 40472,
+  "mb": 2.2,
+  "url": "https://sketchfab.com/3d-models/none-f7d8189af9fb40db9b4968830aabe29e"
+ },
+ "mig23": {
+  "uid": "973b9b90c3ff4d88a8e39d2d12a4aee4",
+  "name": "Mikoyan-Gurevich MiG-23ML Flogger",
+  "user": "mgg8",
+  "lic": "CC0 Public Domain",
+  "faces": 125320,
+  "mb": 2.5,
+  "url": "https://sketchfab.com/3d-models/none-973b9b90c3ff4d88a8e39d2d12a4aee4"
+ },
+ "t64": {
+  "uid": "own-t64",
+  "name": "Т-64БВ",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "t80uz": {
+  "uid": "own-t80uz",
+  "name": "Т-80БВ",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "t62m": {
+  "uid": "own-t62m",
+  "name": "Т-62М",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
  }
 }

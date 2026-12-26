@@ -1,0 +1,2 @@
+# Ищет замены сразу для многих машин: bash scripts/altmany.sh список.txt   (строки: id|regex названия|запрос|запрос…, в regex знак | писать нельзя, вместо него ~)
+mkdir -p raw/alt/uz; while IFS= read -r l; do [ -n "$l" ] && printf '%s\0' "$l"; done < "$1" | xargs -0 -P 5 -I{} bash -c 'IFS="|" read -ra a <<< "$1"; OUT="uz/${a[0]}" N=8 node scripts/alt.mjs "${a[1]//\~/|}" "${a[@]:2}" > "raw/alt/uz/${a[0]}.txt" 2>&1' _ {}

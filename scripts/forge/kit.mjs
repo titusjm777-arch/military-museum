@@ -1,0 +1,62 @@
+// Набор деталей для своих моделей: x вперёд, y вверх, z вправо, метры. Каждая деталь попадает в материал,
+// в конце считаются мягкие тени в углах (по вокселям) и пишется GLB.
+import fs from 'fs'; import path from 'path'; import sharp from 'sharp'; import * as THREE from 'three'; import { mergeVertices, toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
+import { Document, NodeIO } from '@gltf-transform/core';
+export const V = (x, y, z) => new THREE.Vector3(x, y, z), rad = Math.PI / 180;
+export class Kit {
+  parts = {};
+  // добавить геометрию: at позиция, r повороты в градусах [x, y, z], mirror: повторить на другом борту
+  add(mat, g, { at = [0, 0, 0], r = [0, 0, 0], order = 'YZX', mirror = false, m = null, crease = 32 } = {}) {
+    let q = g.index ? g.toNonIndexed() : g.clone(); for (const k of Object.keys(q.attributes)) if (k !== 'position') q.deleteAttribute(k);
+    const M = new THREE.Matrix4().compose(V(...at), new THREE.Quaternion().setFromEuler(new THREE.Euler(r[0] * rad, r[1] * rad, r[2] * rad, order)), V(1, 1, 1)); if (m) M.premultiply(m); q.applyMatrix4(M);
+    { const P = q.attributes.position, a = V(0, 0, 0), b = V(0, 0, 0), c = V(0, 0, 0), o = V(0, 0, 0); q.computeBoundingBox(); q.boundingBox.getCenter(o); let vol = 0; for (let i = 0; i < P.count; i += 3) { a.fromBufferAttribute(P, i).sub(o); b.fromBufferAttribute(P, i + 1).sub(o); c.fromBufferAttribute(P, i + 2).sub(o); vol += a.dot(b.cross(c)); } if (vol < 0) for (let i = 0; i < P.count; i += 3) { const t = [P.getX(i), P.getY(i), P.getZ(i)]; P.setXYZ(i, P.getX(i + 1), P.getY(i + 1), P.getZ(i + 1)); P.setXYZ(i + 1, ...t); } } // грани всегда наружу
+    q = toCreasedNormals(q, crease * rad); (this.parts[mat] ??= []).push(q);
+    if (mirror) { const w = q.clone(), P = w.attributes.position, N = w.attributes.normal; for (let i = 0; i < P.count; i++) { P.setZ(i, -P.getZ(i)); N.setZ(i, -N.getZ(i)); } for (let i = 0; i < P.count; i += 3) for (const A of [P, N]) { const t = [A.getX(i), A.getY(i), A.getZ(i)]; A.setXYZ(i, A.getX(i + 1), A.getY(i + 1), A.getZ(i + 1)); A.setXYZ(i + 1, ...t); } this.parts[mat].push(w); }
+    return this;
+  }
+  box(mat, l, h, w, o = {}) { return this.add(mat, o.c === 0 ? new THREE.BoxGeometry(l, h, w) : chamfer(l, h, w, o.c ?? Math.min(l, h, w) * 0.12), o); }
+  // цилиндр вдоль оси: axis x | y | z, r1 на стороне «плюс»
+  cyl(mat, r0, len, o = {}) { const g = new THREE.CylinderGeometry(o.r1 ?? r0, r0, len, o.n ?? 20, 1, o.open ?? false); if (o.axis === 'x') g.rotateZ(-Math.PI / 2); if (o.axis === 'z') g.rotateX(Math.PI / 2); return this.add(mat, g, o); }
+  // тело вращения: профиль [[радиус, вдоль оси], …]
+  lathe(mat, pts, o = {}) { const g = new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), o.n ?? 24); if (o.axis === 'x') g.rotateZ(-Math.PI / 2); if (o.axis === 'z') g.rotateX(Math.PI / 2); return this.add(mat, g, o); }
+  // контур в плоскости x-y, вытянутый по z от z0 до z1
+  prism(mat, pts, z0, z1, o = {}) { const s = new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x, y))); return this.add(mat, new THREE.ExtrudeGeometry(s, { depth: z1 - z0, bevelEnabled: false }).translate(0, 0, z0), o); }
+  tube(mat, pts, r, o = {}) { return this.add(mat, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => V(...p)), false, 'catmullrom', o.t ?? 0.3), o.seg ?? pts.length * 5, r, o.n ?? 7), o); }
+  // поверхность по кольцам: rings = [[точка, …], …], все кольца одной длины; крышка сверху
+  loft(mat, rings, o = {}) { const v = [], n = rings[0].length, tri = (a, b, c) => v.push(...a, ...b, ...c); for (let i = 0; i + 1 < rings.length; i++) for (let j = 0; j < n; j++) { const a = rings[i][j], b = rings[i][(j + 1) % n], c = rings[i + 1][(j + 1) % n], d = rings[i + 1][j]; tri(a, c, b); tri(a, d, c); } const T = rings.at(-1), C = [0, 1, 2].map((k) => T.reduce((s, p) => s + p[k], 0) / n); for (let j = 0; j < n; j++) tri(T[j], C, T[(j + 1) % n]); const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); return this.add(mat, g, { crease: 50, ...o }); }
+  // запись: mats = { имя: { color | tex, rough, metal, scale } }
+  async save(file, mats, { cell = 0.045, tile = 2.4 } = {}) {
+    const all = Object.values(this.parts).flat(), key = (x, y, z) => ((x + 2048) * 4096 + (y + 2048)) * 4096 + z + 2048, solid = new Set(), a = V(0, 0, 0), b = V(0, 0, 0), c = V(0, 0, 0), p = V(0, 0, 0);
+    for (const g of all) { const P = g.attributes.position; for (let i = 0; i < P.count; i += 3) { a.fromBufferAttribute(P, i); b.fromBufferAttribute(P, i + 1); c.fromBufferAttribute(P, i + 2); const n = Math.min(400, Math.ceil(Math.max(a.distanceTo(b), b.distanceTo(c), c.distanceTo(a)) / (cell * 0.8))); for (let u = 0; u <= n; u++) for (let w = 0; u + w <= n; w++) { p.copy(a).multiplyScalar(n ? 1 - (u + w) / n : 1).addScaledVector(b, n ? u / n : 0).addScaledVector(c, n ? w / n : 0); solid.add(key(Math.round(p.x / cell), Math.round(p.y / cell), Math.round(p.z / cell))); } } }
+    const D = []; for (let i = 0; i < 26; i++) { const y = 1 - (i + 0.5) / 13, t = i * 2.39996, s = Math.sqrt(1 - y * y); D.push(V(Math.cos(t) * s, y, Math.sin(t) * s)); }
+    const memo = new Map(), n = V(0, 0, 0), shade = (q, m) => { const k = [q.x, q.y, q.z].map((x) => Math.round(x * 40)).join() + '|' + [m.x, m.y, m.z].map((x) => Math.round(x * 3)).join(); if (memo.has(k)) return memo.get(k); let hit = 0, tot = 0; for (const d of D) { const dot = d.dot(m); if (dot < 0.12) continue; tot += dot; for (let s = 2.1; s < 15; s++) { const y = q.y + d.y * s * cell; if (y < 0) { hit += dot * 0.75; break; } if (solid.has(key(Math.round((q.x + d.x * s * cell) / cell), Math.round(y / cell), Math.round((q.z + d.z * s * cell) / cell)))) { hit += dot * (1 - s / 18); break; } } } const r = 1 - 0.82 * (hit / tot); memo.set(k, r); return r; };
+    const doc = new Document(), buf = doc.createBuffer(), scene = doc.createScene('scene'), acc = (t, arr) => doc.createAccessor().setType(t).setArray(arr).setBuffer(buf); let T = 0;
+    for (const [name, list] of Object.entries(this.parts)) { const M = mats[name]; if (!M) throw new Error('нет материала ' + name); const N = list.reduce((s, g) => s + g.attributes.position.count, 0), pos = new Float32Array(N * 3), nor = new Float32Array(N * 3), uv = new Float32Array(N * 2), col = new Float32Array(N * 3); let o = 0;
+      for (const g of list) { const P = g.attributes.position, Q = g.attributes.normal; for (let i = 0; i < P.count; i += 3) { a.fromBufferAttribute(P, i); b.fromBufferAttribute(P, i + 1); c.fromBufferAttribute(P, i + 2); n.copy(b).sub(a).cross(p.copy(c).sub(a)); const ax = [Math.abs(n.x), Math.abs(n.y), Math.abs(n.z)], k = ax.indexOf(Math.max(...ax)), S = M.tile ?? tile;
+          for (const [j, q] of [a, b, c].entries()) { const u = o + j; pos.set([q.x, q.y, q.z], u * 3); p.fromBufferAttribute(Q, i + j); nor.set([p.x, p.y, p.z], u * 3); uv.set(k === 0 ? [q.z / S + 0.37, -q.y / S] : k === 1 ? [q.x / S, q.z / S] : [q.x / S, -q.y / S + 0.21], u * 2); const e = shade(q, p); col.set([e, e, e], u * 3); } o += 3; } }
+      const mat = doc.createMaterial(name).setRoughnessFactor(M.rough ?? 0.8).setMetallicFactor(M.metal ?? 0.1).setBaseColorFactor([...(M.color ?? [1, 1, 1]), 1]); if (M.tex) mat.setBaseColorTexture(doc.createTexture(name).setMimeType('image/png').setImage(M.tex));
+      const prim = doc.createPrimitive().setAttribute('POSITION', acc('VEC3', pos)).setAttribute('NORMAL', acc('VEC3', nor)).setAttribute('TEXCOORD_0', acc('VEC2', uv)).setAttribute('COLOR_0', acc('VEC3', col)).setMaterial(mat); scene.addChild(doc.createNode(name).setMesh(doc.createMesh(name).addPrimitive(prim))); T += N / 3; }
+    fs.mkdirSync(path.dirname(file), { recursive: true }); await new NodeIO().write(file, doc); return Math.round(T);
+  }
+}
+export function chamfer(l, h, w, c) { // ящик со снятыми фасками
+  const x = l / 2, y = h / 2, z = w / 2, v = [], q = (a, b, d, e) => v.push(...a, ...b, ...d, ...a, ...d, ...e), P = (sx, sy, sz, k) => [sx * (k === 0 ? x : x - c), sy * (k === 1 ? y : y - c), sz * (k === 2 ? z : z - c)], S = [-1, 1];
+  const face = (pts, n) => { const [A, B, C] = pts.map((p) => V(...p)); if (B.clone().sub(A).cross(C.clone().sub(A)).dot(V(...n)) < 0) pts.reverse(); pts.length === 4 ? q(...pts) : v.push(...pts.flat()); };
+  for (const s of S) { face([P(s, -1, -1, 0), P(s, 1, -1, 0), P(s, 1, 1, 0), P(s, -1, 1, 0)], [s, 0, 0]); face([P(-1, s, -1, 1), P(1, s, -1, 1), P(1, s, 1, 1), P(-1, s, 1, 1)], [0, s, 0]); face([P(-1, -1, s, 2), P(1, -1, s, 2), P(1, 1, s, 2), P(-1, 1, s, 2)], [0, 0, s]); }
+  for (const a of S) for (const b of S) { face([P(a, b, -1, 0), P(a, b, 1, 0), P(a, b, 1, 1), P(a, b, -1, 1)], [a, b, 0]); face([P(a, -1, b, 0), P(a, 1, b, 0), P(a, 1, b, 2), P(a, -1, b, 2)], [a, 0, b]); face([P(-1, a, b, 1), P(1, a, b, 1), P(1, a, b, 2), P(-1, a, b, 2)], [0, a, b]); for (const d of S) face([P(a, b, d, 0), P(a, b, d, 1), P(a, b, d, 2)], [a, b, d]); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); return g;
+}
+// Краска с пылью и потёртостями; spots = [[цвет, доля], …] для камуфляжа. Бесшовная.
+export async function paint(size, base, spots = [], { seed = 1, dust = 0.16, dustColor = [150, 135, 105] } = {}) {
+  const lattice = (n, sd) => { let s = sd * 7919 + 17; const a = new Float32Array(n * n).map(() => (s = (s * 16807) % 2147483647) / 2147483647); return (u, v) => { const x = u * n, y = v * n, i = Math.floor(x), j = Math.floor(y), f = x - i, g = y - j, e = f * f * (3 - 2 * f), h = g * g * (3 - 2 * g), G = (p, q) => a[(((q % n) + n) % n) * n + (((p % n) + n) % n)]; return (G(i, j) * (1 - e) + G(i + 1, j) * e) * (1 - h) + (G(i, j + 1) * (1 - e) + G(i + 1, j + 1) * e) * h; }; };
+  const fb = (sd, n0, k) => { const L = Array.from({ length: k }, (_, i) => lattice(n0 << i, sd + i)); return (u, v) => { let s = 0, w = 0.5, t = 0; for (const l of L) { s += l(u, v) * w; t += w; w *= 0.55; } return s / t; }; };
+  const big = spots.map((_, i) => fb(seed * 31 + i * 9, 3, 3)), wear = fb(seed + 3, 6, 6), fine = fb(seed + 5, 64, 3), streak = lattice(96, seed + 8), out = Buffer.alloc(size * size * 3), th = spots.map((s, i) => { const v = []; for (let k = 0; k < 4000; k++) v.push(big[i]((k * 0.618034) % 1, (k * 0.754878) % 1)); v.sort((a, b) => b - a); return v[Math.floor(4000 * s[1])]; });
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) { const u = x / size, v = y / size; let c = base; for (let i = 0; i < spots.length; i++) if (big[i](u, v) > th[i]) c = spots[i][0]; const w = wear(u, v), f = fine(u, v) - 0.5, d = Math.max(0, w - 0.45) * dust * 4 + (streak(u, v * 0.06) > 0.9 ? 0.04 : 0), k = 0.93 + (w - 0.5) * 0.22 + f * 0.13; for (let j = 0; j < 3; j++) out[(y * size + x) * 3 + j] = Math.max(0, Math.min(255, (c[j] * (1 - d) + dustColor[j] * d) * k)); }
+  return new Uint8Array(await sharp(out, { raw: { width: size, height: size, channels: 3 } }).png().toBuffer());
+}
+// Лента гусеницы вокруг кругов [x, y, r] по часовой стрелке (вид справа), точки с шагом step
+export function belt(circles, step) {
+  const pts = [], n = circles.length, seg = []; for (let i = 0; i < n; i++) { const [x0, y0, r0] = circles[i], [x1, y1, r1] = circles[(i + 1) % n], dx = x1 - x0, dy = y1 - y0, d = Math.hypot(dx, dy), a = Math.atan2(dy, dx) + Math.acos(Math.max(-1, Math.min(1, (r0 - r1) / d))); seg.push([a, [x0 + r0 * Math.cos(a), y0 + r0 * Math.sin(a)], [x1 + r1 * Math.cos(a), y1 + r1 * Math.sin(a)]]); }
+  for (let i = 0; i < n; i++) { const [x, y, r] = circles[i], a0 = seg[(i + n - 1) % n][0]; let da = a0 - seg[i][0]; while (da < -1e-6) da += Math.PI * 2; while (da > Math.PI * 2 - 1e-6) da -= Math.PI * 2; const k = Math.max(1, Math.ceil((da * r) / 0.03)); for (let j = 0; j <= k; j++) { const a = a0 - (da * j) / k; pts.push([x + r * Math.cos(a), y + r * Math.sin(a)]); } pts.push(seg[i][2]); }
+  let L = 0; const S = [0]; for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; L += Math.hypot(q[0] - p[0], q[1] - p[1]); S.push(L); } const m = Math.round(L / step), out = []; let i = 0; for (let k = 0; k < m; k++) { const s = (k * L) / m; while (S[i + 1] < s) i++; const p = pts[i % pts.length], q = pts[(i + 1) % pts.length], t = (s - S[i]) / (S[i + 1] - S[i] || 1); out.push([p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t, Math.atan2(q[1] - p[1], q[0] - p[0])]); } return { links: out, pitch: L / m };
+}
