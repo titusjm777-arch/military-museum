@@ -673,5 +673,95 @@
  },
  "h215uz": {
   "size": 15.53
+ },
+ "gvozdika": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "nona": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "giatsint": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "pion": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 26000,
+  "liteErr": 0.0008
+ },
+ "btrd": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "d20": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "mt12": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
+ },
+ "maxxprouz": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "rg33": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "c295": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90,
+  "lite": 24000,
+  "liteErr": 0.0016
+ },
+ "mushshak": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "anka": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "wingloong": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000,
+  "yaw": -90
+ },
+ "s200": {
+  "real": true,
+  "noturn": true,
+  "tris": 90000
  }
 }

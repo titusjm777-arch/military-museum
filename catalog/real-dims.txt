@@ -192,3 +192,14 @@ a400m A 42.4
 typhoongb A 10.95
 f35b A 10.7
 vulcan A 30.45
+gvozdika 2.85 2.4
+nona 2.63 2.3
+giatsint 3.25 2.76
+pion 3.38 3.0
+btrd 2.63 1.9
+d20 2.32 1.93
+mt12 2.32 1.6
+c295 A 24.5
+mushshak A 7.0
+anka A 8.6
+wingloong A 9.05

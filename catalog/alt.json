@@ -421,5 +421,131 @@
   "faces": 60000,
   "mb": 0,
   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "gvozdika": {
+  "uid": "own-gvozdika",
+  "name": "2С1 «Гвоздика»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "nona": {
+  "uid": "own-nona",
+  "name": "2С9 «Нона-С»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "giatsint": {
+  "uid": "own-giatsint",
+  "name": "2С5 «Гиацинт-С»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "pion": {
+  "uid": "own-pion",
+  "name": "2С7 «Пион»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "btrd": {
+  "uid": "own-btrd",
+  "name": "БТР-Д",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "d20": {
+  "uid": "own-d20",
+  "name": "Д-20",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "mt12": {
+  "uid": "own-mt12",
+  "name": "МТ-12 «Рапира»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "maxxprouz": {
+  "uid": "own-maxxprouz",
+  "name": "MaxxPro Plus",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "rg33": {
+  "uid": "own-rg33",
+  "name": "RG-33L",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "c295": {
+  "uid": "own-c295",
+  "name": "C-295W",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "mushshak": {
+  "uid": "own-mushshak",
+  "name": "MFI-17 Mushshak",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "anka": {
+  "uid": "own-anka",
+  "name": "TAI Anka-S",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "wingloong": {
+  "uid": "own-wingloong",
+  "name": "Wing Loong I",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
+ },
+ "s200": {
+  "uid": "own-s200",
+  "name": "С-200 «Вега»",
+  "user": "сделано для этого музея",
+  "lic": "own",
+  "faces": 60000,
+  "mb": 0,
+  "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge"
  }
 }

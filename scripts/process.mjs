@@ -158,18 +158,19 @@ async function run(id, err) {
   const after = tris(doc), box = getBounds(scene), body = shape(doc);
   const lost = [0, 2].some((k) => box.max[k] - box.min[k] < (full.max[k] - full.min[k]) * 0.97) || torn(shape0, outline(doc, X)); // упрощение съело ствол или крыло: повторяем бережнее
   if (lost && !(err <= 0.0012)) return run(id, err ? err / 2.5 : 0.006);
-  if (!PROPS) { // лёгкая версия для телефона
-    let lite; for (const e of [undefined, 0.006, 0.0025, 0.001]) { // бережнее, пока не уцелеют ствол и крылья
+  let liteTris = 0; if (!PROPS) { // лёгкая версия для телефона
+    const LT = fix.lite || 15000; let lite; for (const e of [fix.liteErr, 0.006, 0.0025, 0.001]) { // бережнее, пока не уцелеют ствол и крылья
       lite = cloneDocument(doc); lite.setLogger(doc.getLogger()); const er = e ?? fix.err;
-      if (after > 15000) await lite.transform(simplify({ simplifier: MeshoptSimplifier, ratio: 15000 / after, error: er || 0.01 }));
-      if (tris(lite) > 20000) squash(lite, 17000, er);
+      if (after > LT) await lite.transform(simplify({ simplifier: MeshoptSimplifier, ratio: LT / after, error: er || 0.01 }));
+      if (tris(lite) > LT * 1.34) squash(lite, LT * 1.14, er);
       const q = getBounds(lite.getRoot().getDefaultScene() || lite.getRoot().listScenes()[0]); if (![0, 2].some((k) => q.max[k] - q.min[k] < (box.max[k] - box.min[k]) * 0.97) && !torn(shape0, outline(lite, X))) break;
     }
     await lite.transform(prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', resize: [512, 512], quality: 78 }), unpartition(), meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
-    fs.mkdirSync('public/lite', { recursive: true }); await io.write(`public/lite/${id}.glb`, lite);
+    liteTris = Math.round(tris(lite)); fs.mkdirSync('public/lite', { recursive: true }); await io.write(`public/lite/${id}.glb`, lite);
   }
   await doc.transform(meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
   const out = `public/${PROPS ? 'props' : 'models'}/${id}.glb`; await io.write(out, doc);
+  if (process.env.LITE) console.log(id, 'для телефона', liteTris, 'тр.');
   return { ...(err ? { err } : {}), l: box.max[0] - box.min[0], h: box.max[1] - box.min[1], w: box.max[2] - box.min[2], bl: body.sx, bh: body.sy, bw: body.sz, turned, tris: Math.round(after), from: Math.round(before), draws: root.listMeshes().reduce((s, m) => s + m.listPrimitives().length, 0), kb: Math.round(fs.statSync(out).size / 1024) };
 }
 

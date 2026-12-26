@@ -4271,6 +4271,195 @@
   }
  },
  {
+  "id": "gvozdika",
+  "hall": "uz",
+  "name": "2С1 «Гвоздика»",
+  "country": "Узбекистан",
+  "year": 1971,
+  "size": 7.26,
+  "mass": 15.7,
+  "fact": "122-мм самоходная гаубица. Умеет плавать: гусеницы работают как гребные колёса. По открытым данным, в Узбекистане 18 машин.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-gvozdika",
+   "title": "2С1 «Гвоздика»",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "nona",
+  "hall": "uz",
+  "name": "2С9 «Нона-С»",
+  "country": "Узбекистан",
+  "year": 1981,
+  "size": 6.02,
+  "mass": 8,
+  "fact": "Десантное орудие калибра 120 мм: стреляет и как гаубица, и как миномёт, его сбрасывают с самолёта на парашютах. По открытым данным, 54 машины.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-nona",
+   "title": "2С9 «Нона-С»",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "giatsint",
+  "hall": "uz",
+  "name": "2С5 «Гиацинт-С»",
+  "country": "Узбекистан",
+  "year": 1976,
+  "size": 8.95,
+  "mass": 27.5,
+  "fact": "152-мм дальнобойная пушка на гусеницах. Перед стрельбой в землю упирается откидной сошник. По открытым данным, 17 машин.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-giatsint",
+   "title": "2С5 «Гиацинт-С»",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "pion",
+  "hall": "uz",
+  "name": "2С7 «Пион»",
+  "country": "Узбекистан",
+  "year": 1975,
+  "size": 13.2,
+  "mass": 45,
+  "fact": "Одна из самых мощных самоходных пушек в мире, калибр 203 мм. Снаряд весит 110 килограммов. По открытым данным, в Узбекистане 48 машин.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-pion",
+   "title": "2С7 «Пион»",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "btrd",
+  "hall": "uz",
+  "name": "БТР-Д",
+  "country": "Узбекистан",
+  "year": 1974,
+  "size": 5.88,
+  "mass": 8,
+  "fact": "Бронетранспортёр десантников на базе БМД-1, длиннее её на один каток. По открытым данным, 50 машин.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-btrd",
+   "title": "БТР-Д",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "d20",
+  "hall": "uz",
+  "name": "Д-20",
+  "country": "Узбекистан",
+  "year": 1955,
+  "size": 8.69,
+  "mass": 5.65,
+  "fact": "152-мм буксируемая пушка-гаубица. Показана в походном положении, станины сведены. По открытым данным, 54 орудия.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-d20",
+   "title": "Д-20",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "mt12",
+  "hall": "uz",
+  "name": "МТ-12 «Рапира»",
+  "country": "Узбекистан",
+  "year": 1970,
+  "size": 9.65,
+  "mass": 3.1,
+  "fact": "100-мм гладкоствольная противотанковая пушка с дырчатым дульным тормозом. По открытым данным, 36 орудий.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-mt12",
+   "title": "МТ-12 «Рапира»",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "maxxprouz",
+  "hall": "uz",
+  "name": "MaxxPro Plus",
+  "country": "Узбекистан",
+  "year": 2007,
+  "size": 6.45,
+  "mass": 24,
+  "fact": "Американская машина с защитой от мин: днище клином отводит взрыв в стороны. По открытым данным, в Узбекистане 70 машин, из них 20 ремонтно-эвакуационных.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-maxxprouz",
+   "title": "MaxxPro Plus",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "rg33",
+  "hall": "uz",
+  "name": "RG-33L",
+  "country": "Узбекистан",
+  "year": 2007,
+  "size": 8.62,
+  "mass": 24,
+  "fact": "Шестиколёсная машина с защитой от мин для перевозки солдат. По открытым данным, 50 машин.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-rg33",
+   "title": "RG-33L",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
   "id": "j10uz",
   "hall": "uzair",
   "name": "J-10CE",
@@ -4694,6 +4883,111 @@
    "url": "https://sketchfab.com/3d-models/none-cc99a75021604283b6ecc2289d8b6a4e",
    "mb": 12,
    "faces": 119999,
+   "flag": false
+  }
+ },
+ {
+  "id": "c295",
+  "hall": "uzair",
+  "name": "C-295W",
+  "country": "Узбекистан",
+  "year": 2001,
+  "size": 27.59,
+  "mass": 23.2,
+  "fact": "Испанский военно-транспортный самолёт с короткими взлётом и посадкой. По открытым данным, четыре борта.",
+  "note": "Модель сделана для этого музея. Знак ВВС Узбекистана настоящий, остальная окраска условная.",
+  "src": {
+   "uid": "own-c295",
+   "title": "C-295W",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "mushshak",
+  "hall": "uzair",
+  "name": "MFI-17 Mushshak",
+  "country": "Узбекистан",
+  "year": 1981,
+  "size": 8.85,
+  "mass": 1.2,
+  "fact": "Пакистанский учебный самолёт, на нём курсанты делают первые полёты. По открытым данным, не меньше шестнадцати.",
+  "note": "Модель сделана для этого музея. Знак ВВС Узбекистана настоящий, остальная окраска условная.",
+  "src": {
+   "uid": "own-mushshak",
+   "title": "MFI-17 Mushshak",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "anka",
+  "hall": "uzair",
+  "name": "TAI Anka-S",
+  "country": "Узбекистан",
+  "year": 2010,
+  "size": 17.5,
+  "mass": 1.7,
+  "fact": "Турецкий ударный и разведывательный беспилотник. По открытым данным, Узбекистан заказал три.",
+  "note": "Модель сделана для этого музея. Знак ВВС Узбекистана настоящий, остальная окраска условная.",
+  "src": {
+   "uid": "own-anka",
+   "title": "TAI Anka-S",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "wingloong",
+  "hall": "uzair",
+  "name": "Wing Loong I",
+  "country": "Узбекистан",
+  "year": 2009,
+  "size": 14,
+  "mass": 1.1,
+  "fact": "Китайский ударный и разведывательный беспилотник. По открытым данным, Узбекистан заказал пять.",
+  "note": "Модель сделана для этого музея. Знак ВВС Узбекистана настоящий, остальная окраска условная.",
+  "src": {
+   "uid": "own-wingloong",
+   "title": "Wing Loong I",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
+   "flag": false
+  }
+ },
+ {
+  "id": "s200",
+  "hall": "uzair",
+  "name": "С-200 «Вега»",
+  "country": "Узбекистан",
+  "year": 1967,
+  "size": 10.76,
+  "mass": 7.1,
+  "fact": "Зенитный комплекс большой дальности. Ракету длиной почти одиннадцать метров разгоняют четыре ускорителя. Указаны длина и масса ракеты.",
+  "note": "Модель сделана для этого музея по открытым размерам и фотографиям, окраска условная.",
+  "src": {
+   "uid": "own-s200",
+   "title": "С-200 «Вега»",
+   "author": "сделано для этого музея",
+   "license": "own",
+   "url": "https://github.com/titusjm777-arch/military-museum/tree/main/scripts/forge",
+   "mb": 0,
+   "faces": 60000,
    "flag": false
   }
  },
